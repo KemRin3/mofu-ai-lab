@@ -1,0 +1,74 @@
+{
+  "title": "MOFU AI LAB",
+  "groups": [
+    {
+      "id": "creative",
+      "label": "CREATIVE",
+      "title": "制作支援",
+      "items": [
+        {
+          "id": "color-palette-catalog",
+          "title": "配色カタログ",
+          "description": "192種類の配色を比較し、画像生成用プロンプトを選ぶ。",
+          "url": "experiments/color-palette-catalog/",
+          "icon": "palette",
+          "meta": "192 PALETTES"
+        },
+        {
+          "id": "svg-material-atlas",
+          "title": "SVG Material Atlas",
+          "description": "SVGの質感・光・装飾・モーション表現を比較し、素材を取得する。",
+          "url": "experiments/svg-material-atlas/",
+          "icon": "layers",
+          "meta": "96 STUDIES"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "UTILITY",
+      "title": "実用ツール",
+      "items": [
+        {
+          "id": "tetsuzuki-wiki",
+          "title": "手続き攻略Wiki",
+          "description": "行政・司法手続きを目的から探す。必要な物と実行手順をチェックできる試作版。",
+          "url": "experiments/tetsuzuki-wiki/",
+          "icon": "checklist",
+          "meta": "PROTOTYPE"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "label": "RESEARCH",
+      "title": "技術研究・実験記録",
+      "items": [
+        {
+          "id": "h3-optimizer",
+          "title": "H3 Optimizer",
+          "description": "MiniMax H3の推論最適化とベンチマーク記録。",
+          "url": "https://github.com/KemRin3/mofu-ai-lab/blob/main/experiments/h3-optimizer/README.md",
+          "icon": "cpu",
+          "meta": "RESEARCH NOTE"
+        },
+        {
+          "id": "skill-quarantine",
+          "title": "Skill Quarantine",
+          "description": "未検証のエージェントスキルを実行せずに検査する研究試作。",
+          "url": "https://github.com/KemRin3/mofu-ai-lab/blob/main/experiments/skill-quarantine/README.md",
+          "icon": "shield",
+          "meta": "RESEARCH NOTE"
+        },
+        {
+          "id": "zonos2-avx512",
+          "title": "Zonos2 AVX-512",
+          "description": "Zonos2のAVX-512互換性に関する調査記録。",
+          "url": "https://github.com/KemRin3/mofu-ai-lab/blob/main/experiments/zonos2-avx512/README.md",
+          "icon": "wave",
+          "meta": "RESEARCH NOTE"
+        }
+      ]
+    }
+  ]
+}
