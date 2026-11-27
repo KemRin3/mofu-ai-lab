@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>SVG MATERIAL ATLAS — SVG質感カタログ</title><link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<a class="skip" href="#gallery">見本へ移動</a>
+<aside class="sidebar">
+ <a class="brand" href="#"><span class="brandmark" aria-hidden="true">◈</span><span>SVG MATERIAL<br><strong>ATLAS</strong></span></a>
+ <div class="side-label">MATERIAL LIBRARY / 2026</div>
+ <nav id="categories" aria-label="素材カテゴリ"></nav>
+ <button class="nav-item" id="partialNav"><span>↗</span><span>イラストへの部分適用</span><small>3</small></button>
+ <button class="nav-item" id="guideNav"><span>◎</span><span>使い方・表現の範囲</span></button>
+ <div class="sidebar-foot"><span class="status-dot"></span>LOCAL / OFFLINE<br><p>実際に描ける質感を、<br>そのまま次の作品へ。</p></div>
+</aside>
+<main>
+ <header class="topbar"><span class="breadcrumb">LIBRARY <i>/</i> <b id="crumb">ALL MATERIALS</b></span><span class="edition">EDITION 01 <span class="desktop-only">— VECTOR STUDIES</span></span></header>
+ <section class="hero" id="hero">
+  <div class="eyebrow">SVG TEXTURE & FORM COLLECTION</div>
+  <h1>質感で、<br class="mobile-only">絵を変える。</h1>
+  <p>光を磨く。面を彫る。色を重ねる。<br>映像・イラスト・文字のための、実装済みSVG素材集。</p>
+  <div class="hero-stats"><span><b id="total">76</b> STUDIES</span><span><b>10</b> CATEGORIES</span><span><b id="motionTotal">—</b> ANIMATED</span></div>
+  <div class="hero-art" id="heroArt" aria-hidden="true"></div>
+ </section>
+ <section class="toolbar" aria-label="カタログ操作">
+  <label class="search"><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="質感・技術・IDを検索" aria-label="質感・技術・IDを検索"><kbd>/</kbd></label>
+  <div class="controls"><button id="productionOnly">映像素材</button><button id="cyberOnly">サイバーUI</button><button id="motion" aria-pressed="true">Ⅱ モーション停止</button><button id="animatedOnly" aria-pressed="false">動きのある見本</button><div class="segmented" aria-label="表示方法"><button data-mode="after" aria-pressed="true">仕上がり</button><button data-mode="compare" aria-pressed="false">前後比較</button></div></div>
+ </section>
+ <section id="library"><div class="section-heading"><div><div class="eyebrow" id="sectionEnglish">ALL MATERIALS</div><h2 id="sectionTitle">すべての質感 <span id="count"></span></h2></div><p>同じ形で、質感の違いを見比べる。</p></div><div class="gallery" id="gallery" tabindex="-1"></div><div id="pagination"></div></section>
+ <section id="partials" hidden><div class="section-heading"><div><div class="eyebrow">SELECTIVE APPLICATION</div><h2>イラストへの部分適用</h2></div></div><p class="intro">既存のベクターイラストの「月」だけを変更。人物のパスや色を保ったまま、選択した面に材質を与えます。</p><div id="partialGrid" class="gallery"></div></section>
+ <section id="guide" hidden class="guide"><div class="eyebrow">FIELD NOTES</div><h2>見本を、制作へ。</h2><div class="guide-grid">
+  <article><span>01 / USE</span><h3>そのまま使う</h3><p>「SVG保存」で単体ファイルを取得。「拡大・コード」で大きなプレビューと全ソースを表示できます。コピーされるSVGは外部通信や画像素材に依存しません。文字はローカルのGeorgia・sans-serifを使うため、環境により字形が変わります。</p></article>
+  <article><span>02 / APPLY</span><h3>形を置き換える</h3><p>SVG内の <code>…-form</code> グループを対象のパスに置き換え、defs・clipPath・描画順を一緒に移植します。複数配置する場合はIDとurl参照を同じ接頭辞で変更してください。原点・viewBox・gradientUnitsを合わせると質感の向きを調整できます。</p></article>
+  <article><span>03 / MOTION</span><h3>動きを扱う</h3><p>反射の走査・発光の強弱・色相変化・曲線の移動はCSSアニメーションです。停止ボタンとOSの「動きを減らす」に対応。静止画書き出し用レンダラーではCSSアニメーションが再生されないことがあります。映像ではブラウザーで動きを確認してください。</p></article>
+  <article><span>04 / LIMITS</span><h3>二次元の疑似表現</h3><p>金属反射、屈折、光分散、偏光、コースティクスはSVGで描いた疑似表現です。視点に応じた実景反射、光線追跡、波動光学、流体の計算は行いません。メッシュ風は放射グラデーションの重ね合わせです。</p></article>
+  <article><span>05 / RENDER</span><h3>ベクターとフィルター</h3><p>パス・文字・グラデーションはベクター要素です。一方、blur・turbulence・displacementなどのSVGフィルターは描画時に画像バッファで処理されます。完全なパスだけの表現と区別してください。大きな発光やノイズは高解像度で負荷が増えます。</p></article>
+  <article><span>06 / DELIVERY</span><h3>制作時の確認</h3><p>小さい文字・強いグロー・薄い輪郭は出力サイズで見え方が変わります。目的の背景色と解像度で再確認してください。前後比較の「前」は同じ基礎形状を無加工の色で表示します。複合作例では装飾を加える前の基礎レイアウトです。</p></article>
+ </div><p class="reference">参照仕様：<a href="https://www.w3.org/TR/SVG2/" target="_blank" rel="noreferrer">W3C SVG 2</a> · <a href="https://www.w3.org/TR/filter-effects-1/" target="_blank" rel="noreferrer">W3C Filter Effects</a>（任意・オンライン）</p></section>
+ <footer>SVG MATERIAL ATLAS <span>ORIGINAL SVG RECIPES / LOCAL EDITION</span></footer>
+</main>
+<dialog id="detail" aria-labelledby="dialogTitle"><div class="dialog-head"><div><span id="dialogId" class="eyebrow"></span><h2 id="dialogTitle"></h2><p id="dialogEnglish"></p></div><button id="closeDialog" aria-label="詳細を閉じる">✕</button></div><div class="dialog-body"><div class="large-preview" id="largePreview"></div><div class="dialog-actions"><button id="dialogMotion" aria-pressed="true">Ⅱ 停止</button><button id="dialogBefore" aria-pressed="false">加工前を表示</button><button id="dialogCopy">SVGをコピー</button><a id="dialogDownload" download>SVG保存 ↗</a></div><p id="dialogDesc"></p><dl><dt>使用技術</dt><dd id="dialogTech"></dd><dt>表現の範囲・使いどころ</dt><dd id="dialogNote"></dd></dl><details><summary>再利用可能なSVGソース <span id="codeSize"></span></summary><pre><code id="sourceCode"></code></pre></details></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/catalog-data.js"></script><script src="assets/app.js"></script>
+</body></html>

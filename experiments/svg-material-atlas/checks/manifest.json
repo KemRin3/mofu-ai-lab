@@ -1,0 +1,698 @@
+{
+  "count": 96,
+  "animated": 50,
+  "categories": [
+    {
+      "id": "01",
+      "ja": "グラデーション",
+      "count": 5
+    },
+    {
+      "id": "02",
+      "ja": "金属",
+      "count": 9
+    },
+    {
+      "id": "03",
+      "ja": "ガラス・宝石",
+      "count": 7
+    },
+    {
+      "id": "04",
+      "ja": "光学・特殊素材",
+      "count": 8
+    },
+    {
+      "id": "05",
+      "ja": "表面テクスチャ",
+      "count": 9
+    },
+    {
+      "id": "06",
+      "ja": "立体造形",
+      "count": 8
+    },
+    {
+      "id": "07",
+      "ja": "光・発光",
+      "count": 14
+    },
+    {
+      "id": "08",
+      "ja": "装飾フレーム",
+      "count": 18
+    },
+    {
+      "id": "09",
+      "ja": "タイポグラフィ加工",
+      "count": 8
+    },
+    {
+      "id": "10",
+      "ja": "複合質感",
+      "count": 10
+    }
+  ],
+  "items": [
+    {
+      "id": "01-01-linear",
+      "ja": "線形グラデーション",
+      "en": "Linear gradient",
+      "cat": "01"
+    },
+    {
+      "id": "01-02-radial",
+      "ja": "放射状グラデーション",
+      "en": "Radial gradient",
+      "cat": "01"
+    },
+    {
+      "id": "01-03-layered",
+      "ja": "多層グラデーション",
+      "en": "Layered gradients",
+      "cat": "01"
+    },
+    {
+      "id": "01-04-mesh",
+      "ja": "メッシュ風",
+      "en": "Mesh-like color field",
+      "cat": "01"
+    },
+    {
+      "id": "01-05-multicolor",
+      "ja": "多色混合",
+      "en": "Multicolor blend",
+      "cat": "01"
+    },
+    {
+      "id": "02-01-gold",
+      "ja": "ゴールド",
+      "en": "Polished gold",
+      "cat": "02",
+      "motion": "sweep"
+    },
+    {
+      "id": "02-02-silver",
+      "ja": "シルバー",
+      "en": "Sterling silver",
+      "cat": "02",
+      "motion": "sweep"
+    },
+    {
+      "id": "02-03-chrome",
+      "ja": "クローム",
+      "en": "Mirror chrome",
+      "cat": "02",
+      "motion": "sweep"
+    },
+    {
+      "id": "02-04-bronze",
+      "ja": "ブロンズ",
+      "en": "Aged bronze",
+      "cat": "02"
+    },
+    {
+      "id": "02-05-titanium",
+      "ja": "チタン",
+      "en": "Heat-colored titanium",
+      "cat": "02",
+      "motion": "hue"
+    },
+    {
+      "id": "02-06-hairline",
+      "ja": "ヘアライン加工",
+      "en": "Brushed metal",
+      "cat": "02",
+      "motion": "sweep"
+    },
+    {
+      "id": "02-07-mirror",
+      "ja": "鏡面加工",
+      "en": "Mirror finish",
+      "cat": "02",
+      "motion": "sweep"
+    },
+    {
+      "id": "02-08-gold-leaf",
+      "ja": "金箔",
+      "en": "Gold leaf",
+      "cat": "02"
+    },
+    {
+      "id": "02-09-silver-leaf",
+      "ja": "銀箔",
+      "en": "Silver leaf",
+      "cat": "02"
+    },
+    {
+      "id": "03-01-clear",
+      "ja": "透明ガラス",
+      "en": "Clear glass",
+      "cat": "03"
+    },
+    {
+      "id": "03-02-frosted",
+      "ja": "曇りガラス",
+      "en": "Frosted glass",
+      "cat": "03"
+    },
+    {
+      "id": "03-03-tinted",
+      "ja": "色付きガラス",
+      "en": "Tinted glass",
+      "cat": "03"
+    },
+    {
+      "id": "03-04-crystal",
+      "ja": "クリスタル",
+      "en": "Cut crystal",
+      "cat": "03"
+    },
+    {
+      "id": "03-05-diamond",
+      "ja": "ダイヤモンド",
+      "en": "Diamond brilliance",
+      "cat": "03",
+      "motion": "sparkle"
+    },
+    {
+      "id": "03-06-internal",
+      "ja": "宝石の内部反射",
+      "en": "Gem internal reflections",
+      "cat": "03",
+      "motion": "sparkle"
+    },
+    {
+      "id": "03-07-dispersion",
+      "ja": "屈折・光分散",
+      "en": "Refraction & dispersion",
+      "cat": "03"
+    },
+    {
+      "id": "04-01-polarized",
+      "ja": "偏光",
+      "en": "Polarized color",
+      "cat": "04",
+      "motion": "hue"
+    },
+    {
+      "id": "04-02-hologram",
+      "ja": "ホログラム",
+      "en": "Holographic foil",
+      "cat": "04",
+      "motion": "sweep"
+    },
+    {
+      "id": "04-03-iridescence",
+      "ja": "イリデッセンス",
+      "en": "Iridescent pearl",
+      "cat": "04",
+      "motion": "hue"
+    },
+    {
+      "id": "04-04-aurora",
+      "ja": "オーロラ",
+      "en": "Aurora veil",
+      "cat": "04",
+      "motion": "drift"
+    },
+    {
+      "id": "04-05-neon",
+      "ja": "ネオン",
+      "en": "Neon tube",
+      "cat": "04",
+      "motion": "pulse"
+    },
+    {
+      "id": "04-06-plasma",
+      "ja": "プラズマ",
+      "en": "Plasma filaments",
+      "cat": "04",
+      "motion": "pulse"
+    },
+    {
+      "id": "04-07-enamel",
+      "ja": "エナメル",
+      "en": "Gloss enamel",
+      "cat": "04"
+    },
+    {
+      "id": "04-08-liquid",
+      "ja": "液体金属",
+      "en": "Liquid metal",
+      "cat": "04",
+      "motion": "sweep"
+    },
+    {
+      "id": "05-01-washi",
+      "ja": "和紙",
+      "en": "Japanese washi",
+      "cat": "05"
+    },
+    {
+      "id": "05-02-fabric",
+      "ja": "布地",
+      "en": "Woven fabric",
+      "cat": "05"
+    },
+    {
+      "id": "05-03-silk",
+      "ja": "シルク",
+      "en": "Silk satin",
+      "cat": "05",
+      "motion": "sweep"
+    },
+    {
+      "id": "05-04-velvet",
+      "ja": "ベルベット",
+      "en": "Velvet pile",
+      "cat": "05"
+    },
+    {
+      "id": "05-05-leather",
+      "ja": "革",
+      "en": "Grained leather",
+      "cat": "05"
+    },
+    {
+      "id": "05-06-wood",
+      "ja": "木目",
+      "en": "Walnut grain",
+      "cat": "05"
+    },
+    {
+      "id": "05-07-stone",
+      "ja": "石材",
+      "en": "Veined marble",
+      "cat": "05"
+    },
+    {
+      "id": "05-08-grain",
+      "ja": "ノイズ・粒状感",
+      "en": "Film grain",
+      "cat": "05"
+    },
+    {
+      "id": "05-09-scratches",
+      "ja": "微細な傷",
+      "en": "Micro scratches",
+      "cat": "05"
+    },
+    {
+      "id": "06-01-bevel",
+      "ja": "ベベル",
+      "en": "Machined bevel",
+      "cat": "06"
+    },
+    {
+      "id": "06-02-extrude",
+      "ja": "エクストルージョン",
+      "en": "Extrusion",
+      "cat": "06"
+    },
+    {
+      "id": "06-03-emboss",
+      "ja": "エンボス",
+      "en": "Emboss",
+      "cat": "06"
+    },
+    {
+      "id": "06-04-deboss",
+      "ja": "デボス",
+      "en": "Deboss",
+      "cat": "06"
+    },
+    {
+      "id": "06-05-inner",
+      "ja": "インナーシャドウ",
+      "en": "Inner shadow",
+      "cat": "06"
+    },
+    {
+      "id": "06-06-layers",
+      "ja": "多層構造",
+      "en": "Layered construction",
+      "cat": "06"
+    },
+    {
+      "id": "06-07-curved",
+      "ja": "曲面陰影",
+      "en": "Curved shading",
+      "cat": "06"
+    },
+    {
+      "id": "06-08-relief",
+      "ja": "浮き彫り",
+      "en": "Bas relief",
+      "cat": "06"
+    },
+    {
+      "id": "07-01-rim",
+      "ja": "リムライト",
+      "en": "Rim light",
+      "cat": "07"
+    },
+    {
+      "id": "07-02-bloom",
+      "ja": "ブルーム",
+      "en": "Optical bloom",
+      "cat": "07",
+      "motion": "pulse"
+    },
+    {
+      "id": "07-03-glow",
+      "ja": "グロー",
+      "en": "Colored glow",
+      "cat": "07",
+      "motion": "pulse"
+    },
+    {
+      "id": "07-04-specular",
+      "ja": "スペキュラーハイライト",
+      "en": "Specular highlight",
+      "cat": "07",
+      "motion": "sweep"
+    },
+    {
+      "id": "07-05-reflection",
+      "ja": "光沢反射",
+      "en": "Gloss reflection",
+      "cat": "07",
+      "motion": "sweep"
+    },
+    {
+      "id": "07-06-caustics",
+      "ja": "コースティクス",
+      "en": "Water caustics",
+      "cat": "07",
+      "motion": "drift"
+    },
+    {
+      "id": "07-07-diffraction",
+      "ja": "回折光",
+      "en": "Diffraction star",
+      "cat": "07",
+      "motion": "sparkle"
+    },
+    {
+      "id": "07-08-aberration",
+      "ja": "色収差",
+      "en": "Chromatic aberration",
+      "cat": "07"
+    },
+    {
+      "id": "08-01-metal",
+      "ja": "金属装飾",
+      "en": "Gilded ornament",
+      "cat": "08"
+    },
+    {
+      "id": "08-02-carved",
+      "ja": "彫刻装飾",
+      "en": "Carved ornament",
+      "cat": "08"
+    },
+    {
+      "id": "08-03-deco",
+      "ja": "アールデコ",
+      "en": "Art Deco",
+      "cat": "08"
+    },
+    {
+      "id": "08-04-nouveau",
+      "ja": "アールヌーヴォー",
+      "en": "Art Nouveau",
+      "cat": "08"
+    },
+    {
+      "id": "08-05-gothic",
+      "ja": "ゴシック",
+      "en": "Gothic tracery",
+      "cat": "08"
+    },
+    {
+      "id": "08-06-japanese",
+      "ja": "和風装飾",
+      "en": "Japanese ornament",
+      "cat": "08"
+    },
+    {
+      "id": "08-07-scifi",
+      "ja": "SF・メカニカル",
+      "en": "Mechanical HUD",
+      "cat": "08",
+      "motion": "pulse"
+    },
+    {
+      "id": "08-08-layered",
+      "ja": "多層フレーム",
+      "en": "Layered frame",
+      "cat": "08"
+    },
+    {
+      "id": "08-09-tactical",
+      "ja": "サイバー：照準HUD",
+      "en": "Tactical targeting HUD",
+      "cat": "08",
+      "motion": "pulse"
+    },
+    {
+      "id": "08-10-circuit",
+      "ja": "サイバー：回路基板",
+      "en": "Circuit interface",
+      "cat": "08",
+      "motion": "pulse"
+    },
+    {
+      "id": "08-11-hazard",
+      "ja": "サイバー：警告パネル",
+      "en": "Hazard containment",
+      "cat": "08",
+      "motion": "pulse"
+    },
+    {
+      "id": "08-12-holo",
+      "ja": "サイバー：ホログラム窓",
+      "en": "Holographic window",
+      "cat": "08",
+      "motion": "sweep"
+    },
+    {
+      "id": "08-13-mecha",
+      "ja": "サイバー：メカ装甲",
+      "en": "Mecha armor bezel",
+      "cat": "08",
+      "motion": "pulse"
+    },
+    {
+      "id": "08-14-neural",
+      "ja": "サイバー：神経ネットワーク",
+      "en": "Neural lattice",
+      "cat": "08",
+      "motion": "pulse"
+    },
+    {
+      "id": "08-15-broadcast",
+      "ja": "サイバー：配信オーバーレイ",
+      "en": "Broadcast overlay",
+      "cat": "08",
+      "motion": "pulse"
+    },
+    {
+      "id": "08-16-terminal",
+      "ja": "サイバー：ターミナル",
+      "en": "Monochrome terminal",
+      "cat": "08",
+      "motion": "pulse"
+    },
+    {
+      "id": "09-01-metal",
+      "ja": "金属文字",
+      "en": "Metal lettering",
+      "cat": "09",
+      "motion": "sweep"
+    },
+    {
+      "id": "09-02-glass",
+      "ja": "ガラス文字",
+      "en": "Glass lettering",
+      "cat": "09"
+    },
+    {
+      "id": "09-03-extruded",
+      "ja": "立体文字",
+      "en": "Extruded lettering",
+      "cat": "09"
+    },
+    {
+      "id": "09-04-neon",
+      "ja": "ネオン文字",
+      "en": "Neon lettering",
+      "cat": "09",
+      "motion": "pulse"
+    },
+    {
+      "id": "09-05-foil",
+      "ja": "箔押し文字",
+      "en": "Foil stamped lettering",
+      "cat": "09"
+    },
+    {
+      "id": "09-06-engraved",
+      "ja": "彫刻文字",
+      "en": "Engraved lettering",
+      "cat": "09"
+    },
+    {
+      "id": "09-07-outlines",
+      "ja": "多層アウトライン",
+      "en": "Layered outlines",
+      "cat": "09"
+    },
+    {
+      "id": "09-08-gradient",
+      "ja": "グラデーション文字",
+      "en": "Gradient lettering",
+      "cat": "09"
+    },
+    {
+      "id": "10-01-celestial",
+      "ja": "天球儀のタイトルカード",
+      "en": "Celestial title card",
+      "cat": "10",
+      "motion": "sweep"
+    },
+    {
+      "id": "10-02-jewel",
+      "ja": "宝石の紋章",
+      "en": "Jewel insignia",
+      "cat": "10",
+      "motion": "sparkle"
+    },
+    {
+      "id": "10-03-nocturne",
+      "ja": "ネオンの夜景ロゴ",
+      "en": "Neon nocturne",
+      "cat": "10",
+      "motion": "pulse"
+    },
+    {
+      "id": "10-04-silk",
+      "ja": "シルクと箔の招待状",
+      "en": "Silk & foil invitation",
+      "cat": "10",
+      "motion": "sweep"
+    },
+    {
+      "id": "10-05-relic",
+      "ja": "石とブロンズの遺物",
+      "en": "Bronze & stone relic",
+      "cat": "10"
+    },
+    {
+      "id": "10-06-aurora",
+      "ja": "オーロラのエンドカード",
+      "en": "Aurora end card",
+      "cat": "10",
+      "motion": "drift"
+    },
+    {
+      "id": "07-09-anamorphic",
+      "ja": "アナモルフィック光条",
+      "en": "Anamorphic light streak",
+      "cat": "07",
+      "motion": "pulse"
+    },
+    {
+      "id": "07-10-godrays",
+      "ja": "斜光・ゴッドレイ",
+      "en": "Volumetric rays",
+      "cat": "07",
+      "motion": "pulse"
+    },
+    {
+      "id": "07-11-bokeh",
+      "ja": "玉ボケ",
+      "en": "Defocused bokeh",
+      "cat": "07",
+      "motion": "pulse"
+    },
+    {
+      "id": "07-12-dust",
+      "ja": "浮遊する光塵",
+      "en": "Floating light dust",
+      "cat": "07",
+      "motion": "pulse"
+    },
+    {
+      "id": "07-13-lensflare",
+      "ja": "レンズフレア",
+      "en": "Lens ghost flare",
+      "cat": "07",
+      "motion": "pulse"
+    },
+    {
+      "id": "07-14-trails",
+      "ja": "光の軌跡",
+      "en": "Ribbon light trails",
+      "cat": "07",
+      "motion": "pulse"
+    },
+    {
+      "id": "08-17-orbit",
+      "ja": "オービタル・モーション枠",
+      "en": "Orbital motion frame",
+      "cat": "08",
+      "motion": "pulse"
+    },
+    {
+      "id": "08-18-equalizer",
+      "ja": "スペクトラム装飾枠",
+      "en": "Spectrum border",
+      "cat": "08",
+      "motion": "pulse"
+    },
+    {
+      "id": "10-07-shutter",
+      "ja": "斜めシャッター転換",
+      "en": "Diagonal shutter wipe",
+      "cat": "10",
+      "motion": "pulse"
+    },
+    {
+      "id": "10-08-liquid-reveal",
+      "ja": "有機的なリビール",
+      "en": "Organic reveal wipe",
+      "cat": "10",
+      "motion": "pulse"
+    },
+    {
+      "id": "10-09-halftone",
+      "ja": "ハーフトーン転換",
+      "en": "Halftone transition",
+      "cat": "10",
+      "motion": "pulse"
+    },
+    {
+      "id": "10-10-speedlines",
+      "ja": "放射スピードライン",
+      "en": "Radial impact lines",
+      "cat": "10",
+      "motion": "pulse"
+    }
+  ],
+  "partials": [
+    {
+      "id": "EX-gold",
+      "file": "assets/EX-gold.svg"
+    },
+    {
+      "id": "EX-silver",
+      "file": "assets/EX-silver.svg"
+    },
+    {
+      "id": "EX-hologram",
+      "file": "assets/EX-hologram.svg"
+    }
+  ]
+}
