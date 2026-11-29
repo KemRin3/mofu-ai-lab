@@ -1,0 +1,462 @@
+{
+  "title": "視覚表現逆引き図鑑",
+  "description": "desired_look / problem → existing SVG technique IDs; adaptations are not rendered examples.",
+  "entries": [
+    {
+      "id": "VIS-01",
+      "target": "文字",
+      "problem": "白文字が平坦で、タイトルに重さがない",
+      "desired_look": "磨いた金属のように明暗が切り替わり、反射が走る",
+      "primary": "09-01-metal",
+      "alternatives": [
+        "02-03-chrome",
+        "02-06-hairline"
+      ],
+      "application": "字形に多段グラデーションと反射帯をクリップする。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/09-01-metal-before.svg",
+      "after": "dist/svg/09-01-metal.svg"
+    },
+    {
+      "id": "VIS-02",
+      "target": "文字",
+      "problem": "文字が背景に埋もれる",
+      "desired_look": "輪郭が何層にも分かれ、背景からはっきり分離する",
+      "primary": "09-07-outlines",
+      "alternatives": [
+        "06-01-bevel"
+      ],
+      "application": "字形を重ね、外周から内側へ線幅と色を変える。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/09-07-outlines-before.svg",
+      "after": "dist/svg/09-07-outlines.svg"
+    },
+    {
+      "id": "VIS-03",
+      "target": "文字",
+      "problem": "タイトルが紙のように薄い",
+      "desired_look": "厚い側面が奥に伸び、立体物として存在する",
+      "primary": "09-03-extruded",
+      "alternatives": [
+        "06-02-extrude",
+        "06-06-layers"
+      ],
+      "application": "字形の背面に段階的なオフセットを作り、前面と側面を別色にする。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/09-03-extruded-before.svg",
+      "after": "dist/svg/09-03-extruded.svg"
+    },
+    {
+      "id": "VIS-04",
+      "target": "文字",
+      "problem": "文字を上品に光らせたい",
+      "desired_look": "透明な面に明るい縁と反射が残る",
+      "primary": "09-02-glass",
+      "alternatives": [
+        "03-01-clear",
+        "07-04-specular"
+      ],
+      "application": "文字面の透明度・輪郭・反射を分ける。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/09-02-glass-before.svg",
+      "after": "dist/svg/09-02-glass.svg"
+    },
+    {
+      "id": "VIS-05",
+      "target": "文字",
+      "problem": "暗い画面で文字を発光体にしたい",
+      "desired_look": "明瞭な白い芯と色付きの光が周囲ににじむ",
+      "primary": "09-04-neon",
+      "alternatives": [
+        "04-05-neon",
+        "07-03-glow"
+      ],
+      "application": "字形の芯、輪郭、ぼかした発光を別レイヤーにする。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/09-04-neon-before.svg",
+      "after": "dist/svg/09-04-neon.svg"
+    },
+    {
+      "id": "VIS-06",
+      "target": "文字",
+      "problem": "金ピカではなく箔を押したようにしたい",
+      "desired_look": "不均一な反射と細かな素材感が文字に残る",
+      "primary": "09-05-foil",
+      "alternatives": [
+        "02-08-gold-leaf",
+        "02-09-silver-leaf"
+      ],
+      "application": "箔の明度差と細かな粒状感を文字面に限定する。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/09-05-foil-before.svg",
+      "after": "dist/svg/09-05-foil.svg"
+    },
+    {
+      "id": "VIS-07",
+      "target": "文字",
+      "problem": "文字を石や金属板に刻みたい",
+      "desired_look": "光源の方向に応じて溝や彫りが見える",
+      "primary": "09-06-engraved",
+      "alternatives": [
+        "06-04-deboss",
+        "06-08-relief"
+      ],
+      "application": "文字の上下で陰影を反転し、下地との材質を揃える。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/09-06-engraved-before.svg",
+      "after": "dist/svg/09-06-engraved.svg"
+    },
+    {
+      "id": "VIS-08",
+      "target": "文字",
+      "problem": "文字の色に流れや奥行きが欲しい",
+      "desired_look": "一つの字形の中で色が連続して変わる",
+      "primary": "09-08-gradient",
+      "alternatives": [
+        "01-03-layered",
+        "01-04-mesh"
+      ],
+      "application": "文字のfillにグラデーションを適用する。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/09-08-gradient-before.svg",
+      "after": "dist/svg/09-08-gradient.svg"
+    },
+    {
+      "id": "VIS-09",
+      "target": "文字",
+      "problem": "文字の中で別の絵や映像を動かしたい",
+      "desired_look": "字形だけが窓になり、その内部に別の画が見える",
+      "primary": "09-08-gradient",
+      "alternatives": [],
+      "application": "応用：グラデーション面を画像・動画に置き換え、字形のclipPathまたはマスクで切り抜く。既存見本は文字の塗りであり動画マスクの完成例ではない。",
+      "status": "adaptation_not_rendered",
+      "before": "dist/svg/09-08-gradient-before.svg",
+      "after": "dist/svg/09-08-gradient.svg"
+    },
+    {
+      "id": "VIS-10",
+      "target": "文字",
+      "problem": "歌詞に帯をつけて画面をデザインしたい",
+      "desired_look": "文字と帯が一体化し、帯に色・縁・奥行きがある",
+      "primary": "03-02-frosted",
+      "alternatives": [
+        "01-03-layered",
+        "08-08-layered",
+        "09-07-outlines"
+      ],
+      "application": "応用：文字の後ろの帯を独立した形状にし、帯へガラス・多層色・縁を適用する。帯付き歌詞の完成見本ではない。",
+      "status": "adaptation_not_rendered",
+      "before": "dist/svg/03-02-frosted-before.svg",
+      "after": "dist/svg/03-02-frosted.svg"
+    },
+    {
+      "id": "VIS-11",
+      "target": "文字",
+      "problem": "人物の前後に文字を通したい",
+      "desired_look": "人物と文字が同じ空間にあり、一部が隠れる",
+      "primary": "09-03-extruded",
+      "alternatives": [],
+      "application": "応用：背面文字→人物マット→前面文字の順で合成する。立体文字の見本は材質参考のみ。人物マットは別途用意する。",
+      "status": "adaptation_not_rendered",
+      "before": "dist/svg/09-03-extruded-before.svg",
+      "after": "dist/svg/09-03-extruded.svg"
+    },
+    {
+      "id": "VIS-12",
+      "target": "図形・帯",
+      "problem": "ベタ塗りの丸や四角が安っぽい",
+      "desired_look": "面の中心と縁で光が変わり、厚みがある",
+      "primary": "06-07-curved",
+      "alternatives": [
+        "01-03-layered",
+        "06-01-bevel"
+      ],
+      "application": "形状を保持し、面の陰影、縁、接地影を分離する。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/06-07-curved-before.svg",
+      "after": "dist/svg/06-07-curved.svg"
+    },
+    {
+      "id": "VIS-13",
+      "target": "図形・帯",
+      "problem": "透明なUIや説明面が欲しい",
+      "desired_look": "背面が透け、縁だけが反射する",
+      "primary": "03-01-clear",
+      "alternatives": [
+        "03-03-tinted",
+        "03-02-frosted"
+      ],
+      "application": "半透明面、外周線、反射を重ねる。曇りガラス見本は背景の複製による疑似ぼかし。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/03-01-clear-before.svg",
+      "after": "dist/svg/03-01-clear.svg"
+    },
+    {
+      "id": "VIS-14",
+      "target": "図形・帯",
+      "problem": "図形がプラスチックの塊に見える",
+      "desired_look": "鋭い面の切り替わりで宝石のような形になる",
+      "primary": "03-04-crystal",
+      "alternatives": [
+        "03-05-diamond",
+        "03-06-internal"
+      ],
+      "application": "形状内部をファセットに分け、面ごとに明度を変える。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/03-04-crystal-before.svg",
+      "after": "dist/svg/03-04-crystal.svg"
+    },
+    {
+      "id": "VIS-15",
+      "target": "図形・帯",
+      "problem": "図形を未来的な虹色の素材にしたい",
+      "desired_look": "角度感のある虹色の反射と細い干渉線",
+      "primary": "04-02-hologram",
+      "alternatives": [
+        "04-01-polarized",
+        "02-05-titanium"
+      ],
+      "application": "虹色の多段色と干渉線を重ねる。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/04-02-hologram-before.svg",
+      "after": "dist/svg/04-02-hologram.svg"
+    },
+    {
+      "id": "VIS-16",
+      "target": "図形・帯",
+      "problem": "素材表面が均一すぎる",
+      "desired_look": "微細な粒や傷で面に手触りが出る",
+      "primary": "05-08-grain",
+      "alternatives": [
+        "05-09-scratches",
+        "02-06-hairline"
+      ],
+      "application": "質感を面内にクリップし、粒や線のサイズを出力解像度に合わせる。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/05-08-grain-before.svg",
+      "after": "dist/svg/05-08-grain.svg"
+    },
+    {
+      "id": "VIS-17",
+      "target": "図形・帯",
+      "problem": "柔らかく高級な面にしたい",
+      "desired_look": "布のように細長い反射が流れる",
+      "primary": "05-03-silk",
+      "alternatives": [
+        "05-04-velvet",
+        "04-03-iridescence"
+      ],
+      "application": "長い明暗帯や淡い反射を素材の形に合わせる。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/05-03-silk-before.svg",
+      "after": "dist/svg/05-03-silk.svg"
+    },
+    {
+      "id": "VIS-18",
+      "target": "図形・帯",
+      "problem": "光沢のある塗装面にしたい",
+      "desired_look": "深い色に白い窓反射が乗る",
+      "primary": "04-07-enamel",
+      "alternatives": [
+        "07-05-reflection",
+        "07-04-specular"
+      ],
+      "application": "塗装色と曲面の反射を別のパスとして配置する。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/04-07-enamel-before.svg",
+      "after": "dist/svg/04-07-enamel.svg"
+    },
+    {
+      "id": "VIS-19",
+      "target": "枠・装飾",
+      "problem": "ただの白枠が地味",
+      "desired_look": "異なる太さと色の線が重なり、断面感が出る",
+      "primary": "08-08-layered",
+      "alternatives": [
+        "06-06-layers",
+        "08-01-metal"
+      ],
+      "application": "外枠・内枠・細線・角のアクセントを別レイヤーで設計する。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/08-08-layered-before.svg",
+      "after": "dist/svg/08-08-layered.svg"
+    },
+    {
+      "id": "VIS-20",
+      "target": "枠・装飾",
+      "problem": "豪華な紋章や王装に合う枠が欲しい",
+      "desired_look": "彫金と宝石留めのような装飾が周囲を囲む",
+      "primary": "08-01-metal",
+      "alternatives": [
+        "08-05-gothic",
+        "10-02-jewel"
+      ],
+      "application": "中心の人物を残し、角・縁・紋章に装飾を集める。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/08-01-metal-before.svg",
+      "after": "dist/svg/08-01-metal.svg"
+    },
+    {
+      "id": "VIS-21",
+      "target": "枠・装飾",
+      "problem": "直線的で洗練された高級感が欲しい",
+      "desired_look": "段差のある角と放射状の幾何学装飾",
+      "primary": "08-03-deco",
+      "alternatives": [
+        "08-08-layered"
+      ],
+      "application": "反復する線と対称的な角を用いる。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/08-03-deco-before.svg",
+      "after": "dist/svg/08-03-deco.svg"
+    },
+    {
+      "id": "VIS-22",
+      "target": "枠・装飾",
+      "problem": "曲線や植物的な美しさが欲しい",
+      "desired_look": "茎や葉のような曲線が画面を包む",
+      "primary": "08-04-nouveau",
+      "alternatives": [
+        "08-02-carved"
+      ],
+      "application": "曲線を反復・対称配置して主役の周囲を構成する。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/08-04-nouveau-before.svg",
+      "after": "dist/svg/08-04-nouveau.svg"
+    },
+    {
+      "id": "VIS-23",
+      "target": "枠・装飾",
+      "problem": "SF画面の計器・照準らしさを出したい",
+      "desired_look": "走査線と照準があるHUD風の透過枠",
+      "primary": "08-09-tactical",
+      "alternatives": [
+        "08-10-circuit",
+        "08-12-holo"
+      ],
+      "application": "実際に情報を置く場所と装飾線を分け、透過枠を重ねる。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/08-09-tactical-before.svg",
+      "after": "dist/svg/08-09-tactical.svg"
+    },
+    {
+      "id": "VIS-24",
+      "target": "光・映像",
+      "problem": "逆光で主役の輪郭だけ浮かせたい",
+      "desired_look": "暗い面の外周だけに強い光が回る",
+      "primary": "07-01-rim",
+      "alternatives": [
+        "07-03-glow"
+      ],
+      "application": "対象の輪郭に細い光と柔らかなにじみを重ねる。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/07-01-rim-before.svg",
+      "after": "dist/svg/07-01-rim.svg"
+    },
+    {
+      "id": "VIS-25",
+      "target": "光・映像",
+      "problem": "強拍で光が画面を横切る感じが欲しい",
+      "desired_look": "細長い光条が横方向に走る",
+      "primary": "07-09-anamorphic",
+      "alternatives": [
+        "07-13-lensflare",
+        "07-14-trails"
+      ],
+      "application": "応用：既存光条・光軌跡を配置し、映像側で強拍にピークを合わせる。音解析は見本に含まれない。",
+      "status": "adaptation_not_rendered",
+      "before": "dist/svg/07-09-anamorphic-before.svg",
+      "after": "dist/svg/07-09-anamorphic.svg"
+    },
+    {
+      "id": "VIS-26",
+      "target": "光・映像",
+      "problem": "空間に浮遊する光や奥行きが欲しい",
+      "desired_look": "大小の光球や光塵が異なる距離に見える",
+      "primary": "07-11-bokeh",
+      "alternatives": [
+        "07-12-dust",
+        "07-10-godrays"
+      ],
+      "application": "主役の前後に明度・サイズ・ぼけの異なる光を分けて配置する。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/07-11-bokeh-before.svg",
+      "after": "dist/svg/07-11-bokeh.svg"
+    },
+    {
+      "id": "VIS-27",
+      "target": "光・映像",
+      "problem": "画面がノイズで歪むように見せたい",
+      "desired_look": "輪郭の赤とシアンがずれて見える",
+      "primary": "07-08-aberration",
+      "alternatives": [
+        "04-06-plasma",
+        "05-08-grain"
+      ],
+      "application": "RGBの輪郭ずれを短い区間に使い、必要に応じてノイズを重ねる。実映像全体の変位は別処理。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/07-08-aberration-before.svg",
+      "after": "dist/svg/07-08-aberration.svg"
+    },
+    {
+      "id": "VIS-28",
+      "target": "光・映像",
+      "problem": "画面を割るように次のシーンへ切り替えたい",
+      "desired_look": "斜めの形が画面を覆い、次の映像を開く",
+      "primary": "10-07-shutter",
+      "alternatives": [
+        "10-08-liquid-reveal",
+        "10-09-halftone"
+      ],
+      "application": "転換素材が画面を覆う時点で背面ショットを切り替える。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/10-07-shutter-before.svg",
+      "after": "dist/svg/10-07-shutter.svg"
+    },
+    {
+      "id": "VIS-29",
+      "target": "光・映像",
+      "problem": "加速や衝撃を画面全体で感じさせたい",
+      "desired_look": "中心へ向かう放射線で速度が伝わる",
+      "primary": "10-10-speedlines",
+      "alternatives": [
+        "07-14-trails",
+        "07-09-anamorphic"
+      ],
+      "application": "放射方向を主役や移動方向に合わせ、映像側でピークを設定する。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/10-10-speedlines-before.svg",
+      "after": "dist/svg/10-10-speedlines.svg"
+    },
+    {
+      "id": "VIS-30",
+      "target": "光・映像",
+      "problem": "音楽が枠そのものを動かす映像にしたい",
+      "desired_look": "細いバーや軌道が画面の周囲で変化する",
+      "primary": "08-18-equalizer",
+      "alternatives": [
+        "08-17-orbit"
+      ],
+      "application": "応用：既存見本は手続き型の動き。実音源との同期は解析値で映像側から駆動する。",
+      "status": "adaptation_not_rendered",
+      "before": "dist/svg/08-18-equalizer-before.svg",
+      "after": "dist/svg/08-18-equalizer.svg"
+    },
+    {
+      "id": "VIS-31",
+      "target": "全体構成",
+      "problem": "タイトル・背景・装飾がばらばらに見える",
+      "desired_look": "一つのモチーフを軸に画面全体がまとまる",
+      "primary": "10-01-celestial",
+      "alternatives": [
+        "10-03-nocturne",
+        "10-04-silk",
+        "10-06-aurora"
+      ],
+      "application": "完成カードの主題・余白・材質・装飾の関係を参照し、素材を置換する。",
+      "status": "existing_study_reference",
+      "before": "dist/svg/10-01-celestial-before.svg",
+      "after": "dist/svg/10-01-celestial.svg"
+    }
+  ]
+}

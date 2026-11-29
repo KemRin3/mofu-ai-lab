@@ -4,6 +4,12 @@ An offline visual catalog of SVG materials, lighting, typography, ornamental fra
 
 **[Open the catalog](dist/index.html)** — download this directory and open `index.html` or `dist/index.html` in Chrome or Edge. On GitHub, HTML files are shown as source; download them for local viewing or use an independently configured static host. No server, package installation, or network connection is needed to browse.
 
+## Visual intent lookup / 視覚表現逆引き図鑑
+
+[加工前後を見ながら逆引きする](dist/visual-lookup.html) · [文章版](visual-lookup.md) · [AI用JSON](visual-lookup.json)
+
+技法名を知らなくても、文字・帯・図形・枠・光などの欲しい見た目から既存SVG技法を選べる31件の索引。既存見本と未レンダの応用案を区別します。
+
 ## Contents
 
 - 96 implemented studies across 10 categories, including gradients, metals, glass/gems, optical materials, surface textures, dimensional shading, lights, frames, typography, and compositions.
