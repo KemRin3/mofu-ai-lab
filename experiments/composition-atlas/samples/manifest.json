@@ -40,5 +40,111 @@
       },
       "review": "中央配置と横向きの歩行姿勢を反映。ガイドより人物がやや小さい。"
     }
+  },
+  "layout-02": {
+    "text": {
+      "status": "generated",
+      "image": "images/layout-02-text.webp",
+      "reference": null,
+      "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. When people are called for, use an adult traveler in a short ochre jacket and dark trousers as the principal figure. For object or landscape compositions retain the specified subject. No captions, guides or arrows. face at upper-left thirds intersection, shoreline along lower third, open landscape on right",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "人物は左の三分割線付近。背景の帆船は描かれなかった。"
+    },
+    "guided": {
+      "status": "generated",
+      "image": "images/layout-02-guided.webp",
+      "reference": "references/layout-02.png",
+      "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. When people are called for, use an adult traveler in a short ochre jacket and dark trousers as the principal figure. For object or landscape compositions retain the specified subject. No captions, guides or arrows. face at upper-left thirds intersection, shoreline along lower third, open landscape on right",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "左の人物と右の小さな帆船を再現した。"
+    }
+  },
+  "layout-03": {
+    "text": {
+      "status": "generated",
+      "image": "images/layout-03-text.webp",
+      "reference": null,
+      "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. When people are called for, use an adult traveler in a short ochre jacket and dark trousers as the principal figure. For object or landscape compositions retain the specified subject. No captions, guides or arrows. single sail tip at 62 percent of frame width and 38 percent of frame height, long quiet shore below",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "帆船が左にあり、指定した右側の黄金分割交点から外れた。余分な旅人が主役になった。"
+    },
+    "guided": {
+      "status": "generated",
+      "image": "images/layout-03-guided.webp",
+      "reference": "references/layout-03.png",
+      "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. When people are called for, use an adult traveler in a short ochre jacket and dark trousers as the principal figure. For object or landscape compositions retain the specified subject. No captions, guides or arrows. single sail tip at 62 percent of frame width and 38 percent of frame height, long quiet shore below",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "帆船は右側の指定位置に近い。左岸にガイドにない旅人が加わった。"
+    }
+  },
+  "layout-04": {
+    "text": {
+      "status": "generated",
+      "image": "images/layout-04-text.webp",
+      "reference": null,
+      "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. When people are called for, use an adult traveler in a short ochre jacket and dark trousers as the principal figure. For object or landscape compositions retain the specified subject. No captions, guides or arrows. complete standing person just inside left border, narrow sliver between shoulder and frame, remaining wall empty",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "大きな右余白は反映。左端の人物は頭部と脚が切れ、参照より大きい。"
+    }
   }
 }
