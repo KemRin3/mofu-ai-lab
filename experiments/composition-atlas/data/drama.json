@@ -1,0 +1,2090 @@
+[
+  {
+    "id": "drama-01",
+    "name": "巨大な手前の掌",
+    "en": "Palm against the lens",
+    "category": "フック構図",
+    "tags": [
+      "短縮",
+      "手",
+      "近接"
+    ],
+    "note": "掌を左手前いっぱいに広げ、顔を右奥に残す。指の間から顔を探す動きが生まれる。",
+    "effect": "指の間から顔を探す動きが生まれる",
+    "use": "拒絶、呼び止める瞬間",
+    "placement": "掌を左手前いっぱいに広げ、顔を右奥に残す",
+    "occupancy": "掌45%、人物高40%",
+    "camera": "掌すれすれの広角",
+    "depth": "手、張った腕、肩の順に急縮小",
+    "gaze": "開いた指から奥の顔へ",
+    "positive": "spread palm filling the left half very close to the lens, wrist receding toward a small face at upper right",
+    "negative": "frontal neutral portrait",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"145\" width=\"320\" height=\"55\" fill=\"#a9b5ba\"/><g transform=\"translate(236 153) rotate(0) scale(-1.3 1.3)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M222 125L123 136 101 163 229 137Z\" fill=\"#8295a2\"/><path d=\"M120 156Q92 179 59 157L17 132Q10 120 20 120L56 134 12 85Q7 75 17 75L68 120 33 43Q33 32 44 39L82 108 69 23Q70 12 80 21L97 104 108 42Q114 31 120 42L117 111Q143 91 153 94Q157 101 140 119Z\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M28 67L109 133 230 116\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-02"
+    ],
+    "combinations": [
+      "drama-68"
+    ]
+  },
+  {
+    "id": "drama-02",
+    "name": "靴底から見上げる",
+    "en": "Sole-first foreshortening",
+    "category": "フック構図",
+    "tags": [
+      "超近接",
+      "靴",
+      "煽り"
+    ],
+    "note": "踏み出した靴底を下辺に、膝と顔を上方に重ねる。踏み込む距離を体感させる。",
+    "effect": "踏み込む距離を体感させる",
+    "use": "ダンスの踏み込み",
+    "placement": "踏み出した靴底を下辺に、膝と顔を上方に重ねる",
+    "occupancy": "靴底幅45%、頭幅5%",
+    "camera": "床面から斜め上",
+    "depth": "靴底がすねを隠し、頭が最奥",
+    "gaze": "靴の縫い目から頭へ",
+    "positive": "large shoe sole facing the camera at bottom center, shin overlaps knee, tiny head above the knee",
+    "negative": "side view of both shoes",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><g transform=\"translate(168 133) rotate(0) scale(1.3 1.3)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M179 90L132 130 160 168 193 110Z\" fill=\"#8295a2\"/><path d=\"M63 200Q55 169 85 141L131 116Q159 104 174 123Q186 153 156 175L137 200Z\" fill=\"#283748\"/><path d=\"M83 178l50 -42m-33 48 49 -42\" fill=\"none\" stroke=\"#bfccd1\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "overlay": "<path d=\"M78 190L154 139 169 61\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-01"
+    ],
+    "combinations": [
+      "drama-38"
+    ]
+  },
+  {
+    "id": "drama-03",
+    "name": "巨大な顔の輪郭切断",
+    "en": "Cropped profile wall",
+    "category": "フック構図",
+    "tags": [
+      "横顔",
+      "切断",
+      "対比"
+    ],
+    "note": "前景の横顔を左辺と上下辺で切り、鼻先の向こうに人物を置く。風景の縁が顔だと気づかせる。",
+    "effect": "風景の縁が顔だと気づかせる",
+    "use": "見張り、再会",
+    "placement": "前景の横顔を左辺と上下辺で切り、鼻先の向こうに人物を置く",
+    "occupancy": "横顔40%、遠い人物高20%",
+    "camera": "横顔の頬と同じ高さ",
+    "depth": "頬の輪郭と遠い全身の二層",
+    "gaze": "鼻先から遠景の人物へ",
+    "positive": "an enormous cropped profile forms the entire left border, small standing figure beyond the nose in open space",
+    "negative": "complete foreground head inside frame",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"147\" width=\"320\" height=\"53\" fill=\"#a9b5ba\"/><g transform=\"translate(252 151) rotate(0) scale(0.7 0.7)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M0 0H101Q131 22 119 54L156 95Q160 104 133 108L137 120 128 125 136 132Q143 144 120 151Q100 153 98 200H0Z\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M125 57L155 96 251 118\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-13"
+    ],
+    "combinations": [
+      "drama-68"
+    ]
+  },
+  {
+    "id": "drama-04",
+    "name": "掌上の遠景人物",
+    "en": "Forced perspective perch",
+    "category": "フック構図",
+    "tags": [
+      "強制遠近",
+      "接点",
+      "錯視"
+    ],
+    "note": "手前の掌の縁に遠い人物の足を接する。二つの距離が一瞬つながって見える。",
+    "effect": "二つの距離が一瞬つながって見える",
+    "use": "旅の遊び、巨人の掌",
+    "placement": "手前の掌の縁に遠い人物の足を接する",
+    "occupancy": "腕と掌35%、人物高24%",
+    "camera": "二つの接点を同じ画素高にそろえる",
+    "depth": "掌と人物の間に広い実距離",
+    "gaze": "腕から接点を経て頭へ",
+    "positive": "open palm stretching in from left, distant person's feet precisely touch the palm contour in projection, landscape visible behind",
+    "negative": "gap between feet and palm",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 135v-33h17v13h15v-39h21v31h12v-12h19v22h12v-34h18v17h24v-30h20v40h15v-23h20v17h22v-32h23v45h24v-51h16v27h24v-13h18V200H0Z\" fill=\"#bfccd1\"/><g transform=\"translate(207 119) rotate(0) scale(0.8 0.8)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M0 135Q71 136 101 122L125 107Q132 105 132 113L123 124 212 118Q232 115 232 122Q227 131 194 138L119 165 0 185Z\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M34 149L125 134 207 119V75\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-17"
+    ],
+    "combinations": [
+      "drama-43"
+    ]
+  },
+  {
+    "id": "drama-05",
+    "name": "建築をまたぐ巨人",
+    "en": "Giant straddling the skyline",
+    "category": "フック構図",
+    "tags": [
+      "異常スケール",
+      "街",
+      "巨人"
+    ],
+    "note": "巨人の両脚の間に屋根と小さな家並みを見せる。建物が身体の尺度になる。",
+    "effect": "建物が身体の尺度になる",
+    "use": "巨大生物、幻想都市",
+    "placement": "巨人の両脚の間に屋根と小さな家並みを見せる",
+    "occupancy": "人物高90%、家屋高15%",
+    "camera": "街路から見上げる",
+    "depth": "巨人の胴を屋根の後ろ、一部の足を手前に置く",
+    "gaze": "屋根から脚を上り頭へ",
+    "positive": "giant figure straddling rows of houses, both legs on opposite sides of rooftops, roofs overlap shins",
+    "negative": "rooftops taller than the giant",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><g transform=\"translate(155 182) rotate(0) scale(2.85 2.85)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M0 164v-33h17v13h15v-39h21v31h12v-12h19v22h12v-34h18v17h24v-30h20v40h15v-23h20v17h22v-32h23v45h24v-51h16v27h24v-13h18V200H0Z\" fill=\"#bfccd1\"/><path d=\"M26 168L53 148 80 168V192H26Z\" fill=\"#8295a2\"/><path d=\"M213 161L246 142 277 161V190H213Z\" fill=\"#8295a2\"/>",
+    "overlay": "<path d=\"M52 149L156 23 247 143\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-24"
+    ],
+    "combinations": [
+      "drama-13"
+    ]
+  },
+  {
+    "id": "drama-06",
+    "name": "天井を歩く人",
+    "en": "Ceiling walker",
+    "category": "フック構図",
+    "tags": [
+      "重力",
+      "反転",
+      "室内"
+    ],
+    "note": "天井に逆さの足を接地させ、床の椅子を正立させる。上下の基準を二つ同時に読ませる。",
+    "effect": "上下の基準を二つ同時に読ませる",
+    "use": "異世界の室内",
+    "placement": "天井に逆さの足を接地させ、床の椅子を正立させる",
+    "occupancy": "逆さ人物高45%",
+    "camera": "室内を水平に正面視",
+    "depth": "手前の天井梁と奥の家具を分離",
+    "gaze": "足の接点と床の椅子を往復",
+    "positive": "upside-down person walking on the ceiling with feet touching its underside, upright chair on the floor below",
+    "negative": "both figures upright on floor",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"24\" fill=\"#8295a2\"/><rect x=\"0\" y=\"163\" width=\"320\" height=\"37\" fill=\"#a9b5ba\"/><g transform=\"translate(130 25) rotate(180) scale(1.55 1.55)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M225 116h8v32h25v8h-4v19h-5v-19h-16v19h-5Z\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M40 25H212M129 26V118M208 163H289\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-07"
+    ],
+    "combinations": [
+      "drama-71"
+    ]
+  },
+  {
+    "id": "drama-07",
+    "name": "壁と床の二重重力",
+    "en": "Two-axis gravity",
+    "category": "フック構図",
+    "tags": [
+      "直角",
+      "錯視",
+      "重力"
+    ],
+    "note": "床の人物と側壁の人物を直角に立たせる。同じ部屋で重力の向きが分かれる。",
+    "effect": "同じ部屋で重力の向きが分かれる",
+    "use": "夢の廊下、MV",
+    "placement": "床の人物と側壁の人物を直角に立たせる",
+    "occupancy": "各人物高35%相当",
+    "camera": "部屋の内角を正面に置く",
+    "depth": "側壁と床を異なる接地面として見せる",
+    "gaze": "二つの接地点を直角にたどる",
+    "positive": "one figure stands on the floor, another stands horizontally with feet planted on the vertical right wall, shared room corner",
+    "negative": "two parallel upright bodies",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"166\" width=\"320\" height=\"34\" fill=\"#a9b5ba\"/><rect x=\"283\" y=\"0\" width=\"37\" height=\"200\" fill=\"#bfccd1\"/><g transform=\"translate(108 166) rotate(0) scale(1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(282 80) rotate(-90) scale(1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M106 165V105M282 80H216\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-20"
+    ],
+    "combinations": [
+      "drama-66"
+    ]
+  },
+  {
+    "id": "drama-08",
+    "name": "画面外からの巨大な影",
+    "en": "Offscreen giant shadow",
+    "category": "フック構図",
+    "tags": [
+      "影",
+      "画面外",
+      "予兆"
+    ],
+    "note": "画面内の人物に画面外から巨大な頭と肩の影を差しかける。影の主の姿を想像させる。",
+    "effect": "影の主の姿を想像させる",
+    "use": "到来の予兆",
+    "placement": "画面内の人物に画面外から巨大な頭と肩の影を差しかける",
+    "occupancy": "影55%、人物高30%",
+    "camera": "壁面をほぼ正面から",
+    "depth": "壁に落ちた影と手前の人物",
+    "gaze": "影の輪郭から足元の人物へ",
+    "positive": "huge head-and-shoulders shadow entering from upper left across the wall, tiny figure at lower right, shadow caster outside frame",
+    "negative": "visible foreground shadow caster",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"164\" width=\"320\" height=\"36\" fill=\"#a9b5ba\"/><path d=\"M0 0H147Q186 16 167 44L185 62 170 66Q170 92 149 91L142 108Q196 113 223 162H0Z\" fill=\"#8295a2\"/><g transform=\"translate(239 171) rotate(0) scale(1 1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M24 30L170 67 239 115\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-62"
+    ],
+    "combinations": [
+      "drama-18"
+    ]
+  },
+  {
+    "id": "drama-09",
+    "name": "隙間だけの目撃",
+    "en": "Narrow-slit witness",
+    "category": "フック構図",
+    "tags": [
+      "覗き",
+      "遮蔽",
+      "集中"
+    ],
+    "note": "左右の不透明な扉で画面を覆い、縦の隙間だけに目撃対象を残す。狭い視野に注意を強制する。",
+    "effect": "狭い視野に注意を強制する",
+    "use": "盗み見、密室",
+    "placement": "左右の不透明な扉で画面を覆い、縦の隙間だけに目撃対象を残す",
+    "occupancy": "開口幅15%",
+    "camera": "扉の継ぎ目すれすれ",
+    "depth": "扉と遠い廊下の二層",
+    "gaze": "扉の縦縁から隙間の顔へ",
+    "positive": "opaque door leaves cover both sides, a single narrow vertical opening reveals a face and part of a torso in a distant hall",
+    "negative": "wide unobstructed doorway",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"93\" width=\"320\" height=\"107\" fill=\"#a9b5ba\"/><path d=\"M0 200L157 93h10L320 200Z\" fill=\"#8295a2\"/><g transform=\"translate(160 166) rotate(0) scale(1.65 1.65)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"0\" y=\"0\" width=\"135\" height=\"200\" fill=\"#283748\"/><rect x=\"184\" y=\"0\" width=\"136\" height=\"200\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M133 20V182M186 20V182\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-57"
+    ],
+    "combinations": [
+      "drama-45"
+    ]
+  },
+  {
+    "id": "drama-10",
+    "name": "頭上の偏荷重",
+    "en": "Overhead visual load",
+    "category": "フック構図",
+    "tags": [
+      "重量",
+      "懸垂",
+      "緊張"
+    ],
+    "note": "上端に重い岩塊を偏らせ、その下に小さな人影を残す。落下しそうな余白に緊張が生じる。",
+    "effect": "落下しそうな余白に緊張が生じる",
+    "use": "洞窟、危うい均衡",
+    "placement": "上端に重い岩塊を偏らせ、その下に小さな人影を残す",
+    "occupancy": "岩塊45%、人物高18%",
+    "camera": "岩の下面が見える高さ",
+    "depth": "広い空隙を挟む二層",
+    "gaze": "岩の尖端から人物へ垂下",
+    "positive": "heavy irregular overhang fills the upper right, small figure directly below its lowest tip, broad clear gap between them",
+    "negative": "boulder resting on ground",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"171\" width=\"320\" height=\"29\" fill=\"#a9b5ba\"/><path d=\"M65 0H320V100L277 85 245 104 221 81 184 77 161 49 104 40Z\" fill=\"#283748\"/><g transform=\"translate(245 171) rotate(0) scale(0.6 0.6)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M246 101V138M80 8L242 99\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-26"
+    ],
+    "combinations": [
+      "drama-55"
+    ]
+  },
+  {
+    "id": "drama-11",
+    "name": "落ちかけた縁の重心",
+    "en": "Precarious edge balance",
+    "category": "フック構図",
+    "tags": [
+      "不安定",
+      "崖",
+      "重心"
+    ],
+    "note": "せり出した足場の先に人物の重心を出す。支持面と体重のずれを意識させる。",
+    "effect": "支持面と体重のずれを意識させる",
+    "use": "綱渡り、決断の瞬間",
+    "placement": "せり出した足場の先に人物の重心を出す",
+    "occupancy": "人物高40%、足場幅50%",
+    "camera": "横から水平に撮る",
+    "depth": "足場の先を空中に孤立させる",
+    "gaze": "岩の水平線から傾く上体へ",
+    "positive": "figure leaning far beyond the end of a narrow ledge, rear foot touches its tip, open drop below the torso",
+    "negative": "both feet centered on wide platform",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 136L152 129 161 134 98 151 79 200H0Z\" fill=\"#8295a2\"/><g transform=\"translate(156 132) rotate(27) scale(1.35 1.35)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M153 131H194M185 59V151\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-26"
+    ],
+    "combinations": [
+      "drama-27"
+    ]
+  },
+  {
+    "id": "drama-12",
+    "name": "奥行き軸の交差点",
+    "en": "Crossed depth corridors",
+    "category": "フック構図",
+    "tags": [
+      "二軸",
+      "交差",
+      "通路"
+    ],
+    "note": "手前の斜路を横切る方向に奥の通路を通す。どちらの空間に続くか迷わせる。",
+    "effect": "どちらの空間に続くか迷わせる",
+    "use": "立体交差、迷宮",
+    "placement": "手前の斜路を横切る方向に奥の通路を通す",
+    "occupancy": "通路2本で約55%",
+    "camera": "二本の通路を斜めに見る",
+    "depth": "近い斜路が奥の通路を部分遮蔽",
+    "gaze": "交差部から二つの消失方向へ",
+    "positive": "foreground elevated walkway runs toward upper left, second passage beneath recedes toward upper right, separate vanishing directions",
+    "negative": "both passages sharing one vanishing point",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 180L265 58 303 54 101 200H0Z\" fill=\"#bfccd1\"/><path d=\"M20 42L52 46 320 143V197Z\" fill=\"#8295a2\"/><path d=\"M19 37L320 136\" fill=\"none\" stroke=\"#283748\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(188 104) rotate(0) scale(0.5 0.5)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M296 171L27 43M26 187L283 56\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-20"
+    ],
+    "combinations": [
+      "drama-48"
+    ]
+  },
+  {
+    "id": "drama-13",
+    "name": "足元だけの登場",
+    "en": "Entrance by feet alone",
+    "category": "フック構図",
+    "tags": [
+      "切断",
+      "登場",
+      "脚間"
+    ],
+    "note": "上辺で身体を切り、目前に降り立った両足と奥の目撃者を並べる。顔を隠して到着の衝撃を伝える。",
+    "effect": "顔を隠して到着の衝撃を伝える",
+    "use": "舞台登場",
+    "placement": "上辺で身体を切り、目前に降り立った両足と奥の目撃者を並べる",
+    "occupancy": "前景脚45%、遠景人物高20%",
+    "camera": "床すれすれで奥へ水平",
+    "depth": "前景の脚の間に目撃者を置く",
+    "gaze": "大きな靴から脚間の顔へ",
+    "positive": "two massive arriving boots and trouser legs cropped by the top edge, small witness visible between the boots at floor level",
+    "negative": "full body visible in foreground",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"156\" width=\"320\" height=\"44\" fill=\"#a9b5ba\"/><g transform=\"translate(162 153) rotate(0) scale(0.7 0.7)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M16 0H82L79 131 106 151Q113 164 97 166H23L26 136ZM215 0H269L268 134 299 153Q303 167 280 168H211Z\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M79 141L162 115 218 144\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-03"
+    ],
+    "combinations": [
+      "drama-57"
+    ]
+  },
+  {
+    "id": "drama-14",
+    "name": "目の中の風景",
+    "en": "Landscape inside an eye",
+    "category": "フック構図",
+    "tags": [
+      "近接",
+      "虹彩",
+      "反射"
+    ],
+    "note": "大写しの目の虹彩だけに遠景の地平線を映す。微小な反射が別の空間への入口に見える。",
+    "effect": "微小な反射が別の空間への入口に見える",
+    "use": "記憶、発見",
+    "placement": "大写しの目の虹彩だけに遠景の地平線を映す",
+    "occupancy": "目の幅90%、虹彩径30%",
+    "camera": "瞳と同じ高さの接写",
+    "depth": "眼球表面と映り込む景観",
+    "gaze": "まぶたの曲線が虹彩に収束",
+    "positive": "single eye filling frame, distant mountain skyline reflected entirely within the circular iris, eyelids enclosing the reflection",
+    "negative": "landscape outside the eye only",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M8 105Q139 -17 312 95Q164 215 8 105Z\" fill=\"#8295a2\"/><path d=\"M27 103Q150 19 292 96Q160 171 27 103Z\" fill=\"#e4e9e6\"/><ellipse cx=\"158\" cy=\"98\" rx=\"47\" ry=\"42\" fill=\"#283748\"/><path d=\"M114 106L136 85 148 96 170 68 199 102Q193 132 161 136Q129 137 114 106Z\" fill=\"#bfccd1\"/><ellipse cx=\"177\" cy=\"75\" rx=\"6\" ry=\"5\" fill=\"#fff\"/>",
+    "overlay": "<path d=\"M16 102Q148 26 296 96M111 98a47 42 0 1 0 94 0\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-60"
+    ],
+    "combinations": [
+      "drama-67"
+    ]
+  },
+  {
+    "id": "drama-15",
+    "name": "視界を横切る巨大輪",
+    "en": "Oversized rim occlusion",
+    "category": "フック構図",
+    "tags": [
+      "車輪",
+      "遮蔽",
+      "放射"
+    ],
+    "note": "近距離の車輪を左右と下で切り、スポーク越しに遠い人を見せる。細切れの風景を一枚に結び直させる。",
+    "effect": "細切れの風景を一枚に結び直させる",
+    "use": "自転車競技、工房",
+    "placement": "近距離の車輪を左右と下で切り、スポーク越しに遠い人を見せる",
+    "occupancy": "車輪直径は画面高の150%",
+    "camera": "車軸の高さから横方向",
+    "depth": "スポークと人物の間に距離を置く",
+    "gaze": "放射の合間から人物へ",
+    "positive": "oversized wheel cropped on three edges, spokes sweep across frame, distant mechanic visible through one opening",
+    "negative": "entire wheel in frame",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"140\" width=\"320\" height=\"60\" fill=\"#a9b5ba\"/><g transform=\"translate(242 141) rotate(0) scale(0.8 0.8)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><ellipse cx=\"92\" cy=\"173\" rx=\"13\" ry=\"13\" fill=\"#283748\"/><path d=\"M-40 57Q104 -44 236 57Q316 124 287 202\" fill=\"none\" stroke=\"#283748\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 173L-9 49M92 173L52 16M92 173L134 12M92 173L204 37M92 173L257 81M92 173L288 139M92 173L292 198\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "overlay": "<path d=\"M91 173L239 111\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-09"
+    ],
+    "combinations": [
+      "drama-34"
+    ]
+  },
+  {
+    "id": "drama-16",
+    "name": "水平線の段違い",
+    "en": "Dislocated horizon",
+    "category": "フック構図",
+    "tags": [
+      "段差",
+      "分断",
+      "水平線"
+    ],
+    "note": "中央の垂直な境界を境に同じ海の水平線を大きくずらす。一続きの風景に裂け目を作る。",
+    "effect": "一続きの風景に裂け目を作る",
+    "use": "記憶のずれ、広告",
+    "placement": "中央の垂直な境界を境に同じ海の水平線を大きくずらす",
+    "occupancy": "面の幅は各50%",
+    "camera": "正面から水平に二面を見渡す",
+    "depth": "水平線の高さが面ごとに変わる",
+    "gaze": "海面の線を追って段差に止まる",
+    "positive": "single continuous coastline split by a vertical seam, horizon abruptly jumps upward on one side while the shore pattern aligns below",
+    "negative": "continuous level horizon",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"117\" width=\"160\" height=\"83\" fill=\"#8295a2\"/><rect x=\"160\" y=\"58\" width=\"160\" height=\"142\" fill=\"#8295a2\"/><path d=\"M0 174Q82 154 159 170T320 158V200H0Z\" fill=\"#a9b5ba\"/><ellipse cx=\"241\" cy=\"30\" rx=\"11\" ry=\"11\" fill=\"#bfccd1\"/>",
+    "overlay": "<path d=\"M20 117H160V58H303\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-66"
+    ],
+    "combinations": [
+      "drama-59"
+    ]
+  },
+  {
+    "id": "drama-17",
+    "name": "巨像の指先だけ",
+    "en": "Colossus fingertip",
+    "category": "フック構図",
+    "tags": [
+      "部分",
+      "巨大化",
+      "寸前"
+    ],
+    "note": "上端から垂れた指先の下に小さな人物を立たせる。画面に収まらない全体を想像させる。",
+    "effect": "画面に収まらない全体を想像させる",
+    "use": "巨像、超越者",
+    "placement": "上端から垂れた指先の下に小さな人物を立たせる",
+    "occupancy": "指35%、人物高15%",
+    "camera": "接点を横から読む",
+    "depth": "人と巨大な指の間に細い空隙",
+    "gaze": "指の曲面から人の頭へ",
+    "positive": "one huge fingertip descends from the top edge toward a tiny standing person, sliver of daylight between fingertip and head",
+    "negative": "full giant visible",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"174\" width=\"320\" height=\"26\" fill=\"#a9b5ba\"/><path d=\"M81 0H202Q192 51 195 94Q192 135 171 137Q145 138 141 106L127 62 119 79Q106 85 99 73Z\" fill=\"#8295a2\"/><path d=\"M159 105Q163 93 179 97L180 115Q174 124 163 118\" fill=\"none\" stroke=\"#bfccd1\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(171 174) rotate(0) scale(0.5 0.5)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M171 75V146M142 137H195\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-04"
+    ],
+    "combinations": [
+      "drama-08"
+    ]
+  },
+  {
+    "id": "drama-18",
+    "name": "画面外へ消えた視線先",
+    "en": "Collective offscreen look",
+    "category": "フック構図",
+    "tags": [
+      "画面外",
+      "群像",
+      "視線"
+    ],
+    "note": "異なる位置の人物全員を同じ上方の画面外へ振り向かせる。見えない対象が場面の中心になる。",
+    "effect": "見えない対象が場面の中心になる",
+    "use": "目撃、開幕の予兆",
+    "placement": "異なる位置の人物全員を同じ上方の画面外へ振り向かせる",
+    "occupancy": "群全体幅70%",
+    "camera": "集団の横から斜めに見る",
+    "depth": "互いに重ならない前後列",
+    "gaze": "全員の鼻先が画外の一点へ向く",
+    "positive": "separated onlookers at different heights all tilt their heads toward the same point beyond the upper-right corner, source remains outside frame",
+    "negative": "visible object of attention",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"161\" width=\"320\" height=\"39\" fill=\"#a9b5ba\"/><g transform=\"translate(64 148) rotate(-16) scale(1 1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(141 174) rotate(-22) scale(1.4 1.4)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(214 146) rotate(-28) scale(0.95 0.95)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M60 96L304 7M129 107L308 5M203 102L313 6\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-49"
+    ],
+    "combinations": [
+      "drama-61"
+    ]
+  },
+  {
+    "id": "drama-19",
+    "name": "途切れた橋の空白",
+    "en": "Broken-span void",
+    "category": "フック構図",
+    "tags": [
+      "断絶",
+      "欠落",
+      "橋"
+    ],
+    "note": "両岸の橋桁を対向させ、人物を片側の先に残す。渡れない距離そのものに目を置かせる。",
+    "effect": "渡れない距離そのものに目を置かせる",
+    "use": "別離、廃墟",
+    "placement": "両岸の橋桁を対向させ、人物を片側の先に残す",
+    "occupancy": "空隙幅30%、人物高20%",
+    "camera": "側面、橋面と同程度の高さ",
+    "depth": "橋の背後に地形を薄く通す",
+    "gaze": "二つの断端を往復",
+    "positive": "two broken bridge decks stop short across a wide void, lone walker at the left broken tip, far landscape visible through missing span",
+    "negative": "intact bridge deck",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 166v-33h17v13h15v-39h21v31h12v-12h19v22h12v-34h18v17h24v-30h20v40h15v-23h20v17h22v-32h23v45h24v-51h16v27h24v-13h18V200H0Z\" fill=\"#bfccd1\"/><path d=\"M0 116H110L124 124 108 127 116 132H0ZM320 116H211L197 124 209 125 202 132H320Z\" fill=\"#283748\"/><g transform=\"translate(98 115) rotate(0) scale(0.7 0.7)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M113 102H202M116 96V109M201 96V109\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-27"
+    ],
+    "combinations": [
+      "drama-43"
+    ]
+  },
+  {
+    "id": "drama-20",
+    "name": "異方向の階段",
+    "en": "Conflicting stair flights",
+    "category": "フック構図",
+    "tags": [
+      "錯視",
+      "階段",
+      "反転"
+    ],
+    "note": "二つの階段の踏面を相容れない重力方向へ向ける。階段の読み順で天地が変わる。",
+    "effect": "階段の読み順で天地が変わる",
+    "use": "迷宮、夢",
+    "placement": "二つの階段の踏面を相容れない重力方向へ向ける",
+    "occupancy": "階段域各35%",
+    "camera": "二つの踊り場を同時に見下ろす",
+    "depth": "別の壁面にそれぞれ接地",
+    "gaze": "段鼻の反復が中央で折れる",
+    "positive": "staircase climbs from lower left into center, second staircase attaches sideways to right wall from the same landing, figures stand perpendicular on separate flights",
+    "negative": "two stairs obeying one gravity axis",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 177H35V158H65V139H95V120H124V101H160V121L12 200H0Z\" fill=\"#8295a2\"/><path d=\"M159 99V71H185V51H210V30H237V10H266V0H281L165 122Z\" fill=\"#bfccd1\"/><g transform=\"translate(82 139) rotate(0) scale(0.7 0.7)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(211 49) rotate(90) scale(0.52 0.52)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M18 183L156 105 261 8M143 107H166V83\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-07"
+    ],
+    "combinations": [
+      "drama-63"
+    ]
+  },
+  {
+    "id": "drama-21",
+    "name": "逆さ都市の挟圧",
+    "en": "Inverted skyline sandwich",
+    "category": "フック構図",
+    "tags": [
+      "反転",
+      "都市",
+      "挟圧"
+    ],
+    "note": "上下に向かい合わせた街並みの間へ人物を入れる。空が細い逃げ場になる。",
+    "effect": "空が細い逃げ場になる",
+    "use": "SF都市、異次元",
+    "placement": "上下に向かい合わせた街並みの間へ人物を入れる",
+    "occupancy": "街並み上下各35%",
+    "camera": "水平線に平行",
+    "depth": "上下の街の隙間が最奥まで続く",
+    "gaze": "向き合う屋根から空の帯へ",
+    "positive": "upright city below and inverted city hanging from the top, isolated floating figure in the narrow sky band between roofs",
+    "negative": "ordinary upright skyline only",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><g transform=\"translate(0 200) scale(1 -1)\"><path d=\"M0 167v-33h17v13h15v-39h21v31h12v-12h19v22h12v-34h18v17h24v-30h20v40h15v-23h20v17h22v-32h23v45h24v-51h16v27h24v-13h18V200H0Z\" fill=\"#bfccd1\"/></g><g transform=\"translate(0 25)\"><path d=\"M0 158v-33h17v13h15v-39h21v31h12v-12h19v22h12v-34h18v17h24v-30h20v40h15v-23h20v17h22v-32h23v45h24v-51h16v27h24v-13h18V200H0Z\" fill=\"#bfccd1\"/></g><g transform=\"translate(165 123) rotate(60) scale(0.6 0.6)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-18 -38 -26 -43 M5 -40L18 -36 27 -39\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-10 -11 -22 -9 M4 -21L8 -6 18 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M20 94H300M20 125H300\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-06"
+    ],
+    "combinations": [
+      "drama-30"
+    ]
+  },
+  {
+    "id": "drama-22",
+    "name": "唯一の逆向き",
+    "en": "One against the flow",
+    "category": "フック構図",
+    "tags": [
+      "反復破り",
+      "方向",
+      "群像"
+    ],
+    "note": "同方向の横顔列に一人だけ逆向きの顔を挿す。反復の破れが一人を指し示す。",
+    "effect": "反復の破れが一人を指し示す",
+    "use": "群衆と個、ポスター",
+    "placement": "同方向の横顔列に一人だけ逆向きの顔を挿す",
+    "occupancy": "各人物高35%、列幅95%",
+    "camera": "人物列を側面から見る",
+    "depth": "ほぼ同じ平面と寸法",
+    "gaze": "連続する鼻先から逆向きで戻る",
+    "positive": "six people in profile walking right at even intervals, one centrally placed person faces left against the procession",
+    "negative": "all faces looking same way",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"152\" width=\"320\" height=\"48\" fill=\"#a9b5ba\"/><g transform=\"translate(28 154) rotate(7) scale(1.1 1.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(76 154) rotate(7) scale(1.1 1.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(124 154) rotate(7) scale(1.1 1.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(172 154) rotate(7) scale(-1.1 1.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(220 154) rotate(7) scale(1.1 1.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(268 154) rotate(7) scale(1.1 1.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M20 80H142M191 80H155\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-53"
+    ],
+    "combinations": [
+      "drama-51"
+    ]
+  },
+  {
+    "id": "drama-23",
+    "name": "足元からの穴越し",
+    "en": "Pit-mouth viewpoint",
+    "category": "フック構図",
+    "tags": [
+      "穴",
+      "主観",
+      "真上"
+    ],
+    "note": "画面周囲を穴の内壁で囲み、開口部に覗き込む頭を並べる。観客の位置を地中に置く。",
+    "effect": "観客の位置を地中に置く",
+    "use": "発掘、発見される瞬間",
+    "placement": "画面周囲を穴の内壁で囲み、開口部に覗き込む頭を並べる",
+    "occupancy": "開口55%、頭部各5%",
+    "camera": "穴の底から真上",
+    "depth": "内壁を手前、穴の縁と頭を遠く置く",
+    "gaze": "不整形な縁が顔を囲う",
+    "positive": "view from inside a pit, uneven rim encloses bright sky overhead, heads and shoulders lean inward from different edges of the opening",
+    "negative": "eye-level view across open land",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 0H320V200H0Z M39 91Q53 40 123 31Q205 12 270 62Q309 108 252 151Q171 193 79 158Q29 138 39 91Z\" fill-rule=\"evenodd\" fill=\"#283748\"/><ellipse cx=\"115\" cy=\"40\" rx=\"14\" ry=\"18\" fill=\"#8295a2\"/><ellipse cx=\"252\" cy=\"99\" rx=\"17\" ry=\"13\" fill=\"#8295a2\"/><ellipse cx=\"102\" cy=\"152\" rx=\"13\" ry=\"17\" fill=\"#8295a2\"/>",
+    "overlay": "<path d=\"M112 42L159 101 251 99M159 101L103 149\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-09"
+    ],
+    "combinations": [
+      "drama-18"
+    ]
+  },
+  {
+    "id": "drama-24",
+    "name": "地平線からの半顔",
+    "en": "Face beyond the ridge",
+    "category": "フック構図",
+    "tags": [
+      "遮蔽",
+      "尺度",
+      "山稜"
+    ],
+    "note": "山稜越しに巨大な目と額だけをのぞかせる。地形だと思った輪郭に顔が現れる。",
+    "effect": "地形だと思った輪郭に顔が現れる",
+    "use": "怪異、異世界の探索",
+    "placement": "山稜越しに巨大な目と額だけをのぞかせる",
+    "occupancy": "顔の見える部分20%",
+    "camera": "稜線を横から見る",
+    "depth": "人物頭部が遠い稜線に隠れる",
+    "gaze": "山の長い輪郭から片目へ",
+    "positive": "enormous forehead and one eye rising behind a long mountain ridge, nose and mouth completely occluded by terrain, tiny trees on ridge",
+    "negative": "unobstructed full face",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><ellipse cx=\"205\" cy=\"120\" rx=\"74\" ry=\"67\" fill=\"#8295a2\"/><path d=\"M159 96Q180 78 202 95Q181 110 159 96Z\" fill=\"#e4e9e6\"/><ellipse cx=\"183\" cy=\"95\" rx=\"5\" ry=\"7\" fill=\"#283748\"/><path d=\"M0 131L69 110 115 119 158 103 214 111 259 91 320 101V200H0Z\" fill=\"#a9b5ba\"/><path d=\"M83 113l4 -13 5 14Zm183 -22 4 -14 5 14Z\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M15 128L157 103 184 95\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-05"
+    ],
+    "combinations": [
+      "drama-59"
+    ]
+  },
+  {
+    "id": "drama-25",
+    "name": "内外反転の窓",
+    "en": "Interior sky cutout",
+    "category": "フック構図",
+    "tags": [
+      "抜き",
+      "反転",
+      "人型"
+    ],
+    "note": "暗い部屋の人物の輪郭の内側だけを外の空に置き換える。人型の穴から外界を覗く感覚を作る。",
+    "effect": "人型の穴から外界を覗く感覚を作る",
+    "use": "消失、記憶の肖像",
+    "placement": "暗い部屋の人物の輪郭の内側だけを外の空に置き換える",
+    "occupancy": "人型幅30%、高さ80%",
+    "camera": "壁を正面に見る",
+    "depth": "室内と人型に切り取られた空の二層",
+    "gaze": "肩から輪郭内の雲へ",
+    "positive": "dark interior wall, human-shaped opening revealing sky and a mountain ridge entirely inside the silhouette, floor continues around the opening",
+    "negative": "solid opaque person",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#283748\"/><rect x=\"0\" y=\"177\" width=\"320\" height=\"23\" fill=\"#a9b5ba\"/><path d=\"M131 177L139 115 121 119 113 110 137 73 151 69Q134 43 151 31Q176 18 181 45Q181 60 171 68L190 76 205 122 197 128 180 105 184 177Z\" fill=\"#e4e9e6\"/><path d=\"M139 125L157 96 168 109 179 96 182 152H137Z\" fill=\"#bfccd1\"/>",
+    "overlay": "<path d=\"M108 112L150 70M186 74L211 120\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-72"
+    ],
+    "combinations": [
+      "drama-67"
+    ]
+  },
+  {
+    "id": "drama-26",
+    "name": "小さな支点の巨大物",
+    "en": "Impossible point support",
+    "category": "フック構図",
+    "tags": [
+      "偏荷重",
+      "静物",
+      "支点"
+    ],
+    "note": "巨大な立方体を一つの角だけで細い台に接する。落ちる方向を予測させる。",
+    "effect": "落ちる方向を予測させる",
+    "use": "実験展示、異様な静物",
+    "placement": "巨大な立方体を一つの角だけで細い台に接する",
+    "occupancy": "立方体50%、支点幅3%",
+    "camera": "接点が背景に埋まらない側面",
+    "depth": "立方体の三面で奥行きを読む",
+    "gaze": "面の稜線が一点に落ちる",
+    "positive": "huge tilted cube resting on a single lower corner atop a slender pedestal, all visible edges converge toward the minute contact",
+    "negative": "broad flat cube base on table",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"176\" width=\"320\" height=\"24\" fill=\"#a9b5ba\"/><rect x=\"165\" y=\"145\" width=\"8\" height=\"34\" fill=\"#283748\"/><path d=\"M64 43L153 15 249 54 169 145Z\" fill=\"#8295a2\"/><path d=\"M64 43L150 75 169 145Z\" fill=\"#a9b5ba\"/><path d=\"M150 75L249 54 169 145Z\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M61 41L169 145 250 54M169 143V177\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-11"
+    ],
+    "combinations": [
+      "drama-10"
+    ]
+  },
+  {
+    "id": "drama-27",
+    "name": "飛び越す頂点",
+    "en": "Apex over a gap",
+    "category": "動的構図",
+    "tags": [
+      "跳躍",
+      "滞空",
+      "空隙"
+    ],
+    "note": "両岸の間で両足が地面から離れた瞬間を横に抜く。滞空と距離がひと目で伝わる。",
+    "effect": "滞空と距離がひと目で伝わる",
+    "use": "パルクール、跳躍",
+    "placement": "両岸の間で両足が地面から離れた瞬間を横に抜く",
+    "occupancy": "人物幅25%",
+    "camera": "運動面の真横",
+    "depth": "両岸を同じ高さに置く",
+    "gaze": "踏み切りから頭上の頂点を経て着地点へ",
+    "positive": "airborne figure at the apex between two ledges, front and rear legs folded apart, clear space below both feet",
+    "negative": "feet touching ledge",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 145H90V200H0ZM226 145H320V200H226Z\" fill=\"#8295a2\"/><g transform=\"translate(154 111) rotate(12) scale(1.35 1.35)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M80 146Q158 -14 236 146\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-38"
+    ],
+    "combinations": [
+      "drama-19"
+    ]
+  },
+  {
+    "id": "drama-28",
+    "name": "着地の圧縮",
+    "en": "Compressed landing",
+    "category": "動的構図",
+    "tags": [
+      "着地",
+      "屈曲",
+      "接地"
+    ],
+    "note": "接地した足のすぐ上に膝と上体を低く折る。衝撃が地面に逃げる瞬間を示す。",
+    "effect": "衝撃が地面に逃げる瞬間を示す",
+    "use": "体操、ダンス",
+    "placement": "接地した足のすぐ上に膝と上体を低く折る",
+    "occupancy": "人物高40%",
+    "camera": "床に近い側面",
+    "depth": "身体と接地影を重ねる",
+    "gaze": "肩、膝、足を折れ線で下る",
+    "positive": "landing body folded low over bent knees, feet planted directly under the hips, elbows thrust forward, flattened contact shadow",
+    "negative": "straight upright knees",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"151\" width=\"320\" height=\"49\" fill=\"#a9b5ba\"/><ellipse cx=\"160\" cy=\"153\" rx=\"54\" ry=\"6\" fill=\"#8295a2\"/><g transform=\"translate(160 167) rotate(12) scale(1.65 1.65)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M162 94L185 131 160 151H213\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-41"
+    ],
+    "combinations": [
+      "drama-27"
+    ]
+  },
+  {
+    "id": "drama-29",
+    "name": "崖沿いの垂直落下",
+    "en": "Vertical free fall",
+    "category": "動的構図",
+    "tags": [
+      "落下",
+      "縦軸",
+      "上下"
+    ],
+    "note": "崖の縦壁に沿って頭を下にした身体を落とす。残った落下距離を読ませる。",
+    "effect": "残った落下距離を読ませる",
+    "use": "スカイダイビング、夢",
+    "placement": "崖の縦壁に沿って頭を下にした身体を落とす",
+    "occupancy": "人物高35%、下の空白30%",
+    "camera": "壁から離れた水平側面",
+    "depth": "手前の岩壁と空の人物を分離",
+    "gaze": "壁の稜線を下端までたどる",
+    "positive": "headfirst falling body next to a sheer cliff, legs trailing above the head, large open drop underneath",
+    "negative": "feet-first descent",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 0H100L89 36 106 59 89 113 95 151 75 200H0Z\" fill=\"#8295a2\"/><g transform=\"translate(155 52) rotate(168) scale(1.15 1.15)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-18 -38 -26 -43 M5 -40L18 -36 27 -39\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-10 -11 -22 -9 M4 -21L8 -6 18 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M145 29L162 119 171 190\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-11"
+    ],
+    "combinations": [
+      "drama-39"
+    ]
+  },
+  {
+    "id": "drama-30",
+    "name": "滑空の翼列",
+    "en": "Gliding wing span",
+    "category": "動的構図",
+    "tags": [
+      "飛翔",
+      "翼幅",
+      "谷"
+    ],
+    "note": "両翼をほぼ水平に広げて、翼の下に谷を通す。翼幅と高度を同時に伝える。",
+    "effect": "翼幅と高度を同時に伝える",
+    "use": "鳥、グライダー",
+    "placement": "両翼をほぼ水平に広げて、翼の下に谷を通す",
+    "occupancy": "翼幅82%",
+    "camera": "同高度から正面斜め",
+    "depth": "翼と低い尾根を隔てる",
+    "gaze": "両翼端から胴へ集まる",
+    "positive": "gliding bird crossing above a distant valley, fully extended wings span most of the image, valley visible below both tips",
+    "negative": "folded wings",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 136L65 108 150 150 221 112 320 139V200H0Z\" fill=\"#bfccd1\"/><path d=\"M17 61Q84 63 143 83L160 77 175 79Q235 51 299 39Q261 70 180 94L158 111 146 96Q70 88 17 61Z\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M19 61L154 88 299 39\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-40"
+    ],
+    "combinations": [
+      "drama-21"
+    ]
+  },
+  {
+    "id": "drama-31",
+    "name": "投げ上げの分離",
+    "en": "Released upward toss",
+    "category": "動的構図",
+    "tags": [
+      "投擲",
+      "分離",
+      "軌道"
+    ],
+    "note": "伸ばした手と上昇中の球の間に空間を残す。離れた直後の時間を感じさせる。",
+    "effect": "離れた直後の時間を感じさせる",
+    "use": "ジャグリング、スポーツ",
+    "placement": "伸ばした手と上昇中の球の間に空間を残す",
+    "occupancy": "人物高48%、球径5%",
+    "camera": "腕と軌道の面を横から見る",
+    "depth": "手と球を同じ奥行きにそろえる",
+    "gaze": "肩から手、さらに球へ",
+    "positive": "upward reaching figure and a single ball still rising above the fingertips, visible gap between hand and ball, arc opens into empty sky",
+    "negative": "ball still in hand",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"171\" width=\"320\" height=\"29\" fill=\"#a9b5ba\"/><g transform=\"translate(125 169) rotate(-16) scale(1.55 1.55)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><ellipse cx=\"183\" cy=\"41\" rx=\"7\" ry=\"7\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M126 117Q159 99 183 42T204 23\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-32"
+    ],
+    "combinations": [
+      "drama-01"
+    ]
+  },
+  {
+    "id": "drama-32",
+    "name": "振り子の底",
+    "en": "Pendulum swing",
+    "category": "動的構図",
+    "tags": [
+      "振り子",
+      "接線",
+      "綱"
+    ],
+    "note": "張った一本の綱の末端に身体を乗せ、接線方向へ両脚を伸ばす。振り幅と速度を想像させる。",
+    "effect": "振り幅と速度を想像させる",
+    "use": "ブランコ、空中演技",
+    "placement": "張った一本の綱の末端に身体を乗せ、接線方向へ両脚を伸ばす",
+    "occupancy": "綱の長さ60%、人物高32%",
+    "camera": "振幅面に直交",
+    "depth": "綱と身体を背景から抜く",
+    "gaze": "支点から綱を下り、足先へ",
+    "positive": "taut rope descends from visible pivot to swinging performer, legs extended tangentially at the bottom of the arc",
+    "negative": "slack rope",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M153 12L166 113\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"153\" cy=\"12\" rx=\"5\" ry=\"5\" fill=\"#283748\"/><g transform=\"translate(166 112) rotate(-30)\"><ellipse cx=\"0\" cy=\"1\" rx=\"7\" ry=\"8\" fill=\"#283748\"/><path d=\"M-3 7L9 8 17 28 12 33 -1 18Z\" fill=\"#283748\"/><path d=\"M2 10L-8 0 0 -7M13 29L35 42 62 42M10 32L29 50 54 52\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M62 77Q151 180 252 77M152 12L166 113\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-36"
+    ],
+    "combinations": [
+      "drama-29"
+    ]
+  },
+  {
+    "id": "drama-33",
+    "name": "コーナーのバンク",
+    "en": "Banked turn",
+    "category": "動的構図",
+    "tags": [
+      "旋回",
+      "傾き",
+      "路面"
+    ],
+    "note": "弧を描く路面の内側へ車体ごと傾ける。旋回半径と遠心感が伝わる。",
+    "effect": "旋回半径と遠心感が伝わる",
+    "use": "自転車、モータースポーツ",
+    "placement": "弧を描く路面の内側へ車体ごと傾ける",
+    "occupancy": "車体幅30%",
+    "camera": "カーブの外側から低く",
+    "depth": "路面の曲線を奥へ逃がす",
+    "gaze": "タイヤの接点から次の曲がり角へ",
+    "positive": "rider leans deeply into a curving road, wheels touch the outer arc, road bends away past the rider toward upper right",
+    "negative": "upright rider on straight road",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 200Q36 74 320 72V94Q129 96 99 200Z\" fill=\"#8295a2\"/><g transform=\"translate(115 145) rotate(-25)\"><ellipse cx=\"-17\" cy=\"7\" rx=\"9\" ry=\"9\" fill=\"#283748\"/><ellipse cx=\"24\" cy=\"7\" rx=\"9\" ry=\"9\" fill=\"#283748\"/><path d=\"M-17 6L-2 -12 14 5 -17 6M14 5L22 -10\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 2) rotate(22) scale(0.6 0.6)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g>",
+    "overlay": "<path d=\"M26 192Q90 89 293 81M103 159L83 114\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-37"
+    ],
+    "combinations": [
+      "drama-34"
+    ]
+  },
+  {
+    "id": "drama-34",
+    "name": "追走の間隔",
+    "en": "Pursuit interval",
+    "category": "動的構図",
+    "tags": [
+      "追走",
+      "間隔",
+      "速度"
+    ],
+    "note": "同方向に走る二人の間に追いつけそうな間隔を空ける。縮まる距離に関心を向ける。",
+    "effect": "縮まる距離に関心を向ける",
+    "use": "競走、追跡",
+    "placement": "同方向に走る二人の間に追いつけそうな間隔を空ける",
+    "occupancy": "人物各高35%、間隔幅20%",
+    "camera": "真横から二人を一緒に追う",
+    "depth": "ほぼ同じ面に二人を置く",
+    "gaze": "後方の手から先行者の背へ",
+    "positive": "two runners moving right in side view, rear runner reaches toward leader, clear interval between their silhouettes",
+    "negative": "runners moving toward each other",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"159\" width=\"320\" height=\"41\" fill=\"#a9b5ba\"/><g transform=\"translate(85 153) rotate(12) scale(1.24 1.24)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(209 149) rotate(18) scale(1.19 1.19)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M90 88H208M132 106H179\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-53"
+    ],
+    "combinations": [
+      "drama-33"
+    ]
+  },
+  {
+    "id": "drama-35",
+    "name": "すれ違いの残端",
+    "en": "Passing exits",
+    "category": "動的構図",
+    "tags": [
+      "退出",
+      "すれ違い",
+      "残像"
+    ],
+    "note": "両端から別方向へ退出する二人の後ろ半身だけを残す。通り過ぎた直後の時間が残る。",
+    "effect": "通り過ぎた直後の時間が残る",
+    "use": "駅、群衆のすれ違い",
+    "placement": "両端から別方向へ退出する二人の後ろ半身だけを残す",
+    "occupancy": "人物の可視部分各10%",
+    "camera": "移動面に平行な側面",
+    "depth": "横長の同一平面",
+    "gaze": "左右へ分岐し、中央の空白に戻る",
+    "positive": "two passing people nearly out of frame at opposite edges, only their trailing limbs remain, center is conspicuously empty",
+    "negative": "both people centered",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"159\" width=\"320\" height=\"41\" fill=\"#a9b5ba\"/><g transform=\"translate(-11 157) rotate(-15) scale(-1.8 1.8)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(328 157) rotate(15) scale(1.8 1.8)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M88 107H4M231 107H317\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-48"
+    ],
+    "combinations": [
+      "drama-03"
+    ]
+  },
+  {
+    "id": "drama-36",
+    "name": "回転スカートの円盤",
+    "en": "Spin flaring into a disc",
+    "category": "動的構図",
+    "tags": [
+      "回転",
+      "衣服",
+      "舞踊"
+    ],
+    "note": "体軸を立てたまま裾を左右へ大きく広げる。布の張りが回転速度を表す。",
+    "effect": "布の張りが回転速度を表す",
+    "use": "舞踊、フィギュア",
+    "placement": "体軸を立てたまま裾を左右へ大きく広げる",
+    "occupancy": "裾幅50%、人物高72%",
+    "camera": "腰付近から水平",
+    "depth": "手前側の裾が脚の上端を覆う",
+    "gaze": "水平の裾を回って垂直軸へ",
+    "positive": "upright spinning dancer, skirt spreads into a broad elliptical disc around a narrow vertical torso, one supporting foot at center",
+    "negative": "still hanging skirt",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"173\" width=\"320\" height=\"27\" fill=\"#a9b5ba\"/><g transform=\"translate(161 172) rotate(0) scale(2 2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M146 105Q123 120 78 124Q144 152 242 124Q198 118 176 105Z\" fill=\"#8295a2\"/><path d=\"M122 83L159 91 206 74\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "overlay": "<path d=\"M162 36V172M80 125Q157 162 242 125\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-42"
+    ],
+    "combinations": [
+      "drama-71"
+    ]
+  },
+  {
+    "id": "drama-37",
+    "name": "波に沿う斜降",
+    "en": "Descending wave face",
+    "category": "動的構図",
+    "tags": [
+      "滑降",
+      "波",
+      "斜面"
+    ],
+    "note": "波頭の下で板と身体を波面の斜面に沿わせる。重力と波の進みの合力が見える。",
+    "effect": "重力と波の進みの合力が見える",
+    "use": "サーフィン、雪面",
+    "placement": "波頭の下で板と身体を波面の斜面に沿わせる",
+    "occupancy": "波面65%、人物高23%",
+    "camera": "波面に向き合う横位置",
+    "depth": "背後の巻き波と手前の滑走面",
+    "gaze": "波頭から板の先へ流れる",
+    "positive": "surfer descending diagonally across a curling wave face, board follows steep slope, lip hangs above and behind",
+    "negative": "flat sea surface",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 74Q112 -12 192 54Q218 82 178 92Q193 52 143 60Q110 85 176 132Q233 164 320 150V200H0Z\" fill=\"#8295a2\"/><g transform=\"translate(173 125) rotate(27) scale(0.9 0.9)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M149 105L192 137\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "overlay": "<path d=\"M62 49Q115 27 148 74L198 146\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-33"
+    ],
+    "combinations": [
+      "drama-70"
+    ]
+  },
+  {
+    "id": "drama-38",
+    "name": "走り幅跳びの踏切",
+    "en": "Takeoff at the boundary",
+    "category": "動的構図",
+    "tags": [
+      "踏切",
+      "片足",
+      "境界"
+    ],
+    "note": "板ぎりぎりに片足を残し、反対の膝を胸まで引く。地上と空中の切り替わりを捉える。",
+    "effect": "地上と空中の切り替わりを捉える",
+    "use": "陸上、ダンス",
+    "placement": "板ぎりぎりに片足を残し、反対の膝を胸まで引く",
+    "occupancy": "人物高50%",
+    "camera": "踏切板を横から見る",
+    "depth": "後ろの助走路を一段淡くする",
+    "gaze": "助走線から接地するつま先と前膝へ",
+    "positive": "takeoff foot still touching the last edge of the board, opposite knee raised ahead, torso already beyond the takeoff line",
+    "negative": "both feet airborne",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"151\" width=\"320\" height=\"49\" fill=\"#a9b5ba\"/><rect x=\"123\" y=\"151\" width=\"23\" height=\"7\" fill=\"#e4e9e6\"/><g transform=\"translate(142 145) rotate(22) scale(1.5 1.5)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M140 121L132 148 141 151\" fill=\"none\" stroke=\"#283748\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "overlay": "<path d=\"M52 151H140Q154 104 212 69\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-27"
+    ],
+    "combinations": [
+      "drama-02"
+    ]
+  },
+  {
+    "id": "drama-39",
+    "name": "逆風に押し戻される姿",
+    "en": "Leaning into wind",
+    "category": "動的構図",
+    "tags": [
+      "風",
+      "抵抗",
+      "傾斜"
+    ],
+    "note": "前傾する人物と逆方向へ長い布を引く。見えない抵抗の向きを読ませる。",
+    "effect": "見えない抵抗の向きを読ませる",
+    "use": "嵐、旅人",
+    "placement": "前傾する人物と逆方向へ長い布を引く",
+    "occupancy": "布と人物で幅65%",
+    "camera": "風に直交する横位置",
+    "depth": "人物の後方に布を抜く",
+    "gaze": "布端から張った首、踏ん張る足へ",
+    "positive": "figure leans right against wind, long trailing scarf streams hard left, feet braced apart under the tilted torso",
+    "negative": "scarf resting vertically",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"167\" width=\"320\" height=\"33\" fill=\"#a9b5ba\"/><g transform=\"translate(199 167) rotate(28) scale(1.65 1.65)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M229 103Q178 103 146 89Q101 73 47 87Q111 91 139 105Q177 120 229 113Z\" fill=\"#8295a2\"/>",
+    "overlay": "<path d=\"M55 88Q146 93 227 109L198 165\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-41"
+    ],
+    "combinations": [
+      "drama-29"
+    ]
+  },
+  {
+    "id": "drama-40",
+    "name": "上昇する隊列",
+    "en": "Climbing formation",
+    "category": "動的構図",
+    "tags": [
+      "上昇",
+      "飛行",
+      "編隊"
+    ],
+    "note": "飛行体を対角線上に大きさを変えて階段状に配列する。編隊が上空へ抜ける流れを作る。",
+    "effect": "編隊が上空へ抜ける流れを作る",
+    "use": "飛行隊、渡り",
+    "placement": "飛行体を対角線上に大きさを変えて階段状に配列する",
+    "occupancy": "編隊全幅80%",
+    "camera": "後方斜めから見送る",
+    "depth": "手前を大きく、先頭を小さく",
+    "gaze": "大きな尾翼から先頭の進路へ",
+    "positive": "ascending formation viewed from behind, nearest aircraft largest at bottom left, progressively smaller aircraft climb toward upper right",
+    "negative": "equal size aircraft in horizontal row",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><g transform=\"translate(69 151) rotate(-30) scale(1.4)\"><path d=\"M-30 5L-8 -1 6 -20 12 -19 7 -2 32 -4 37 0 9 7 2 20 -3 18 -3 9 -25 12Z\" fill=\"#283748\"/></g><g transform=\"translate(137 112) rotate(-30) scale(0.95)\"><path d=\"M-30 5L-8 -1 6 -20 12 -19 7 -2 32 -4 37 0 9 7 2 20 -3 18 -3 9 -25 12Z\" fill=\"#283748\"/></g><g transform=\"translate(199 78) rotate(-30) scale(0.65)\"><path d=\"M-30 5L-8 -1 6 -20 12 -19 7 -2 32 -4 37 0 9 7 2 20 -3 18 -3 9 -25 12Z\" fill=\"#283748\"/></g><g transform=\"translate(251 51) rotate(-30) scale(0.42)\"><path d=\"M-30 5L-8 -1 6 -20 12 -19 7 -2 32 -4 37 0 9 7 2 20 -3 18 -3 9 -25 12Z\" fill=\"#283748\"/></g>",
+    "overlay": "<path d=\"M43 167L266 43\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-30"
+    ],
+    "combinations": [
+      "drama-53"
+    ]
+  },
+  {
+    "id": "drama-41",
+    "name": "急停止の砂煙",
+    "en": "Braking plume",
+    "category": "動的構図",
+    "tags": [
+      "制動",
+      "接地",
+      "慣性"
+    ],
+    "note": "進行方向に足を突っ張り、砂煙を後方へ集める。動作が終わる寸前の慣性を感じさせる。",
+    "effect": "動作が終わる寸前の慣性を感じさせる",
+    "use": "滑走、追跡の停止",
+    "placement": "進行方向に足を突っ張り、砂煙を後方へ集める",
+    "occupancy": "人物高45%、煙幅40%",
+    "camera": "接地面が見える低い側面",
+    "depth": "煙が後ろ脚の一部を包む",
+    "gaze": "煙の広がりから前足の接点へ",
+    "positive": "skidding figure leans backwards with front foot planted ahead, dust plume billows behind the trailing foot, clear space ahead",
+    "negative": "dust in front of the leading foot",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"155\" width=\"320\" height=\"45\" fill=\"#a9b5ba\"/><ellipse cx=\"91\" cy=\"139\" rx=\"54\" ry=\"17\" fill=\"#bfccd1\"/><ellipse cx=\"63\" cy=\"130\" rx=\"32\" ry=\"24\" fill=\"#bfccd1\"/><ellipse cx=\"129\" cy=\"149\" rx=\"32\" ry=\"9\" fill=\"#8295a2\"/><g transform=\"translate(178 150) rotate(-24) scale(1.5 1.5)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M159 127L185 136 210 154\" fill=\"none\" stroke=\"#283748\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "overlay": "<path d=\"M42 140Q113 152 207 154\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-28"
+    ],
+    "combinations": [
+      "drama-34"
+    ]
+  },
+  {
+    "id": "drama-42",
+    "name": "渦巻く群舞",
+    "en": "Spiral procession",
+    "category": "動的構図",
+    "tags": [
+      "群舞",
+      "旋回",
+      "渦"
+    ],
+    "note": "踊り手の列を大きな弧から小さな中心へ巻き込む。一回転以上の運動が一枚に残る。",
+    "effect": "一回転以上の運動が一枚に残る",
+    "use": "祭り、群舞",
+    "placement": "踊り手の列を大きな弧から小さな中心へ巻き込む",
+    "occupancy": "群全体幅75%",
+    "camera": "斜め上から床を見渡す",
+    "depth": "奥半周の人物を小さくする",
+    "gaze": "外周から中心に巻き込む",
+    "positive": "dancers follow a coiling floor path, widely spaced outer arc narrows into a close central curl, overlapping strides turn around the center",
+    "negative": "straight single-file line",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"59\" width=\"320\" height=\"141\" fill=\"#a9b5ba\"/><g transform=\"translate(36 160) rotate(-12) scale(1 1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(75 98) rotate(12) scale(0.65 0.65)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(151 71) rotate(-12) scale(0.52 0.52)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(227 79) rotate(12) scale(0.58 0.58)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(269 117) rotate(-12) scale(-0.77 0.77)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(238 159) rotate(12) scale(-0.9 0.9)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(162 170) rotate(-12) scale(-1 1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(118 139) rotate(12) scale(-0.75 0.75)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(151 112) rotate(-12) scale(-0.6 0.6)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(184 118) rotate(12) scale(-0.58 0.58)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-17 -48 -24 -56 M6 -40L16 -51 18 -61\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-17 -19 -24 -30 M4 -21L17 -11 29 -13\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M33 161Q48 64 155 65T270 118Q264 177 166 176T132 117Q160 98 183 118\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-36"
+    ],
+    "combinations": [
+      "drama-50"
+    ]
+  },
+  {
+    "id": "drama-43",
+    "name": "横顔の対峙",
+    "en": "Facing profiles",
+    "category": "複数人物",
+    "tags": [
+      "対面",
+      "視線",
+      "緊張"
+    ],
+    "note": "向き合う二人を左右に置き、顔の間を空ける。空白が緊張の距離になる。",
+    "effect": "空白が緊張の距離になる",
+    "use": "議論、対決",
+    "placement": "向き合う二人を左右に置き、顔の間を空ける",
+    "occupancy": "人物各高62%、顔間幅40%",
+    "camera": "二人の間の軸に直交",
+    "depth": "同一面の目の高さをそろえる",
+    "gaze": "鼻先から相手の目へ",
+    "positive": "two figures in opposing profiles on the same plane, equal head height, open interval directly between their faces",
+    "negative": "profiles facing same direction",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"169\" width=\"320\" height=\"31\" fill=\"#a9b5ba\"/><g transform=\"translate(76 168) rotate(0) scale(2 2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(245 168) rotate(0) scale(-2 2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M87 64H230\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-49"
+    ],
+    "combinations": [
+      "drama-68"
+    ]
+  },
+  {
+    "id": "drama-44",
+    "name": "背中合わせの二人",
+    "en": "Back-to-back pair",
+    "category": "複数人物",
+    "tags": [
+      "背中合わせ",
+      "相棒",
+      "対称"
+    ],
+    "note": "背中を接し、二人の視線を左右の画外へ開く。協力と距離感を同時に出せる。",
+    "effect": "協力と距離感を同時に出せる",
+    "use": "バディのポスター",
+    "placement": "背中を接し、二人の視線を左右の画外へ開く",
+    "occupancy": "人物高65%、合計幅30%",
+    "camera": "二人の側面から水平",
+    "depth": "肩の輪郭を少し重ねる",
+    "gaze": "中央の接点から左右に分かれる",
+    "positive": "two profiles standing back to back with shoulders touching at center, faces turned toward opposite edges, open space on both outer sides",
+    "negative": "two people facing each other",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"172\" width=\"320\" height=\"28\" fill=\"#a9b5ba\"/><g transform=\"translate(147 170) rotate(0) scale(-2.05 2.05)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(173 170) rotate(0) scale(2.05 2.05)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M155 65H79M166 65H242\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-71"
+    ],
+    "combinations": [
+      "drama-08"
+    ]
+  },
+  {
+    "id": "drama-45",
+    "name": "前後の肩越し",
+    "en": "Over-the-shoulder dialogue",
+    "category": "複数人物",
+    "tags": [
+      "肩越し",
+      "会話",
+      "遮蔽"
+    ],
+    "note": "近い人物の後頭部と肩を端に切り、相手の顔を奥に置く。会話の輪の中に見る位置を作る。",
+    "effect": "会話の輪の中に見る位置を作る",
+    "use": "対話、面談",
+    "placement": "近い人物の後頭部と肩を端に切り、相手の顔を奥に置く",
+    "occupancy": "近い肩30%、遠い人物高55%",
+    "camera": "聞き手の肩のすぐ後ろ",
+    "depth": "近い肩で遠い胴の端を隠す",
+    "gaze": "肩の傾きから奥の顔へ",
+    "positive": "foreground back of head and shoulder cropped on left, conversational partner faces the camera from right middle distance, near shoulder overlaps far torso edge",
+    "negative": "both people equal size in profile",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"158\" width=\"320\" height=\"42\" fill=\"#a9b5ba\"/><g transform=\"translate(222 188) rotate(0) scale(-2.1 2.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><ellipse cx=\"46\" cy=\"74\" rx=\"53\" ry=\"66\" fill=\"#283748\"/><path d=\"M0 108Q52 109 82 131Q139 144 160 200H0Z\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M49 108L142 151 220 80\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-56"
+    ],
+    "combinations": [
+      "drama-68"
+    ]
+  },
+  {
+    "id": "drama-46",
+    "name": "中央を挟む二人",
+    "en": "Flanking a mediator",
+    "category": "複数人物",
+    "tags": [
+      "三人",
+      "仲裁",
+      "三角形"
+    ],
+    "note": "中央の仲裁者を半歩奥に置き、左右から二人を向かい合わせる。対立と調停の三者関係が読める。",
+    "effect": "対立と調停の三者関係が読める",
+    "use": "仲裁、三者面談",
+    "placement": "中央の仲裁者を半歩奥に置き、左右から二人を向かい合わせる",
+    "occupancy": "両脇高47%、中央高35%",
+    "camera": "三人の正面を少し引く",
+    "depth": "両脇を近く、中央を奥に置く",
+    "gaze": "左右から中央の顔へ",
+    "positive": "two foreground people face inward from both flanks, mediator stands half a step behind in the central gap, three faces clearly separated",
+    "negative": "three people in one flat row",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"151\" width=\"320\" height=\"49\" fill=\"#a9b5ba\"/><g transform=\"translate(160 141) rotate(0) scale(1.24 1.24)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(70 165) rotate(0) scale(1.68 1.68)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(251 165) rotate(0) scale(-1.68 1.68)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M72 73L159 78 248 73\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-43"
+    ],
+    "combinations": [
+      "drama-45"
+    ]
+  },
+  {
+    "id": "drama-47",
+    "name": "合流する二列",
+    "en": "Merging processions",
+    "category": "複数人物",
+    "tags": [
+      "列",
+      "合流",
+      "入口"
+    ],
+    "note": "二列を手前左右から一つの入口へ絞る。ばらばらの人が目的地を共有して見える。",
+    "effect": "ばらばらの人が目的地を共有して見える",
+    "use": "入場、避難誘導",
+    "placement": "二列を手前左右から一つの入口へ絞る",
+    "occupancy": "群幅85%、入口幅12%",
+    "camera": "入口を奥にして斜俯瞰",
+    "depth": "後方の列頭を小さくする",
+    "gaze": "両列を奥へたどる",
+    "positive": "two lines of people approach from lower left and lower right, merging into a single doorway at upper center, figures diminish toward entrance",
+    "negative": "parallel lines never meeting",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"82\" width=\"320\" height=\"118\" fill=\"#a9b5ba\"/><path d=\"M0 200L156 82h10L320 200Z\" fill=\"#8295a2\"/><g transform=\"translate(160 93) scale(0.42)\"><path d=\"M-50 0V-75Q0 -135 50 -75V0H34V-70Q0 -110 -34 -70V0Z\" fill=\"#8295a2\"/></g><g transform=\"translate(47 177) rotate(0) scale(1.1 1.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(94 140) rotate(0) scale(0.85 0.85)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(128 110) rotate(0) scale(0.65 0.65)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(276 179) rotate(0) scale(-1.1 1.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(227 138) rotate(0) scale(-0.86 0.86)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(193 111) rotate(0) scale(-0.65 0.65)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(160 99) rotate(0) scale(-0.5 0.5)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M42 177L161 85 277 178\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-53"
+    ],
+    "combinations": [
+      "drama-56"
+    ]
+  },
+  {
+    "id": "drama-48",
+    "name": "交差する二人の軌道",
+    "en": "Crossing paths",
+    "category": "複数人物",
+    "tags": [
+      "交差",
+      "出会い",
+      "進路"
+    ],
+    "note": "近い横移動と奥から手前への斜め移動を交差させる。衝突や出会いの直前を予告する。",
+    "effect": "衝突や出会いの直前を予告する",
+    "use": "街角、すれ違い",
+    "placement": "近い横移動と奥から手前への斜め移動を交差させる",
+    "occupancy": "各人物高30〜45%",
+    "camera": "交差地点の斜め上",
+    "depth": "異なる移動面を前後差で示す",
+    "gaze": "二つの進路が中央で出会う",
+    "positive": "foreground walker strides across frame, second walker approaches diagonally from background, both paths intersect in open center",
+    "negative": "both walkers on parallel paths",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"86\" width=\"320\" height=\"114\" fill=\"#a9b5ba\"/><path d=\"M0 200L217 86h10L320 200Z\" fill=\"#8295a2\"/><path d=\"M0 129L320 134V161L0 160Z\" fill=\"#bfccd1\"/><g transform=\"translate(89 151) rotate(10) scale(1.4 1.4)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(213 114) rotate(-12) scale(-0.85 0.85)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M39 149L271 149M236 91L116 182\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-35"
+    ],
+    "combinations": [
+      "drama-12"
+    ]
+  },
+  {
+    "id": "drama-49",
+    "name": "一対多数の対面",
+    "en": "One facing a crowd",
+    "category": "複数人物",
+    "tags": [
+      "対峙",
+      "人数差",
+      "群像"
+    ],
+    "note": "孤立した一人と密集した集団を間を空けて向かい合わせる。人数の不均衡を見せる。",
+    "effect": "人数の不均衡を見せる",
+    "use": "演説、交渉",
+    "placement": "孤立した一人と密集した集団を間を空けて向かい合わせる",
+    "occupancy": "孤立者高45%、集団幅40%",
+    "camera": "両陣営の横側に立つ",
+    "depth": "集団を二列にし、一人の周囲を空ける",
+    "gaze": "孤立者から密集する顔へ",
+    "positive": "one isolated speaker on the left facing a tightly packed crowd on the right, broad empty aisle between the two sides",
+    "negative": "equal sized groups on both sides",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"162\" width=\"320\" height=\"38\" fill=\"#a9b5ba\"/><g transform=\"translate(61 158) rotate(0) scale(1.5 1.5)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(208 139) rotate(0) scale(-1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(230 139) rotate(0) scale(-1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(251 139) rotate(0) scale(-1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(276 139) rotate(0) scale(-1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(299 139) rotate(0) scale(-1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(215 165) rotate(0) scale(-1.55 1.55)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(249 165) rotate(0) scale(-1.55 1.55)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(280 165) rotate(0) scale(-1.55 1.55)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M65 81H208M204 60Q263 32 306 63\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-43"
+    ],
+    "combinations": [
+      "drama-18"
+    ]
+  },
+  {
+    "id": "drama-50",
+    "name": "席を囲む輪",
+    "en": "Round-table ring",
+    "category": "複数人物",
+    "tags": [
+      "円卓",
+      "会議",
+      "囲み"
+    ],
+    "note": "卓を囲んで頭と肩を輪の外周に並べる。全員が一つの話題を共有して見える。",
+    "effect": "全員が一つの話題を共有して見える",
+    "use": "会議、食卓",
+    "placement": "卓を囲んで頭と肩を輪の外周に並べる",
+    "occupancy": "卓幅55%、群全幅75%",
+    "camera": "卓の中心から斜俯瞰",
+    "depth": "奥の列を卓の背後、手前の列を卓前に重ねる",
+    "gaze": "顔から顔へ卓縁を一巡",
+    "positive": "group seated around an elliptical table, rear shoulders visible above tabletop, nearest heads overlap the near rim, inward-facing circle",
+    "negative": "everyone facing camera in a row",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><g transform=\"translate(99 110) rotate(0) scale(0.92 0.92)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(157 110) rotate(0) scale(0.92 0.92)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(213 110) rotate(0) scale(0.92 0.92)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><ellipse cx=\"161\" cy=\"120\" rx=\"91\" ry=\"36\" fill=\"#a9b5ba\"/><g transform=\"translate(76 156) rotate(0) scale(1.12 1.12)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(118 180) rotate(0) scale(1.12 1.12)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(193 180) rotate(0) scale(-1.12 1.12)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(247 156) rotate(0) scale(-1.12 1.12)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M70 111Q158 48 248 110Q166 191 70 111Z\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-42"
+    ],
+    "combinations": [
+      "drama-52"
+    ]
+  },
+  {
+    "id": "drama-51",
+    "name": "世代の高さの階段",
+    "en": "Stepped family heights",
+    "category": "複数人物",
+    "tags": [
+      "身長差",
+      "世代",
+      "整列"
+    ],
+    "note": "身長の異なる人物を低い順に一列へ置き、足裏をそろえる。時間や世代の連なりを見せる。",
+    "effect": "時間や世代の連なりを見せる",
+    "use": "家族、成長記録",
+    "placement": "身長の異なる人物を低い順に一列へ置き、足裏をそろえる",
+    "occupancy": "人物高20〜68%",
+    "camera": "床線を水平にした正面",
+    "depth": "足元を同一面にそろえる",
+    "gaze": "頭の階段を端から上る",
+    "positive": "people of increasing height stand shoulder to shoulder on a common baseline, head tops rise like steps, scale differences independent of depth",
+    "negative": "identical height figures",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"167\" width=\"320\" height=\"33\" fill=\"#a9b5ba\"/><g transform=\"translate(60 166) rotate(0) scale(0.7 0.7)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(103 166) rotate(0) scale(1.05 1.05)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(152 166) rotate(0) scale(1.45 1.45)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(207 166) rotate(0) scale(1.8 1.8)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(262 166) rotate(0) scale(2.2 2.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M55 125L100 106 149 81 206 60 263 35M40 167H282\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-22"
+    ],
+    "combinations": [
+      "drama-65"
+    ]
+  },
+  {
+    "id": "drama-52",
+    "name": "群衆の中の空席",
+    "en": "Empty seat in a row",
+    "category": "複数人物",
+    "tags": [
+      "不在",
+      "空席",
+      "反復"
+    ],
+    "note": "着席列の中に一脚だけ空け、両隣の肩を残す。不在の人物を中心に据える。",
+    "effect": "不在の人物を中心に据える",
+    "use": "待合室、追悼",
+    "placement": "着席列の中に一脚だけ空け、両隣の肩を残す",
+    "occupancy": "空席幅14%、列幅90%",
+    "camera": "席列を正面に見る",
+    "depth": "椅子の背と人の頭を交互に出す",
+    "gaze": "反復を止める空席へ",
+    "positive": "row of matching chairs occupied by seated figures except one unoccupied chair near center, flanking shoulders frame the empty backrest",
+    "negative": "every chair occupied",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"155\" width=\"320\" height=\"45\" fill=\"#a9b5ba\"/><rect x=\"25\" y=\"106\" width=\"34\" height=\"33\" fill=\"#8295a2\"/><path d=\"M27 135v26m30 -26v26\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"81\" y=\"106\" width=\"34\" height=\"33\" fill=\"#8295a2\"/><path d=\"M83 135v26m30 -26v26\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"137\" y=\"106\" width=\"34\" height=\"33\" fill=\"#8295a2\"/><path d=\"M139 135v26m30 -26v26\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"193\" y=\"106\" width=\"34\" height=\"33\" fill=\"#8295a2\"/><path d=\"M195 135v26m30 -26v26\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"249\" y=\"106\" width=\"34\" height=\"33\" fill=\"#8295a2\"/><path d=\"M251 135v26m30 -26v26\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(42 154) rotate(0) scale(1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(98 154) rotate(0) scale(1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(210 154) rotate(0) scale(1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(266 154) rotate(0) scale(1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M19 90H116M192 90H294M133 101H175V153H133Z\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-53"
+    ],
+    "combinations": [
+      "drama-58"
+    ]
+  },
+  {
+    "id": "drama-53",
+    "name": "取り残される一人",
+    "en": "Detached straggler",
+    "category": "複数人物",
+    "tags": [
+      "孤立",
+      "行列",
+      "間隔"
+    ],
+    "note": "同方向の集団と最後尾の一人の間に大きい空隙を置く。集団から離れる時間差が伝わる。",
+    "effect": "集団から離れる時間差が伝わる",
+    "use": "旅立ち、遅刻",
+    "placement": "同方向の集団と最後尾の一人の間に大きい空隙を置く",
+    "occupancy": "空隙は幅35%、人物高36%",
+    "camera": "進行方向の側面",
+    "depth": "足の高さを近づけ速度差を示す",
+    "gaze": "最後尾から遠い集団へ",
+    "positive": "one trailing walker at far left, cluster of walkers ahead near right edge, oversized gap separates straggler from the group, all face right",
+    "negative": "even gaps throughout line",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"162\" width=\"320\" height=\"38\" fill=\"#a9b5ba\"/><g transform=\"translate(43 158) rotate(8) scale(1.2 1.2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(205 151) rotate(8) scale(1.12 1.12)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(237 160) rotate(8) scale(1.2200000000000002 1.2200000000000002)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(270 151) rotate(8) scale(1.12 1.12)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(294 160) rotate(8) scale(1.2200000000000002 1.2200000000000002)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M68 101H179M67 96V107M181 96V107\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-34"
+    ],
+    "combinations": [
+      "drama-22"
+    ]
+  },
+  {
+    "id": "drama-54",
+    "name": "両端をつなぐ手渡し",
+    "en": "Hand-off chain",
+    "category": "複数人物",
+    "tags": [
+      "手渡し",
+      "連鎖",
+      "共同作業"
+    ],
+    "note": "並んだ人の手が次の人と重なるよう物を順番に渡す。受け渡しの順序を輪郭で追える。",
+    "effect": "受け渡しの順序を輪郭で追える",
+    "use": "救援、搬入、収穫",
+    "placement": "並んだ人の手が次の人と重なるよう物を順番に渡す",
+    "occupancy": "列幅85%、人物高38%",
+    "camera": "列の正面から浅い斜角",
+    "depth": "手前の手が次の腕に重なる",
+    "gaze": "物と手の接点を横に移る",
+    "positive": "people passing parcels along a row, adjacent outstretched hands meet around each parcel, repeating contact points across the frame",
+    "negative": "hands separated from parcels",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"158\" width=\"320\" height=\"42\" fill=\"#a9b5ba\"/><g transform=\"translate(40 157) rotate(0) scale(1.35 1.35)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M40 103l-25 -8 -9 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(111 157) rotate(0) scale(1.35 1.35)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M111 103l-25 -8 -9 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(182 157) rotate(0) scale(1.35 1.35)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M182 103l-25 -8 -9 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(253 157) rotate(0) scale(1.35 1.35)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M253 103l-25 -8 -9 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"69\" y=\"86\" width=\"17\" height=\"15\" fill=\"#8295a2\"/><rect x=\"140\" y=\"86\" width=\"17\" height=\"15\" fill=\"#8295a2\"/><rect x=\"211\" y=\"86\" width=\"17\" height=\"15\" fill=\"#8295a2\"/>",
+    "overlay": "<path d=\"M38 94H270\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-47"
+    ],
+    "combinations": [
+      "drama-65"
+    ]
+  },
+  {
+    "id": "drama-55",
+    "name": "眠る群れと見張り",
+    "en": "Sentinel above sleepers",
+    "category": "複数人物",
+    "tags": [
+      "立位",
+      "臥位",
+      "見張り"
+    ],
+    "note": "低く横たわる複数の身体の端に一人だけ立たせる。立位と臥位で役割を分ける。",
+    "effect": "立位と臥位で役割を分ける",
+    "use": "野営、夜勤",
+    "placement": "低く横たわる複数の身体の端に一人だけ立たせる",
+    "occupancy": "立位高50%、寝姿の帯幅70%",
+    "camera": "地面より少し上から横を見る",
+    "depth": "手前に寝姿、奥に見張りを置く",
+    "gaze": "寝姿の水平から立つ顔へ",
+    "positive": "several sleeping bodies form a low horizontal band, one standing sentinel rises at the end of the row, clear skyline behind the head",
+    "negative": "all people standing",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"146\" width=\"320\" height=\"54\" fill=\"#a9b5ba\"/><g transform=\"translate(255 143) rotate(0) scale(1.65 1.65)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(42 167) rotate(85) scale(0.9 0.9)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(107 178) rotate(85) scale(0.9 0.9)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(172 167) rotate(85) scale(0.9 0.9)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M31 159H246V47\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-49"
+    ],
+    "combinations": [
+      "drama-08"
+    ]
+  },
+  {
+    "id": "drama-56",
+    "name": "奥の仲間を見る肩の列",
+    "en": "Spectators frame a performer",
+    "category": "複数人物",
+    "tags": [
+      "客席",
+      "舞台",
+      "群像"
+    ],
+    "note": "左右の観客の頭と肩で中抜きし、最奥の演者を見せる。観客に交じる視点を作る。",
+    "effect": "観客に交じる視点を作る",
+    "use": "劇場、ライブ",
+    "placement": "左右の観客の頭と肩で中抜きし、最奥の演者を見せる",
+    "occupancy": "前景客席35%、演者高30%",
+    "camera": "客席後方の目の高さ",
+    "depth": "頭列を手前から段階的に縮める",
+    "gaze": "肩の谷間を抜けて演者へ",
+    "positive": "rear view through rows of spectators, heads step down toward a clear central aisle opening, lone performer visible on rear stage",
+    "negative": "foreground spectators blocking performer entirely",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"117\" width=\"320\" height=\"15\" fill=\"#8295a2\"/><g transform=\"translate(160 119) rotate(0) scale(0.95 0.95)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(28 203) rotate(0) scale(2 2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(80 173) rotate(0) scale(1.45 1.45)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(120 143) rotate(0) scale(0.8 0.8)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(203 143) rotate(0) scale(-0.8 0.8)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(250 174) rotate(0) scale(-1.4 1.4)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(297 204) rotate(0) scale(-2 2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M30 174L161 85 290 174\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-57"
+    ],
+    "combinations": [
+      "drama-45"
+    ]
+  },
+  {
+    "id": "drama-57",
+    "name": "抜けた隊列の窓",
+    "en": "Gap in the front rank",
+    "category": "複数人物",
+    "tags": [
+      "列",
+      "奥行き",
+      "覗き"
+    ],
+    "note": "前列の二人の間だけを空け、後列の一人の顔をのぞかせる。所属する列と注目する人物が異なる。",
+    "effect": "所属する列と注目する人物が異なる",
+    "use": "集合写真、発見",
+    "placement": "前列の二人の間だけを空け、後列の一人の顔をのぞかせる",
+    "occupancy": "前列高60%、後列の見える幅12%",
+    "camera": "列に正対し、隙間に合わせる",
+    "depth": "後列の肩は前列で隠す",
+    "gaze": "前列の肩のV字から奥の目へ",
+    "positive": "dense foreground rank parts around a narrow gap, face of a more distant person visible through it, far shoulders partly occluded",
+    "negative": "rear face hidden by front rank",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"155\" width=\"320\" height=\"45\" fill=\"#a9b5ba\"/><g transform=\"translate(161 151) rotate(0) scale(1.45 1.45)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(24 184) rotate(0) scale(2.1 2.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(73 184) rotate(0) scale(2.1 2.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(123 184) rotate(0) scale(2.1 2.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(201 184) rotate(0) scale(2.1 2.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(249 184) rotate(0) scale(2.1 2.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(297 184) rotate(0) scale(2.1 2.1)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M122 82L160 111 198 82\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-09"
+    ],
+    "combinations": [
+      "drama-68"
+    ]
+  },
+  {
+    "id": "drama-58",
+    "name": "二組の別会話",
+    "en": "Two simultaneous conversations",
+    "category": "複数人物",
+    "tags": [
+      "四人",
+      "会話",
+      "対比"
+    ],
+    "note": "四人を向き合う二組に分け、組と組の間を広く空ける。同じ場で並行する出来事を読ませる。",
+    "effect": "同じ場で並行する出来事を読ませる",
+    "use": "パーティー、群像劇",
+    "placement": "四人を向き合う二組に分け、組と組の間を広く空ける",
+    "occupancy": "各組の幅約25%",
+    "camera": "四人が重ならない横方向",
+    "depth": "片方の組を少し奥へずらす",
+    "gaze": "各組内を往復して隣の組へ",
+    "positive": "four people arranged as two separate facing pairs, clear larger gap between the pairs, rear pair slightly smaller than near pair",
+    "negative": "four people conversing in one circle",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"159\" width=\"320\" height=\"41\" fill=\"#a9b5ba\"/><g transform=\"translate(41 163) rotate(0) scale(1.65 1.65)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(97 163) rotate(0) scale(-1.65 1.65)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(216 141) rotate(0) scale(1.25 1.25)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(268 141) rotate(0) scale(-1.25 1.25)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M40 77H98M216 77H269\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-46"
+    ],
+    "combinations": [
+      "drama-66"
+    ]
+  },
+  {
+    "id": "drama-59",
+    "name": "静水の上下対称",
+    "en": "Still-water reflection",
+    "category": "特殊構図",
+    "tags": [
+      "水鏡",
+      "反射",
+      "水平"
+    ],
+    "note": "岸辺の人物を水面線で上下に折り返す。水面に静止感と二重の世界を作る。",
+    "effect": "水面に静止感と二重の世界を作る",
+    "use": "湖畔、朝の静けさ",
+    "placement": "岸辺の人物を水面線で上下に折り返す",
+    "occupancy": "人物と反射の合計高75%",
+    "camera": "水面近くから岸を水平に撮る",
+    "depth": "実景と反射を接線でつなぐ",
+    "gaze": "頭から足元を越えて水中の像へ",
+    "positive": "figure standing at a still shoreline with vertically inverted reflection aligned foot to foot across a level waterline",
+    "negative": "unreflected figure, no waterline",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"105\" width=\"320\" height=\"95\" fill=\"#bfccd1\"/><g transform=\"translate(156 105) rotate(0) scale(1.28 1.28)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(0 210) scale(1 -1)\"><g transform=\"translate(156 105) rotate(0) scale(1.28 1.28)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g>",
+    "overlay": "<path d=\"M16 105H305M156 25V184\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-60"
+    ],
+    "combinations": [
+      "drama-24"
+    ]
+  },
+  {
+    "id": "drama-60",
+    "name": "水たまりが見せる空",
+    "en": "Puddle as sky window",
+    "category": "特殊構図",
+    "tags": [
+      "水たまり",
+      "反射",
+      "俯瞰"
+    ],
+    "note": "地面に囲まれた小さな水面の内側だけに上空を映す。俯いた視点を空へつなぐ。",
+    "effect": "俯いた視点を空へつなぐ",
+    "use": "雨上がり、街歩き",
+    "placement": "地面に囲まれた小さな水面の内側だけに上空を映す",
+    "occupancy": "水たまり面積40%",
+    "camera": "足元に向けた俯瞰",
+    "depth": "地面、水面、反射する遠空の三層",
+    "gaze": "水縁から雲の像へ",
+    "positive": "camera looking down at pavement, irregular puddle contains reflected sky and clouds, dry stones completely encircle reflection",
+    "negative": "sky occupying upper frame outside puddle",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#a9b5ba\"/><path d=\"M23 122Q47 91 101 101Q133 93 164 58Q191 37 250 57Q301 78 275 103Q230 123 204 147Q167 175 115 151Q67 148 23 122Z\" fill=\"#e4e9e6\"/><ellipse cx=\"194\" cy=\"79\" rx=\"23\" ry=\"7\" fill=\"#bfccd1\"/><ellipse cx=\"207\" cy=\"74\" rx=\"12\" ry=\"8\" fill=\"#bfccd1\"/><path d=\"M7 50l43 -8 12 9 -47 10Zm253 116 30 -9 17 7 -35 12Z\" fill=\"#8295a2\"/>",
+    "overlay": "<path d=\"M27 122Q72 92 110 99Q154 79 166 58\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-59"
+    ],
+    "combinations": [
+      "drama-14"
+    ]
+  },
+  {
+    "id": "drama-61",
+    "name": "壁鏡にだけ映る相手",
+    "en": "Mirror reveal",
+    "category": "特殊構図",
+    "tags": [
+      "鏡",
+      "画面外",
+      "人物"
+    ],
+    "note": "手前の人物の横に鏡を置き、相手を鏡の中にだけ映す。画角の外にいる人物を同時に見せる。",
+    "effect": "画角の外にいる人物を同時に見せる",
+    "use": "対話、再会",
+    "placement": "手前の人物の横に鏡を置き、相手を鏡の中にだけ映す",
+    "occupancy": "鏡幅38%、前景人物高65%",
+    "camera": "鏡面へ斜め、カメラは映り込みの外",
+    "depth": "手前の横顔と鏡奥の像を分ける",
+    "gaze": "手前の視線から鏡像へ",
+    "positive": "foreground person looking toward a wall mirror, second person visible exclusively inside mirror bounds, mirror frame clearly separates reflected space",
+    "negative": "both speakers visible directly",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"163\" width=\"320\" height=\"37\" fill=\"#a9b5ba\"/><rect x=\"162\" y=\"29\" width=\"117\" height=\"110\" fill=\"#283748\"/><rect x=\"168\" y=\"35\" width=\"105\" height=\"98\" fill=\"#bfccd1\"/><g transform=\"translate(221 131) rotate(0) scale(-1.32 1.32)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(67 177) rotate(0) scale(2 2)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M72 76L218 62M166 33H275V135\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-67"
+    ],
+    "combinations": [
+      "drama-18"
+    ]
+  },
+  {
+    "id": "drama-62",
+    "name": "影だけのポートレート",
+    "en": "Shadow-only portrait",
+    "category": "特殊構図",
+    "tags": [
+      "投影",
+      "壁",
+      "横顔"
+    ],
+    "note": "人物の身体を外し、壁に落ちた横顔の影を主役にする。姿を間接的に伝える。",
+    "effect": "姿を間接的に伝える",
+    "use": "匿名の肖像、舞台",
+    "placement": "人物の身体を外し、壁に落ちた横顔の影を主役にする",
+    "occupancy": "影の面積45%",
+    "camera": "影の輪郭に正対",
+    "depth": "実体を画面外に置き壁面だけを見せる",
+    "gaze": "額から鼻、顎の輪郭をたどる",
+    "positive": "single recognizable profile shadow cast across a textured wall, source person entirely outside frame, nose lips and chin defined by silhouette",
+    "negative": "visible body beside shadow",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#a9b5ba\"/><path d=\"M0 60H320M0 117H320M0 169H320\" fill=\"none\" stroke=\"#bfccd1\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M43 200Q51 165 104 151L120 132Q87 115 93 69Q101 26 148 31Q182 31 189 62L205 81 195 87 197 99 191 103Q194 119 177 122L173 146Q208 162 223 200Z\" fill=\"#8295a2\"/>",
+    "overlay": "<path d=\"M150 29Q186 28 189 62L205 81 195 88\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-08"
+    ],
+    "combinations": [
+      "drama-72"
+    ]
+  },
+  {
+    "id": "drama-63",
+    "name": "二面鏡の反復廊下",
+    "en": "Facing-mirror tunnel",
+    "category": "特殊構図",
+    "tags": [
+      "鏡",
+      "入れ子",
+      "反復"
+    ],
+    "note": "二枚の鏡に映る枠と人影を段階的に縮める。反復で果てのない奥行きを作る。",
+    "effect": "反復で果てのない奥行きを作る",
+    "use": "試着室、迷宮",
+    "placement": "二枚の鏡に映る枠と人影を段階的に縮める",
+    "occupancy": "最前の枠幅80%、最奥5%",
+    "camera": "鏡の法線からわずかに外す",
+    "depth": "鏡枠が次の鏡枠を囲う",
+    "gaze": "一番奥の像へ順に進む",
+    "positive": "opposing mirrors repeat the same frame and figure at successively smaller scales, nested frames drift toward a vanishing point",
+    "negative": "single flat mirror with one reflection",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"23\" y=\"13\" width=\"275\" height=\"174\" fill=\"#283748\"/><rect x=\"27\" y=\"17\" width=\"267\" height=\"166\" fill=\"#e4e9e6\"/><g transform=\"translate(72.5 182) rotate(0) scale(1.831578947368421 1.831578947368421)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"75\" y=\"34\" width=\"190\" height=\"132\" fill=\"#8295a2\"/><rect x=\"79\" y=\"38\" width=\"182\" height=\"124\" fill=\"#e4e9e6\"/><g transform=\"translate(109.19999999999999 161) rotate(0) scale(1.3894736842105264 1.3894736842105264)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"113\" y=\"52\" width=\"122\" height=\"93\" fill=\"#283748\"/><rect x=\"117\" y=\"56\" width=\"114\" height=\"85\" fill=\"#e4e9e6\"/><g transform=\"translate(134.96 140) rotate(0) scale(0.9789473684210527 0.9789473684210527)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"140\" y=\"68\" width=\"75\" height=\"63\" fill=\"#8295a2\"/><rect x=\"144\" y=\"72\" width=\"67\" height=\"55\" fill=\"#e4e9e6\"/><g transform=\"translate(153.5 126) rotate(0) scale(0.6631578947368421 0.6631578947368421)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"160\" y=\"80\" width=\"39\" height=\"39\" fill=\"#283748\"/><rect x=\"164\" y=\"84\" width=\"31\" height=\"31\" fill=\"#e4e9e6\"/><g transform=\"translate(167.02 114) rotate(0) scale(0.4105263157894737 0.4105263157894737)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M23 13L181 96M298 187L181 96\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-64"
+    ],
+    "combinations": [
+      "drama-09"
+    ]
+  },
+  {
+    "id": "drama-64",
+    "name": "プリズムの分像",
+    "en": "Prismatic fragments",
+    "category": "特殊構図",
+    "tags": [
+      "プリズム",
+      "分割",
+      "断片"
+    ],
+    "note": "斜めの面ごとに主役の顔の一部をずらして反復する。一つの顔が複数の視点に割れる。",
+    "effect": "一つの顔が複数の視点に割れる",
+    "use": "MV、分裂する心理",
+    "placement": "斜めの面ごとに主役の顔の一部をずらして反復する",
+    "occupancy": "顔片が全幅75%",
+    "camera": "プリズム面に近接",
+    "depth": "同じ被写体の光学像を複数面に分離",
+    "gaze": "斜断面をまたぎ目の位置を追う",
+    "positive": "angled prism facets show offset fragments of the same profile, repeated nose and eye across diagonal seams, one continuous background beyond",
+    "negative": "unbroken undivided face",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><g transform=\"translate(-10 0)\"><path d=\"M46 0H128L95 200H14Z\" fill=\"#a9b5ba\"/><path d=\"M51 175Q54 143 65 127Q52 109 61 71Q77 49 96 59L96 80 108 96 98 101 99 116 86 122 84 139 94 164Z\" fill=\"#8295a2\"/><ellipse cx=\"90\" cy=\"85\" rx=\"3\" ry=\"2\" fill=\"#283748\"/></g><g transform=\"translate(72 15)\"><path d=\"M46 0H128L95 200H14Z\" fill=\"#bfccd1\"/><path d=\"M51 175Q54 143 65 127Q52 109 61 71Q77 49 96 59L96 80 108 96 98 101 99 116 86 122 84 139 94 164Z\" fill=\"#8295a2\"/><ellipse cx=\"90\" cy=\"85\" rx=\"3\" ry=\"2\" fill=\"#283748\"/></g><g transform=\"translate(154 0)\"><path d=\"M46 0H128L95 200H14Z\" fill=\"#a9b5ba\"/><path d=\"M51 175Q54 143 65 127Q52 109 61 71Q77 49 96 59L96 80 108 96 98 101 99 116 86 122 84 139 94 164Z\" fill=\"#8295a2\"/><ellipse cx=\"90\" cy=\"85\" rx=\"3\" ry=\"2\" fill=\"#283748\"/></g>",
+    "overlay": "<path d=\"M118 0L85 199M200 0L167 199\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-63"
+    ],
+    "combinations": [
+      "drama-14"
+    ]
+  },
+  {
+    "id": "drama-65",
+    "name": "異時同図",
+    "en": "Continuous narrative",
+    "category": "特殊構図",
+    "tags": [
+      "連続叙述",
+      "時間",
+      "反復"
+    ],
+    "note": "同一人物を連続した一つの背景内で異なる行為として反復する。一枚の中で時間を進める。",
+    "effect": "一枚の中で時間を進める",
+    "use": "旅の経路、作業の物語",
+    "placement": "同一人物を連続した一つの背景内で異なる行為として反復する",
+    "occupancy": "人物各高35%、全幅85%",
+    "camera": "通路を長く見通せる側面",
+    "depth": "奥行きは連続し、時点だけを変える",
+    "gaze": "入口から出口へ姿勢の変化を追う",
+    "positive": "same recognizable person appears three times in one continuous setting, entering doorway, crossing room, then sitting on bench, no panel borders",
+    "negative": "separate bordered panels",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"155\" width=\"320\" height=\"45\" fill=\"#a9b5ba\"/><g transform=\"translate(38 147) scale(0.64)\"><path d=\"M-50 0V-75Q0 -135 50 -75V0H34V-70Q0 -110 -34 -70V0Z\" fill=\"#8295a2\"/></g><g transform=\"translate(44 147) rotate(0) scale(0.98 0.98)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(143 150) rotate(9) scale(1.08 1.08)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-3 -42L-16 -34 -24 -39 M6 -42L17 -47 22 -53\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-16 -13 -26 -19 M4 -22L18 -20 23 -5\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"231\" y=\"139\" width=\"55\" height=\"6\" fill=\"#8295a2\"/><path d=\"M236 144v17m43 -17v17\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(253 150) rotate(0) scale(1.05 1.05)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M40 80Q94 66 145 82T254 83\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-54"
+    ],
+    "combinations": [
+      "drama-38"
+    ]
+  },
+  {
+    "id": "drama-66",
+    "name": "窓枠による二場面",
+    "en": "Architectural split frame",
+    "category": "特殊構図",
+    "tags": [
+      "分割",
+      "建築",
+      "同時性"
+    ],
+    "note": "一本の壁柱で視界を分け、左右で別の行為を同時に見せる。共存する二場面を比較させる。",
+    "effect": "共存する二場面を比較させる",
+    "use": "集合住宅、職場",
+    "placement": "一本の壁柱で視界を分け、左右で別の行為を同時に見せる",
+    "occupancy": "両室各45%",
+    "camera": "建物を正面から見通す",
+    "depth": "柱より奥に独立した二部屋",
+    "gaze": "片側の動作から柱を越えて反対へ",
+    "positive": "central structural pier divides the view into two rooms, one standing figure reaches upward on the left, seated figure on the right, continuous architectural facade",
+    "negative": "uninterrupted room without a divider",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"156\" width=\"320\" height=\"44\" fill=\"#a9b5ba\"/><rect x=\"0\" y=\"16\" width=\"320\" height=\"13\" fill=\"#8295a2\"/><rect x=\"149\" y=\"25\" width=\"21\" height=\"143\" fill=\"#8295a2\"/><g transform=\"translate(76 149) rotate(-11) scale(1.6 1.6)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(241 160) rotate(0) scale(-1.35 1.35)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M2 -39L13 -33 20 -36 M-3 -38L-9 -29 -5 -25\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2 -22L-17 -15 -5 -8 M4 -22L17 -20 11 -8\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"223\" y=\"150\" width=\"36\" height=\"7\" fill=\"#8295a2\"/>",
+    "overlay": "<path d=\"M159 25V169M43 88H122M193 107H272\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-58"
+    ],
+    "combinations": [
+      "drama-61"
+    ]
+  },
+  {
+    "id": "drama-67",
+    "name": "透ける車窓の二重像",
+    "en": "Layered window reflection",
+    "category": "特殊構図",
+    "tags": [
+      "ガラス",
+      "反射",
+      "透過"
+    ],
+    "note": "窓に映る横顔と、ガラス越しの街並みを同じ場所に重ねる。内面と外界を同時に描ける。",
+    "effect": "内面と外界を同時に描ける",
+    "use": "移動中の肖像",
+    "placement": "窓に映る横顔と、ガラス越しの街並みを同じ場所に重ねる",
+    "occupancy": "顔の像35%、街並みは全幅",
+    "camera": "車窓に斜めから向ける",
+    "depth": "鏡像と透過像を部分的に重ねる",
+    "gaze": "鼻先から透ける屋根へ抜ける",
+    "positive": "translucent profile reflected on a train window overlapping the visible city beyond, window mullion anchors both layers",
+    "negative": "opaque window reflection masking street",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 132v-33h17v13h15v-39h21v31h12v-12h19v22h12v-34h18v17h24v-30h20v40h15v-23h20v17h22v-32h23v45h24v-51h16v27h24v-13h18V200H0Z\" fill=\"#bfccd1\"/><g transform=\"translate(43 21) scale(1.4)\"><path d=\"M10 127Q18 105 41 97L48 82Q24 62 35 36Q45 12 71 21Q85 26 87 43L102 57 91 62 90 75 77 82 77 96 106 115Z\" fill=\"#283748\" opacity=\".55\"/></g><rect x=\"262\" y=\"0\" width=\"9\" height=\"200\" fill=\"#8295a2\"/><path d=\"M0 174H320\" fill=\"none\" stroke=\"#283748\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "overlay": "<path d=\"M82 53Q138 31 165 101L145 109M166 128H253\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-61"
+    ],
+    "combinations": [
+      "drama-03"
+    ]
+  },
+  {
+    "id": "drama-68",
+    "name": "分割焦点の対",
+    "en": "Split-diopter pair",
+    "category": "特殊構図",
+    "tags": [
+      "二焦点",
+      "映画",
+      "近遠"
+    ],
+    "note": "近い顔と遠い全身を両端に分け、中間帯を空ける。同時に鮮明な異なる距離を対比できる。",
+    "effect": "同時に鮮明な異なる距離を対比できる",
+    "use": "サスペンス、気づき",
+    "placement": "近い顔と遠い全身を両端に分け、中間帯を空ける",
+    "occupancy": "近い顔30%、遠い人物高30%",
+    "camera": "前景の頬に近い低い位置",
+    "depth": "近景と遠景を鮮明にし、中間に切替帯",
+    "gaze": "両焦点の間を跳ぶ",
+    "positive": "split diopter composition, near profile sharp on left and distant whole figure sharp at right, unobtrusive soft vertical transition between focus planes",
+    "negative": "single focus plane with distant person blurred",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"86\" width=\"320\" height=\"114\" fill=\"#a9b5ba\"/><path d=\"M0 200L222 86h10L320 200Z\" fill=\"#8295a2\"/><g transform=\"translate(249 119) rotate(0) scale(0.95 0.95)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-5 -37L-10 -23 -9 -17 M4 -37L10 -24 14 -22\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-6 -11 -8 0 M3 -22L7 -12 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"146\" y=\"0\" width=\"22\" height=\"200\" fill=\"#bfccd1\" opacity=\".6\"/><path d=\"M0 0H46Q82 16 85 63L108 83 91 91 91 108 78 118 74 142 94 163 122 200H0Z\" fill=\"#283748\"/>",
+    "overlay": "<path d=\"M15 42H98V111M231 55H271V123\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-45"
+    ],
+    "combinations": [
+      "drama-03"
+    ]
+  },
+  {
+    "id": "drama-69",
+    "name": "ページをまたぐ人物",
+    "en": "Panel breakout",
+    "category": "特殊構図",
+    "tags": [
+      "漫画",
+      "越境",
+      "コマ"
+    ],
+    "note": "斜めのコマ枠の前に人物を重ね、手だけ隣のコマに突き出す。画面の区切りを突き破る動勢が出る。",
+    "effect": "画面の区切りを突き破る動勢が出る",
+    "use": "漫画表紙、広告",
+    "placement": "斜めのコマ枠の前に人物を重ね、手だけ隣のコマに突き出す",
+    "occupancy": "人物高62%、突出幅10%",
+    "camera": "主体の横から枠面を見る",
+    "depth": "コマ内の背景、枠、人物の順で重ねる",
+    "gaze": "足から腕、枠を越えた手へ",
+    "positive": "comic panel with a slanted border, figure stands inside left panel but extended hand breaks across the border into adjacent panel, shared limb continuous across gutter",
+    "negative": "entire person inside the same panel",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M8 11H195L138 189H8Z\" fill=\"#8295a2\"/><path d=\"M203 11H311V189H148Z\" fill=\"#bfccd1\"/><g transform=\"translate(134 157) rotate(15) scale(1.85 1.85)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M196 13L139 188M144 100L207 87\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-66"
+    ],
+    "combinations": [
+      "drama-01"
+    ]
+  },
+  {
+    "id": "drama-70",
+    "name": "水面で分かれる上下世界",
+    "en": "Over-under waterline",
+    "category": "特殊構図",
+    "tags": [
+      "半水面",
+      "上下",
+      "水中"
+    ],
+    "note": "水面を画面の途中に置き、水上の舟と水中の泳者を同時に見せる。一つの場所の二環境を対応させる。",
+    "effect": "一つの場所の二環境を対応させる",
+    "use": "海洋、探検",
+    "placement": "水面を画面の途中に置き、水上の舟と水中の泳者を同時に見せる",
+    "occupancy": "水上45%、水中55%",
+    "camera": "レンズの中央を水面に合わせる",
+    "depth": "水面上の遠景と水中の近景を別に構成",
+    "gaze": "舟底から下の泳者へ",
+    "positive": "over-under water photograph, wavy waterline crosses frame, boat on the surface above and swimmer below in the same vertical slice",
+    "negative": "underwater-only view",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><path d=\"M0 89Q50 78 98 89T197 89T320 89V200H0Z\" fill=\"#8295a2\"/><path d=\"M62 70Q103 77 143 68L129 87H80Z\" fill=\"#283748\"/><path d=\"M106 71V38\" fill=\"none\" stroke=\"#283748\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 41L132 64H110Z\" fill=\"#bfccd1\"/><g transform=\"translate(172 153) rotate(78) scale(1.03 1.03)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-18 -38 -26 -43 M5 -40L18 -36 27 -39\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-3 -22L-10 -11 -22 -9 M4 -21L8 -6 18 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+    "overlay": "<path d=\"M4 88Q52 79 99 88T197 88T316 88M106 80L190 150\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-59"
+    ],
+    "combinations": [
+      "drama-37"
+    ]
+  },
+  {
+    "id": "drama-71",
+    "name": "回転対称の双像",
+    "en": "Rotational double",
+    "category": "特殊構図",
+    "tags": [
+      "回転対称",
+      "双像",
+      "対比"
+    ],
+    "note": "二人を画面中心の周囲に180度回転した位置と姿勢で向かい合わせる。上下を逆にしても主体が入れ替わって読める。",
+    "effect": "上下を逆にしても主体が入れ替わって読める",
+    "use": "カード絵、二面性",
+    "placement": "二人を画面中心の周囲に180度回転した位置と姿勢で向かい合わせる",
+    "occupancy": "各人物高50%",
+    "camera": "画面面に正対",
+    "depth": "同じ平面に等しい重量の二像",
+    "gaze": "中心を挟んで半回転する",
+    "positive": "two equally sized figures related by half-turn about the image center, one upright and the other inverted, hands approach across the center",
+    "negative": "parallel upright figures",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><g transform=\"translate(101 162) rotate(15) scale(1.6 1.6)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"rotate(180 160 100)\"><g transform=\"translate(101 162) rotate(15) scale(1.6 1.6)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#8295a2\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#8295a2\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#8295a2\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#8295a2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g>",
+    "overlay": "<path d=\"M104 151Q183 183 219 112M216 49Q137 17 101 88\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-44"
+    ],
+    "combinations": [
+      "drama-36"
+    ]
+  },
+  {
+    "id": "drama-72",
+    "name": "影絵の合成形",
+    "en": "Joined silhouette illusion",
+    "category": "特殊構図",
+    "tags": [
+      "影絵",
+      "合成",
+      "ゲシュタルト"
+    ],
+    "note": "離れた二人の腕と胴の重なりで別の物の輪郭を立ち上げる。部分と全体の認識が往復する。",
+    "effect": "部分と全体の認識が往復する",
+    "use": "影絵、舞台造形",
+    "placement": "離れた二人の腕と胴の重なりで別の物の輪郭を立ち上げる",
+    "occupancy": "合成形幅55%",
+    "camera": "重なりが閉じる位置から正対",
+    "depth": "奥行きの異なる二人を一枚の輪郭に投影",
+    "gaze": "合体した輪郭から元の身体へ",
+    "positive": "two performers bend and join raised arms overhead to form a single arch silhouette, negative opening below reads as a doorway before the separate bodies resolve",
+    "negative": "large gap separating raised hands",
+    "scene": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#e4e9e6\"/><rect x=\"0\" y=\"169\" width=\"320\" height=\"31\" fill=\"#a9b5ba\"/><g transform=\"translate(85 168) rotate(15) scale(1.55 1.55)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(235 168) rotate(-15) scale(-1.55 1.55)\"><ellipse cx=\"2\" cy=\"-52\" rx=\"6\" ry=\"8\" fill=\"#283748\"/><path d=\"M5 -55L11 -51 6 -50Z\" fill=\"#283748\"/><path d=\"M-5 -44Q1 -47 7 -42L7 -35 4 -21 -5 -20 -8 -34Z\" fill=\"#283748\"/><path d=\"M-4 -40L-12 -29 -15 -24 M5 -41L18 -47 34 -49\" fill=\"none\" stroke=\"#283748\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -21L-15 -9 -20 0 M3 -21L7 -11 10 0\" fill=\"none\" stroke=\"#283748\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M110 99Q128 60 160 56Q191 60 210 99\" fill=\"none\" stroke=\"#283748\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "overlay": "<path d=\"M87 160Q104 55 159 52Q215 55 236 160\" fill=\"none\" stroke=\"#b35d46\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "related": [
+      "drama-25"
+    ],
+    "combinations": [
+      "drama-62"
+    ]
+  }
+]

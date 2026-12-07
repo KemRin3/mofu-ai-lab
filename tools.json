@@ -15,6 +15,14 @@
           "meta": "192 PALETTES"
         },
         {
+          "id": "composition-atlas",
+          "title": "構図図鑑",
+          "description": "205種類の構図を図で比較し、プロンプトと構図参照PNGを取得する。",
+          "url": "experiments/composition-atlas/",
+          "icon": "layers",
+          "meta": "205 COMPOSITIONS"
+        },
+        {
           "id": "svg-material-atlas",
           "title": "SVG Material Atlas",
           "description": "SVGの質感・光・装飾・モーション表現を比較し、素材を取得する。",

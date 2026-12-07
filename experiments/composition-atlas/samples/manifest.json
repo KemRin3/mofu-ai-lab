@@ -1,0 +1,44 @@
+{
+  "layout-01": {
+    "text": {
+      "status": "generated",
+      "image": "images/layout-01-text.webp",
+      "reference": null,
+      "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. When people are called for, use an adult traveler in a short ochre jacket and dark trousers as the principal figure. For object or landscape compositions retain the specified subject. No captions, guides or arrows. one isolated upright figure, torso centered on both axes, equal margins on either side, plain backdrop",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "全身がほぼ中央。左右の余白が釣り合う。"
+    },
+    "guided": {
+      "status": "generated",
+      "image": "images/layout-01-guided.webp",
+      "reference": "references/layout-01.png",
+      "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. When people are called for, use an adult traveler in a short ochre jacket and dark trousers as the principal figure. For object or landscape compositions retain the specified subject. No captions, guides or arrows. one isolated upright figure, torso centered on both axes, equal margins on either side, plain backdrop",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "中央配置と横向きの歩行姿勢を反映。ガイドより人物がやや小さい。"
+    }
+  }
+}

@@ -29,6 +29,7 @@ and validates what actually happens.
 - [`svg-material-atlas`](experiments/svg-material-atlas/) — 96 reusable SVG material and motion-graphics studies, cyber frames, and transparent overlays.
 - [`tetsuzuki-wiki`](experiments/tetsuzuki-wiki/) — Japanese procedure-guide wiki prototype.
 - [`color-palette-catalog`](experiments/color-palette-catalog/) — visual color-palette catalog.
+- [`composition-atlas`](experiments/composition-atlas/) — 205 illustrated compositions with generation prompts and downloadable reference frames.
 - [`skill-quarantine`](experiments/skill-quarantine/) — research prototype for inspecting untrusted agent skills without executing them.
 - [`h3-optimizer`](experiments/h3-optimizer/) — MiniMax H3 optimizer and benchmark notes.
 - [`zonos2-avx512`](experiments/zonos2-avx512/) — Zonos2 AVX-512 compatibility investigation.

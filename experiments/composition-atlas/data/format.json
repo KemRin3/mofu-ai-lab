@@ -1,0 +1,92 @@
+[
+  {
+    "id": "format-01",
+    "name": "吹き抜け断面の隔たり",
+    "en": "Atrium cutaway separation",
+    "category": "環境構図",
+    "tags": [
+      "断面",
+      "吹き抜け",
+      "上下階",
+      "隔絶"
+    ],
+    "note": "同じ吹き抜けに面した上下の踊り場に一人ずつ置く。床を途中で切り、二人の間に連続した空洞を残す。",
+    "effect": "互いが見える距離と、すぐには渡れない高さの隔たりを同時に見せる。",
+    "use": "駅でのすれ違い、劇場の舞台裏、探索ゲームの上下階",
+    "placement": "上階の人物を左端の手すり際、下階の人物を右の踊り場に配置。",
+    "occupancy": "二人合わせて画面面積の約2〜4%。",
+    "camera": "向かいの壁から水平に見る断面状の遠景。",
+    "depth": "奥壁を淡く落とし、床版の切り口と人物を手前に重ねる。",
+    "gaze": "上の人物から空洞を斜めに横断し、下の人物へ着地する。",
+    "positive": "architectural cutaway across an open atrium, one figure on a short upper-left landing and another on a lower-right landing, visible slab edges stop short of each other, continuous open shaft between their eyelines",
+    "negative": "single uninterrupted floor, both figures on the same level",
+    "scene": "<path d=\"M0 0H320V200H0Z\" fill=\"#c3cccf\"/><rect x=\"147.20000000000002\" y=\"0\" width=\"16\" height=\"200\" fill=\"#a8b7bd\"/><rect x=\"0\" y=\"68\" width=\"124.80000000000001\" height=\"12\" fill=\"#435568\"/><rect x=\"179.20000000000002\" y=\"172\" width=\"140.8\" height=\"16\" fill=\"#435568\"/><use href=\"#person\" transform=\"translate(105.60000000000001 68) scale(0.7142857142857143)\"/><use href=\"#person\" transform=\"translate(204.8 172) scale(-0.7142857142857143 0.7142857142857143)\"/>",
+    "overlay": "<path d=\"M105 43 204 133\" fill=\"none\" stroke=\"#af5a36\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>",
+    "alternate": {
+      "ratio": "portrait",
+      "width": 180,
+      "height": 300,
+      "scene": "<path d=\"M0 0H180V300H0Z\" fill=\"#c3cccf\"/><rect x=\"82.8\" y=\"0\" width=\"9\" height=\"300\" fill=\"#a8b7bd\"/><rect x=\"0\" y=\"102.00000000000001\" width=\"70.2\" height=\"18\" fill=\"#435568\"/><rect x=\"100.80000000000001\" y=\"258\" width=\"79.2\" height=\"24\" fill=\"#435568\"/><use href=\"#person\" transform=\"translate(59.400000000000006 102.00000000000001) scale(0.6428571428571429)\"/><use href=\"#person\" transform=\"translate(115.2 258) scale(-0.6428571428571429 0.6428571428571429)\"/>"
+    }
+  },
+  {
+    "id": "format-02",
+    "name": "円卓の空席",
+    "en": "Empty seat at the round table",
+    "category": "複数人物",
+    "tags": [
+      "空席",
+      "円卓",
+      "負の空間",
+      "真俯瞰"
+    ],
+    "note": "円卓の周囲に並ぶ人の列を手前の一席で途切れさせる。",
+    "effect": "人がいない場所が、その場で最も意味を持つ。",
+    "use": "会議に来ない一人、家族劇、推理ゲームの会合",
+    "placement": "頭と肩を円周に沿わせ、六時方向に椅子だけを残す。",
+    "occupancy": "卓は幅の約45〜65%。人物は卓の外周に収める。",
+    "camera": "卓の中央から真下を向く。",
+    "depth": "天板、人物の肩、床の三面を重なりで区別。",
+    "gaze": "周囲の反復を追う視線が、空席で止まる。",
+    "positive": "overhead round table seen in full, seven seated people evenly spaced along its perimeter, the eighth chair at the bottom is visibly empty, shoulders oriented toward the center, continuous floor surrounding the arrangement",
+    "negative": "all chairs occupied, eye-level conference shot",
+    "scene": "<circle cx=\"160\" cy=\"100\" r=\"62\" fill=\"#9daeb3\"/><g transform=\"translate(160 173.78) rotate(0) scale(0.9538461538461539)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/></g><g transform=\"translate(107.82966168405653 152.17033831594347) rotate(45) scale(0.9538461538461539)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(86.22 100) rotate(90) scale(0.9538461538461539)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(107.82966168405652 47.829661684056525) rotate(135) scale(0.9538461538461539)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(160 26.22) rotate(180) scale(0.9538461538461539)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(212.17033831594347 47.82966168405651) rotate(225) scale(0.9538461538461539)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(233.78 99.99999999999999) rotate(270) scale(0.9538461538461539)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(212.1703383159435 152.17033831594347) rotate(315) scale(0.9538461538461539)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g>",
+    "overlay": "<circle cx=\"160\" cy=\"174\" r=\"16\" fill=\"none\" stroke=\"#b46241\" stroke-dasharray=\"4 3\" stroke-width=\"2\"/>",
+    "alternate": {
+      "ratio": "square",
+      "width": 240,
+      "height": 240,
+      "scene": "<circle cx=\"120\" cy=\"120\" r=\"74.4\" fill=\"#9daeb3\"/><g transform=\"translate(120 208.536) rotate(0) scale(1.1446153846153848)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/></g><g transform=\"translate(57.395594020867826 182.6044059791322) rotate(45) scale(1.1446153846153848)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(31.464 120) rotate(90) scale(1.1446153846153848)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(57.39559402086782 57.395594020867826) rotate(135) scale(1.1446153846153848)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(119.99999999999999 31.464) rotate(180) scale(1.1446153846153848)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(182.60440597913217 57.39559402086781) rotate(225) scale(1.1446153846153848)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(208.536 119.99999999999999) rotate(270) scale(1.1446153846153848)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g><g transform=\"translate(182.6044059791322 182.60440597913214) rotate(315) scale(1.1446153846153848)\"><rect x=\"-10\" y=\"-6\" width=\"20\" height=\"14\" fill=\"#657984\"/><ellipse rx=\"13\" ry=\"5\" fill=\"#475768\"/><ellipse cy=\"-3\" rx=\"7\" ry=\"8\" fill=\"#28394b\"/></g>"
+    }
+  },
+  {
+    "id": "format-03",
+    "name": "地表と水中の同時断面",
+    "en": "Over-under waterline frame",
+    "category": "特殊構図",
+    "tags": [
+      "半水面",
+      "水中",
+      "二層",
+      "断面"
+    ],
+    "note": "水面にまたがる位置から、陸上の桟橋と水中に続く杭を一画面に収める。",
+    "effect": "見慣れた風景の下に、普段見えないもう一つの空間を示す。",
+    "use": "海辺の生態、港のコンセプトアート、冒険映画",
+    "placement": "桟橋を左から張り出させ、杭を水面の上下でつなぎ、右下に魚を置く。",
+    "occupancy": "水中を高さの約55〜65%に取り、桟橋は幅の約半分。",
+    "camera": "カメラの中央付近を水面に置き、ほぼ水平に向ける。",
+    "depth": "岸の遠景は上段に留め、水中は杭と魚の前後差で深くする。",
+    "gaze": "水平な桟橋から垂直な杭へ折れ、水中の魚へ移る。",
+    "positive": "split-level over-under photograph with the camera half submerged, pier deck extending in from left, uninterrupted wooden posts visible both above and below the rippling waterline, small fish beyond the posts on the lower right",
+    "negative": "diptych border, separate locations, entirely underwater view",
+    "scene": "<path d=\"M0 82Q80 77 163.2 82T320 82V200H0Z\" fill=\"#7f9da6\"/><path d=\"M0 178Q160 164 320 190V200H0Z\" fill=\"#5e7c89\"/><rect x=\"0\" y=\"67\" width=\"176\" height=\"7\" fill=\"#526573\"/><rect x=\"64\" y=\"73\" width=\"5\" height=\"92\" fill=\"#435869\"/><rect x=\"160\" y=\"73\" width=\"5\" height=\"102\" fill=\"#435869\"/><use href=\"#person\" transform=\"translate(131.2 67) scale(0.5)\"/><g transform=\"translate(243.2 144)\"><ellipse rx=\"12\" ry=\"5\" fill=\"#405965\"/><path d=\"M10 0l10-6v12Z\" fill=\"#405965\"/></g>",
+    "overlay": "<path d=\"M0 82H320M162 80v90\" stroke=\"#f5d7a1\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>",
+    "alternate": {
+      "ratio": "square",
+      "width": 240,
+      "height": 240,
+      "scene": "<path d=\"M0 98.39999999999999Q60 93.39999999999999 122.4 98.39999999999999T240 98.39999999999999V240H0Z\" fill=\"#7f9da6\"/><path d=\"M0 213.6Q120 196.79999999999998 240 228V240H0Z\" fill=\"#5e7c89\"/><rect x=\"0\" y=\"83.39999999999999\" width=\"132\" height=\"7\" fill=\"#526573\"/><rect x=\"48\" y=\"89.39999999999999\" width=\"5\" height=\"110.4\" fill=\"#435869\"/><rect x=\"120\" y=\"89.39999999999999\" width=\"5\" height=\"122.4\" fill=\"#435869\"/><use href=\"#person\" transform=\"translate(98.39999999999999 83.39999999999999) scale(0.5)\"/><g transform=\"translate(182.4 172.79999999999998)\"><ellipse rx=\"12\" ry=\"5\" fill=\"#405965\"/><path d=\"M10 0l10-6v12Z\" fill=\"#405965\"/></g>"
+    }
+  }
+]

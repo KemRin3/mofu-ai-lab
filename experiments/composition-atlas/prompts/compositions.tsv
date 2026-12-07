@@ -1,0 +1,206 @@
+﻿id	name	positive	negative
+layout-01	中央一点配置	one isolated upright figure, torso centered on both axes, equal margins on either side, plain backdrop	off-center torso, rival focal points
+layout-02	三分割交点	face at upper-left thirds intersection, shoreline along lower third, open landscape on right	centered face, centered horizon
+layout-03	黄金分割の交点	single sail tip at 62 percent of frame width and 38 percent of frame height, long quiet shore below	sail at dead center
+layout-04	端寄せ	complete standing person just inside left border, narrow sliver between shoulder and frame, remaining wall empty	cropped shoulder, centered figure
+layout-05	隅の錨点	small sailboat anchored close to both lower and left borders, faint shore at upper right	boat halfway up the frame
+layout-06	低位置の地平線	narrow strip of land at bottom, sky fills five sixths, flock suspended far above horizon	horizon through center
+layout-07	高位置の地平線	high horizon near top sixth, cultivated field fills lower frame, long furrows extend to distant edge	broad sky, centered horizon
+layout-08	上下二段の配置	side elevation, pedestrian on bridge in upper register, boat directly below in lower register, deck divides scene horizontally	subjects side by side
+layout-09	見通し窓への配置	whole figure visible in a narrow clean gap between two tree silhouettes, head clear of branches	head merged into branches
+layout-10	主役と衛星	one large flagship surrounded by three much smaller boats with generous gaps, flagship clearly dominant	equal sized fleet
+layout-11	岸ぎわの接点	side view, bow of sailboat just touching edge of a pier, tiny contact point between distinct silhouettes	overlapping hull and pier, wide gap
+layout-12	奇数のまとまり	three distinct trees forming a compact odd-numbered cluster, visible gaps, varied heights, bare ground around group	paired trees, continuous forest
+layout-13	基準線ぞろえ	three differently sized objects standing on one exact baseline, front elevation, clearly visible feet and tops	staggered depth, uneven ground
+layout-14	三角形の構え	two low rocks flank a high central tower, silhouette forms a broad triangular mass	flat skyline
+layout-15	逆三角の構え	massive cliffs occupy both upper corners, descending rock faces narrow toward a lone figure at bottom center	broad open valley floor
+layout-16	斜線構図	long rising ridge runs from lower left to upper right, hiker standing directly on the ridge	horizontal ridge
+layout-17	X字交差	two broad paths cross at oblique angles making a clear X, traveler at intersection, overhead view	parallel roads
+layout-18	S字曲線	wide river enters bottom left, bends right then left before tapering into distant bank, continuous S shape	straight channel
+layout-19	C字の包囲	crescent shore curls around sailboat, clear opening on right side, near and far arms both visible	closed circular lake
+layout-20	稲妻形	switchback trail cuts three sharp alternating turns across hillside, widest at bottom, tiny summit hut	smooth flowing curve
+layout-21	放射構図	overhead plaza, seven avenues radiate from a single round fountain, distinct wedges between spokes	parallel streets
+layout-22	螺旋の巻き込み	overhead spiral staircase coils inward through more than one turn, steps progressively narrower toward center	concentric isolated rings
+layout-23	L字の支え	large tree trunk on left connects to low horizontal riverbank, open interior holds a small distant sailboat	objects enclosing all four edges
+layout-24	V字の谷口	two ridgelines descend from left and right toward a low central notch, distant tower inside notch	flat uninterrupted skyline
+layout-25	同心円	nested elliptical shorelines encircle a small island with one tree, all rings share a center	open spiral, offset rings
+layout-26	階段状の輪郭	street elevation, adjoining roofs rise in four clear steps, one rooftop figure at the highest step	random roof heights
+layout-27	広いネガティブスペース	one tiny tree against vast uninterrupted sky, low thin ground strip, most of frame featureless	busy sky, large subject
+layout-28	ルックルーム	profile figure near left edge looking toward ample clear space on right, small margin behind head	looking into nearest edge
+layout-29	ショートサイド	profile figure placed close to right edge looking right out of frame, broad empty space behind back	generous space in front of face
+layout-30	コピー用の余白	still life cluster confined to rightmost third, entire left half is uninterrupted plain surface extending to borders	objects or texture on left half, lettering
+layout-31	上詰まり	full standing figure with crown just clearing upper border by a very thin sliver, feet visible near bottom	large gap above head
+layout-32	過剰なヘッドルーム	small seated-area figure at base of very tall bare wall, space above head several times figure height, horizontal floor junction	close crop above head
+layout-33	左右の鏡映対称	front elevation of symmetrical gate, identical trees equidistant on either side, central opening on vertical axis	asymmetric facade, oblique viewpoint
+layout-34	非対称の釣り合い	large pale tree on one side counterbalanced by a much smaller dark human silhouette across empty space	identical objects at equal distances
+layout-35	高密度の総柄	dense repeating canopy across entire frame including cropped edges, similar scale throughout, no central hero	empty central clearing, single towering tree
+layout-36	密から疎への移行	equal-size birds tightly packed at left, increasingly wide gaps toward a solitary bird at right, continuous density gradient	uniform spacing, size gradient
+layout-37	中央の空洞	ring of trees around a visibly empty central clearing, no object at center, tree crowns establish outer boundary	tree at center
+layout-38	水平帯の分割	three broad nearly horizontal landscape bands of unequal heights, distant sea, broad sand, narrow foreground grass, no strong vertical feature	dominant diagonal shoreline
+layout-39	くさび形の余白	upward view between two building facades, sky gap tapers from broad top opening to narrow slit at bottom, wedge-shaped empty space	parallel wall edges, constant gap
+layout-40	収束する誘導線	two rails enter lower corners and converge beneath a distant traveler, track ties tighten in distance	rails diverging toward subject
+layout-41	視線のリレー	two profile figures looking right, faces successively higher and smaller, bird beyond second gaze, heads visibly separated	figures looking at camera
+layout-42	指先の誘導	foreground profile with arm extended horizontally toward a distant tower, fingertip and tower top precisely aligned	arm bent down, tower behind the figure
+layout-43	明暗による焦点	single small bright doorway around a silhouetted figure in an otherwise continuous dark wall, strongest tonal boundary there	multiple bright openings
+layout-44	反復の破れ	row of equally spaced narrow conifers, one rounded broadleaf crown breaks contour at the fifth position, same baseline	many assorted trees, no repeating pattern
+layout-45	明度の階段	four matching towers in a row, equal size, values step consistently from near-background pale to deep dark across the frame	random values, equal contrast
+layout-46	弧を描く反復	flock of birds spaced along one clean arch, apex near upper center, each bird separate from its neighbors	random scatter, straight flock
+layout-47	輪郭の接続	distant island slopes down to right, separated sail edge continues the same diagonal after a visible gap, align contours across space	touching silhouettes, mismatch in slope
+layout-48	額の奥の焦点	large near window surrounds a smaller distant arch, single figure exactly inside both clear apertures	misaligned openings hiding person
+layout-49	動線の痕跡	trail of paired footprints winding from lower left foreground to feet of lone traveler, prints diminish steadily toward traveler	footprints extending beyond traveler
+layout-50	孤立した鮮色	equal-sized repeated forms on the same plane, only one has markedly higher chroma, all others muted, no size advantage	multiple equally saturated objects
+layout-51	形のエコー	distant triangular mountain and a separate near triangular sail echo each other across the frame, distinct scales and planes	sail overlapping mountain peak
+layout-52	逆流する導線	four fish swimming right in profile, one opposing fish swimming left directly toward the group, clear gap between noses	all fish facing same way
+layout-53	前中後景の三層	large cropped rock foreground, full traveler in middle distance, pale distant mountain behind, three distinct overlapping planes	single flat backdrop
+layout-54	遮蔽で示す前後	near trunk overlaps part of a standing figure, face peeks around edge, background continues behind both	silhouettes separated by empty gap
+layout-55	前景のルプソワール	dark oversized tree trunk and branch at near left margin, open distant landscape beyond, small tower across valley	dark object centered over vista
+layout-56	額縁構図	view through a large foreground arch, continuous arch borders both sides and top, distant sailboat framed fully within opening	subject crossing arch, arch behind subject
+layout-57	一点透視の回廊	interior corridor seen straight down its axis, floor and ceiling edges converge to one central vanishing point, front-facing end wall	oblique side view, diverging edges
+layout-58	二点透視の街角	building corner facing camera, vertical edges upright, two horizontal sets recede toward separate left and right vanishing points	flat front elevation
+layout-59	大気遠近の山並み	three overlapping mountain ranges, nearest ridge dark and sharply indented, each farther range paler with less contrast and detail	distant ridge sharpest and darkest
+layout-60	きめの勾配	paving stones cover a receding plane, huge individually readable slabs in foreground, densely packed tiny slabs at far edge	uniform tiles across image plane
+layout-61	相対サイズの遠近	row of identical lampposts at increasing distances, nearest tall post at frame side, successively smaller posts with shrinking gaps	different designs, equal apparent height
+layout-62	段床の高さ関係	three small boats of similar apparent size spread over continuous water, one near bottom edge and others progressively closer to visible horizon	boats aligned on same horizontal row
+layout-63	入れ子の連続門	four successive portals recede along one axis, each outline visible around the next, tiny opening at back	single doorway, equal-sized portals side by side
+layout-64	浮遊物の落ち影	rock suspended above a visible ground plane, detached cast shadow directly below with conspicuous clear gap, both fully framed	object touching shadow, hidden ground
+layout-65	抜けのある戸口	interior room with foreground bench, open doorway reveals a distant landscape and tiny sailboat, continuous line of sight beyond room	closed door, flat blank panel
+camera-01	水平アイレベル	level camera at the subject’s eye height, horizon passing behind the eyes, upright body	high horizon above the head, tilted verticals
+camera-02	ローアングル	camera below waist angled upward, figure rising against sky, horizon near bottom edge	overhead view, visible floor behind the head
+camera-03	ハイアングル	look down at a solitary figure from a balcony, pavement extends beyond their head, visible shoulders	skyline, eye-level portrait
+camera-04	鉛直俯瞰	straight-down overhead view, crown of head obscures torso, shoulders visible from above, paving fills frame	visible horizon, face-on standing silhouette
+camera-05	鉛直仰視	camera points straight up a shaft, four walls recede into a small overhead skylight, symmetric ceiling opening	floor plane, horizon
+camera-06	地面すれすれの視点	ground-skimming level camera, large shoe sole beside lens, distant walkers on a low horizon	overhead view, full foreground body
+camera-07	水面の目線	at water level, near waves conceal the swimmer’s chest, waterline just below chin, distant low shore	aerial swimming pool view
+camera-08	ダッチアングル	camera rolled clockwise, entire horizon and vertical architecture tilted together, character stands perpendicular to tilted ground	upright horizon, only the body leaning
+camera-09	肩越し視点	over a near shoulder, cropped back of head and shoulder at left, other speaker visible across the gap	two front-facing subjects side by side
+camera-10	主観ショット	first-person viewpoint, own forearms enter from both bottom corners, hands reach for an object between them	external view of protagonist, face visible
+camera-11	横顔の横位置	strict lateral profile, one eye visible, nose projects beyond the cheek, open space in front of face	frontal face, both eyes visible
+camera-12	斜め正面の三四分角	three-quarter face, both eyes visible, far cheek narrower, nose remains inside outer contour	strict profile, symmetric straight-on face
+camera-13	背面ショット	direct rear view, back of head and both shoulder blades visible, body faces distant destination	face turned toward camera
+camera-14	振り返りの逆肩	three-quarter rear view, torso facing away, head turned back over the near shoulder, cheek in profile	whole torso facing camera
+camera-15	監視カメラの隅視点	high fixed camera in a ceiling corner, opposite room corner visible, two walls and broad floor, small people far apart	eye-level close-up, horizon outdoors
+camera-16	床下からの透視	view from below a transparent floor, sole of shoe pressed against glass, legs taper toward waist, head beyond	side view of footwear, opaque ground
+camera-17	広角の近景・遠景対比	wide field of view from beside a foreground boulder, rock fills lower corner, distant peaks appear small beyond riverbed	distant telephoto viewpoint, similarly sized layers
+camera-18	遠距離からの望遠圧縮	distant camera with narrow telephoto framing, mountain appears enormous immediately behind a tower, overlapping ridgelines	near-camera exaggerated foreground
+camera-19	円周魚眼	circular fisheye image surrounded by dark corners, bowed walls wrap around central figure, complete round image visible	rectilinear edges, frame-filling rectangular image
+camera-20	対角魚眼	edge-to-edge rectangular fisheye view, straight central axis, outer columns bow outward, room wraps into both corners	black circular border, straight outer columns
+camera-21	超広角の直線建築	ultra-wide rectilinear interior, straight beams and upright columns, both side walls stretch to frame edges, small central doorway	bowed fisheye lines
+camera-22	平行垂直のシフト撮影	architectural elevation from street level, whole tall facade in frame, parallel upright edges from ground to parapet	leaning facade, converging verticals
+camera-23	三点透視の見上げ	near base of tower looking up along corner, both facades taper upward, vertical edges converge far above roof	parallel verticals, flat front elevation
+camera-24	等角投影	isometric orthographic room, three principal axes 120 degrees apart, parallel floor edges retain their spacing	strong vanishing point, receding objects shrinking
+camera-25	正投影の側面図	orthographic side elevation of a vehicle, axles aligned side-on, parallel roof and sill, no visible front or rear plane	three-quarter perspective, converging chassis
+camera-26	斜投影の断面箱	oblique cutaway projection, frontal rectangular wall true to shape, depth edges parallel at a diagonal, interior visible	converging depth edges, isometric frontal face
+camera-27	極端な短縮法	hand extended directly at lens dominates frame, forearm overlaps elbow and shoulder, head much smaller behind hand	arm stretched sideways across frame
+camera-28	強制遠近の接触	near hand held horizontally, fingertip precisely touches top of a distant tower in projection, both contours legible	visible gap between fingertip and landmark
+camera-29	マクロの表面風景	extreme macro crop of a leaf surface, blade margins outside frame, major vein spans corner to corner, fine branching veins visible	whole leaf on background
+camera-30	選択焦点の一輪	one sharply defined foreground flower, repeated blooms behind dissolve into overlapping soft discs, background detached from focal plane	uniform sharpness from front to back
+camera-31	深焦点の前後二役	deep-focus shot, large sharply drawn profile at left, small equally legible full figure in distant doorway at right, empty room between them	background bokeh, blurred distant figure
+camera-32	分割焦点の二距離	split-diopter framing, oversized crisp key at near left and sharp distant figure at far right, soft middle-distance band between focus zones	both subjects on one focal plane
+camera-33	大遠景	extreme long shot, human figure only one twentieth of frame height, landscape extends broadly on every side	portrait crop, figure dominates frame
+camera-34	環境付き全身ロング	long shot with a complete figure under half frame height, storefront and pavement clearly visible around them	tight full-length portrait, cropped feet
+camera-35	足先までの全身	full-length figure from crown to soles, entire body occupies most of frame height, small margins above and below	cut-off shoes, waist-up crop
+camera-36	膝上のニーショット	knee shot, figure framed from head to just above knees, hands and hips completely visible, lower legs outside frame	full body, waist-only crop
+camera-37	腰上のミディアム	medium shot framed from head to belt, both elbows visible, waistline at bottom edge	full figure, neckline crop
+camera-38	胸上のバストショット	medium close-up from upper chest to head, shoulders fully included, little headroom	waistline visible, forehead cropped
+camera-39	顔のクローズアップ	close-up isolating one face, chin and hairline inside frame, eyes and mouth dominate, only a hint of shoulders	bust shot, background-dominant framing
+camera-40	目だけの極端な寄り	extreme close-up of one eye, eyelids span the width, brow partly cropped, nose and mouth outside frame	whole face, both eyes
+camera-41	手元のインサート	insert shot cropped to the working hand and a small dial, fingers visibly contacting dial edge, face outside frame	full operator visible, unrelated wide room
+camera-42	足元のカットイン	cut-in on feet only, shins exit top edge, one sole flat on floor and other heel raised, clear floor contact	upper body visible, two static parallel feet
+camera-43	二人を収めるツーショット	balanced two-shot, two people equally sized at same distance, faces and shoulders clearly separated, one frame contains both	single close-up, one person obscures the other
+camera-44	机上のフラットレイ	flat-lay overhead still life, notebook, pencil and cup arranged separately on one tabletop, object outlines fully visible	oblique tabletop, overlapping stack
+camera-45	腰の小道具を残す切り取り	frame from head to upper thigh, tool pouch prominent beside hip and fully inside frame, face and belt object both legible	cropped tool pouch, tight headshot
+camera-46	横長のレターボックス窓	seen through a narrow horizontal opening, solid physical surfaces block upper and lower thirds, small figure visible in strip	unobstructed full-height image
+camera-47	引き戸の縦スリット	view through a barely opened sliding door, tall narrow vertical gap reveals part of a face and hand, most of frame blocked on both sides	open doorway revealing entire room
+camera-48	影だけを切り取る	only a projected human shadow stretches across an empty wall, actual person outside frame, shadow continues beyond bottom edge	visible person beside shadow
+camera-49	峡谷の切れ目	inside a deep canyon, high walls fill both edges, narrow river winds into a small notch of sky, valley floor visible	open plain, skyline across entire frame
+camera-50	稜線上の旅人	traveler silhouetted precisely on crest, clear sky behind entire upper body, ridge slopes rise toward feet	figure buried in busy mountain texture
+camera-51	蛇行河川の俯瞰	aerial oblique view of sinuous river, broad foreground meander narrows into smaller bends toward upper edge, land fills frame	straight canal, horizon dominates
+camera-52	等高線の段畑	stacked curved terraces wrapping around one hillside, bands broaden toward foreground, continuous ledges describe slope	flat evenly spaced horizontal stripes
+camera-53	海岸線の対角境界	elevated coastal view, diagonal surf line divides land and sea from lower left to upper right, tiny walker on beach side	horizontal horizon bisecting frame
+camera-54	森の開けた空き地	forest clearing enclosed by a wall of trees, lighter open ground surrounds one small figure, near trunks crop both edges	isolated tree on plain
+camera-55	樹冠の空窓	looking up through canopy, tapering trunks enter from corners, irregular opening of sky enclosed by overlapping foliage	ground visible, evenly spaced trees on horizon
+camera-56	街路峡谷	street canyon at pedestrian height, tall continuous facades on both sides, narrow street recedes to distant opening, thin strip of sky	broad plaza, widely separated buildings
+camera-57	屋上からの街区モザイク	oblique rooftop view, tightly packed building roofs fill image, narrow alleys between varied roof heights, no skyline	street-level facade, distant panoramic skyline
+camera-58	広場を囲む回廊	courtyard seen from one side, covered arcades enclose an open central square on three sides, far colonnade fully visible	open street, freestanding columns without enclosure
+camera-59	巨大アーチと通行人	monumental arch enclosing open sky, tiny full figure stands at the base of one pier, full arch crown visible	person comparable in height to opening
+camera-60	橋の径間と谷底	bridge deck crosses frame high above ravine, supports land on separated cliffs, uninterrupted void below span	bridge seen lengthwise, deck fills lower frame
+camera-61	地層の断面	side-on cutaway of terrain, thin land surface above tilted geological strata, enclosed cavern below, ground layers exposed	aerial terrain map, cave entrance only
+camera-62	窓から見た借景	distant mountain framed by two garden trees, low garden wall hides intervening town, mountain appears continuous with landscaped garden	high wall covering summit, open wilderness without garden
+camera-63	河口の扇状分岐	overhead river delta, single broad channel forks repeatedly into distributaries opening into a continuous coast, recognizable land islands	parallel canals, single meandering stream
+camera-64	洞口からの外景	view outward from inside a cave, irregular dark rock rim surrounds distant landscape, lone person at the threshold	viewer outside looking into dark tunnel
+camera-65	道路の峠越え	road climbs over foreground hill and disappears behind crest, a thin continuation reappears on distant slope, visible interruption between segments	one uninterrupted road to horizon
+drama-01	巨大な手前の掌	spread palm filling the left half very close to the lens, wrist receding toward a small face at upper right	frontal neutral portrait
+drama-02	靴底から見上げる	large shoe sole facing the camera at bottom center, shin overlaps knee, tiny head above the knee	side view of both shoes
+drama-03	巨大な顔の輪郭切断	an enormous cropped profile forms the entire left border, small standing figure beyond the nose in open space	complete foreground head inside frame
+drama-04	掌上の遠景人物	open palm stretching in from left, distant person's feet precisely touch the palm contour in projection, landscape visible behind	gap between feet and palm
+drama-05	建築をまたぐ巨人	giant figure straddling rows of houses, both legs on opposite sides of rooftops, roofs overlap shins	rooftops taller than the giant
+drama-06	天井を歩く人	upside-down person walking on the ceiling with feet touching its underside, upright chair on the floor below	both figures upright on floor
+drama-07	壁と床の二重重力	one figure stands on the floor, another stands horizontally with feet planted on the vertical right wall, shared room corner	two parallel upright bodies
+drama-08	画面外からの巨大な影	huge head-and-shoulders shadow entering from upper left across the wall, tiny figure at lower right, shadow caster outside frame	visible foreground shadow caster
+drama-09	隙間だけの目撃	opaque door leaves cover both sides, a single narrow vertical opening reveals a face and part of a torso in a distant hall	wide unobstructed doorway
+drama-10	頭上の偏荷重	heavy irregular overhang fills the upper right, small figure directly below its lowest tip, broad clear gap between them	boulder resting on ground
+drama-11	落ちかけた縁の重心	figure leaning far beyond the end of a narrow ledge, rear foot touches its tip, open drop below the torso	both feet centered on wide platform
+drama-12	奥行き軸の交差点	foreground elevated walkway runs toward upper left, second passage beneath recedes toward upper right, separate vanishing directions	both passages sharing one vanishing point
+drama-13	足元だけの登場	two massive arriving boots and trouser legs cropped by the top edge, small witness visible between the boots at floor level	full body visible in foreground
+drama-14	目の中の風景	single eye filling frame, distant mountain skyline reflected entirely within the circular iris, eyelids enclosing the reflection	landscape outside the eye only
+drama-15	視界を横切る巨大輪	oversized wheel cropped on three edges, spokes sweep across frame, distant mechanic visible through one opening	entire wheel in frame
+drama-16	水平線の段違い	single continuous coastline split by a vertical seam, horizon abruptly jumps upward on one side while the shore pattern aligns below	continuous level horizon
+drama-17	巨像の指先だけ	one huge fingertip descends from the top edge toward a tiny standing person, sliver of daylight between fingertip and head	full giant visible
+drama-18	画面外へ消えた視線先	separated onlookers at different heights all tilt their heads toward the same point beyond the upper-right corner, source remains outside frame	visible object of attention
+drama-19	途切れた橋の空白	two broken bridge decks stop short across a wide void, lone walker at the left broken tip, far landscape visible through missing span	intact bridge deck
+drama-20	異方向の階段	staircase climbs from lower left into center, second staircase attaches sideways to right wall from the same landing, figures stand perpendicular on separate flights	two stairs obeying one gravity axis
+drama-21	逆さ都市の挟圧	upright city below and inverted city hanging from the top, isolated floating figure in the narrow sky band between roofs	ordinary upright skyline only
+drama-22	唯一の逆向き	six people in profile walking right at even intervals, one centrally placed person faces left against the procession	all faces looking same way
+drama-23	足元からの穴越し	view from inside a pit, uneven rim encloses bright sky overhead, heads and shoulders lean inward from different edges of the opening	eye-level view across open land
+drama-24	地平線からの半顔	enormous forehead and one eye rising behind a long mountain ridge, nose and mouth completely occluded by terrain, tiny trees on ridge	unobstructed full face
+drama-25	内外反転の窓	dark interior wall, human-shaped opening revealing sky and a mountain ridge entirely inside the silhouette, floor continues around the opening	solid opaque person
+drama-26	小さな支点の巨大物	huge tilted cube resting on a single lower corner atop a slender pedestal, all visible edges converge toward the minute contact	broad flat cube base on table
+drama-27	飛び越す頂点	airborne figure at the apex between two ledges, front and rear legs folded apart, clear space below both feet	feet touching ledge
+drama-28	着地の圧縮	landing body folded low over bent knees, feet planted directly under the hips, elbows thrust forward, flattened contact shadow	straight upright knees
+drama-29	崖沿いの垂直落下	headfirst falling body next to a sheer cliff, legs trailing above the head, large open drop underneath	feet-first descent
+drama-30	滑空の翼列	gliding bird crossing above a distant valley, fully extended wings span most of the image, valley visible below both tips	folded wings
+drama-31	投げ上げの分離	upward reaching figure and a single ball still rising above the fingertips, visible gap between hand and ball, arc opens into empty sky	ball still in hand
+drama-32	振り子の底	taut rope descends from visible pivot to swinging performer, legs extended tangentially at the bottom of the arc	slack rope
+drama-33	コーナーのバンク	rider leans deeply into a curving road, wheels touch the outer arc, road bends away past the rider toward upper right	upright rider on straight road
+drama-34	追走の間隔	two runners moving right in side view, rear runner reaches toward leader, clear interval between their silhouettes	runners moving toward each other
+drama-35	すれ違いの残端	two passing people nearly out of frame at opposite edges, only their trailing limbs remain, center is conspicuously empty	both people centered
+drama-36	回転スカートの円盤	upright spinning dancer, skirt spreads into a broad elliptical disc around a narrow vertical torso, one supporting foot at center	still hanging skirt
+drama-37	波に沿う斜降	surfer descending diagonally across a curling wave face, board follows steep slope, lip hangs above and behind	flat sea surface
+drama-38	走り幅跳びの踏切	takeoff foot still touching the last edge of the board, opposite knee raised ahead, torso already beyond the takeoff line	both feet airborne
+drama-39	逆風に押し戻される姿	figure leans right against wind, long trailing scarf streams hard left, feet braced apart under the tilted torso	scarf resting vertically
+drama-40	上昇する隊列	ascending formation viewed from behind, nearest aircraft largest at bottom left, progressively smaller aircraft climb toward upper right	equal size aircraft in horizontal row
+drama-41	急停止の砂煙	skidding figure leans backwards with front foot planted ahead, dust plume billows behind the trailing foot, clear space ahead	dust in front of the leading foot
+drama-42	渦巻く群舞	dancers follow a coiling floor path, widely spaced outer arc narrows into a close central curl, overlapping strides turn around the center	straight single-file line
+drama-43	横顔の対峙	two figures in opposing profiles on the same plane, equal head height, open interval directly between their faces	profiles facing same direction
+drama-44	背中合わせの二人	two profiles standing back to back with shoulders touching at center, faces turned toward opposite edges, open space on both outer sides	two people facing each other
+drama-45	前後の肩越し	foreground back of head and shoulder cropped on left, conversational partner faces the camera from right middle distance, near shoulder overlaps far torso edge	both people equal size in profile
+drama-46	中央を挟む二人	two foreground people face inward from both flanks, mediator stands half a step behind in the central gap, three faces clearly separated	three people in one flat row
+drama-47	合流する二列	two lines of people approach from lower left and lower right, merging into a single doorway at upper center, figures diminish toward entrance	parallel lines never meeting
+drama-48	交差する二人の軌道	foreground walker strides across frame, second walker approaches diagonally from background, both paths intersect in open center	both walkers on parallel paths
+drama-49	一対多数の対面	one isolated speaker on the left facing a tightly packed crowd on the right, broad empty aisle between the two sides	equal sized groups on both sides
+drama-50	席を囲む輪	group seated around an elliptical table, rear shoulders visible above tabletop, nearest heads overlap the near rim, inward-facing circle	everyone facing camera in a row
+drama-51	世代の高さの階段	people of increasing height stand shoulder to shoulder on a common baseline, head tops rise like steps, scale differences independent of depth	identical height figures
+drama-52	群衆の中の空席	row of matching chairs occupied by seated figures except one unoccupied chair near center, flanking shoulders frame the empty backrest	every chair occupied
+drama-53	取り残される一人	one trailing walker at far left, cluster of walkers ahead near right edge, oversized gap separates straggler from the group, all face right	even gaps throughout line
+drama-54	両端をつなぐ手渡し	people passing parcels along a row, adjacent outstretched hands meet around each parcel, repeating contact points across the frame	hands separated from parcels
+drama-55	眠る群れと見張り	several sleeping bodies form a low horizontal band, one standing sentinel rises at the end of the row, clear skyline behind the head	all people standing
+drama-56	奥の仲間を見る肩の列	rear view through rows of spectators, heads step down toward a clear central aisle opening, lone performer visible on rear stage	foreground spectators blocking performer entirely
+drama-57	抜けた隊列の窓	dense foreground rank parts around a narrow gap, face of a more distant person visible through it, far shoulders partly occluded	rear face hidden by front rank
+drama-58	二組の別会話	four people arranged as two separate facing pairs, clear larger gap between the pairs, rear pair slightly smaller than near pair	four people conversing in one circle
+drama-59	静水の上下対称	figure standing at a still shoreline with vertically inverted reflection aligned foot to foot across a level waterline	unreflected figure, no waterline
+drama-60	水たまりが見せる空	camera looking down at pavement, irregular puddle contains reflected sky and clouds, dry stones completely encircle reflection	sky occupying upper frame outside puddle
+drama-61	壁鏡にだけ映る相手	foreground person looking toward a wall mirror, second person visible exclusively inside mirror bounds, mirror frame clearly separates reflected space	both speakers visible directly
+drama-62	影だけのポートレート	single recognizable profile shadow cast across a textured wall, source person entirely outside frame, nose lips and chin defined by silhouette	visible body beside shadow
+drama-63	二面鏡の反復廊下	opposing mirrors repeat the same frame and figure at successively smaller scales, nested frames drift toward a vanishing point	single flat mirror with one reflection
+drama-64	プリズムの分像	angled prism facets show offset fragments of the same profile, repeated nose and eye across diagonal seams, one continuous background beyond	unbroken undivided face
+drama-65	異時同図	same recognizable person appears three times in one continuous setting, entering doorway, crossing room, then sitting on bench, no panel borders	separate bordered panels
+drama-66	窓枠による二場面	central structural pier divides the view into two rooms, one standing figure reaches upward on the left, seated figure on the right, continuous architectural facade	uninterrupted room without a divider
+drama-67	透ける車窓の二重像	translucent profile reflected on a train window overlapping the visible city beyond, window mullion anchors both layers	opaque window reflection masking street
+drama-68	分割焦点の対	split diopter composition, near profile sharp on left and distant whole figure sharp at right, unobtrusive soft vertical transition between focus planes	single focus plane with distant person blurred
+drama-69	ページをまたぐ人物	comic panel with a slanted border, figure stands inside left panel but extended hand breaks across the border into adjacent panel, shared limb continuous across gutter	entire person inside the same panel
+drama-70	水面で分かれる上下世界	over-under water photograph, wavy waterline crosses frame, boat on the surface above and swimmer below in the same vertical slice	underwater-only view
+drama-71	回転対称の双像	two equally sized figures related by half-turn about the image center, one upright and the other inverted, hands approach across the center	parallel upright figures
+drama-72	影絵の合成形	two performers bend and join raised arms overhead to form a single arch silhouette, negative opening below reads as a doorway before the separate bodies resolve	large gap separating raised hands
+format-01	吹き抜け断面の隔たり	architectural cutaway across an open atrium, one figure on a short upper-left landing and another on a lower-right landing, visible slab edges stop short of each other, continuous open shaft between their eyelines	single uninterrupted floor, both figures on the same level
+format-02	円卓の空席	overhead round table seen in full, seven seated people evenly spaced along its perimeter, the eighth chair at the bottom is visibly empty, shoulders oriented toward the center, continuous floor surrounding the arrangement	all chairs occupied, eye-level conference shot
+format-03	地表と水中の同時断面	split-level over-under photograph with the camera half submerged, pier deck extending in from left, uninterrupted wooden posts visible both above and below the rippling waterline, small fish beyond the posts on the lower right	diptych border, separate locations, entirely underwater view
