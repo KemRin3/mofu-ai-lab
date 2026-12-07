@@ -85,6 +85,14 @@
           "url": "experiments/composite-atlas/",
           "icon": "layers",
           "meta": "156 COMPOSITES"
+        },
+        {
+          "id": "transition-atlas",
+          "title": "トランジション図鑑",
+          "description": "同じ2枚を24種類の画面転換で比較し、差し替えた素材でPNG連番と単独実装を取得する。",
+          "url": "experiments/transition-atlas/",
+          "icon": "layers",
+          "meta": "24 TRANSITIONS"
         }
       ]
     },
