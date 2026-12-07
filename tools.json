@@ -125,6 +125,14 @@
           "url": "experiments/instrumentation-atlas/",
           "icon": "wave",
           "meta": "30 ENSEMBLES"
+        },
+        {
+          "id": "music-style-atlas",
+          "title": "音楽スタイル図鑑",
+          "description": "同じ旋律・コード・BPMで12スタイルの伴奏を聴き比べ、ステムの差し替えとパート別MIDI出力を行う。",
+          "url": "experiments/music-style-atlas/",
+          "icon": "wave",
+          "meta": "12 STYLES"
         }
       ]
     },
