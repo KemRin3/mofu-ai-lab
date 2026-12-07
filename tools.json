@@ -101,6 +101,14 @@
           "url": "experiments/sequence-atlas/",
           "icon": "layers",
           "meta": "18 SEQUENCES"
+        },
+        {
+          "id": "song-form-atlas",
+          "title": "楽曲展開図鑑",
+          "description": "共通の旋律とコードで20種類の溜め・ブレイク・復帰を聴き比べ、構成タイムラインを取得する。",
+          "url": "experiments/song-form-atlas/",
+          "icon": "layers",
+          "meta": "20 ARRANGEMENTS"
         }
       ]
     },
