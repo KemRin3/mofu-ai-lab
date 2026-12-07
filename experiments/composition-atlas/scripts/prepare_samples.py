@@ -30,6 +30,10 @@ def main():
     records=ROOT/'samples/manifest.json'
     records.parent.mkdir(exist_ok=True)
     manifest=json.loads(records.read_text(encoding='utf-8')) if records.exists() else {}
+    review_file=work/'reviews.json'
+    reviews=json.loads(review_file.read_text(encoding='utf-8-sig')) if review_file.exists() else {}
+    for part in sorted(work.glob('*-reviews.json')):
+        reviews.update(json.loads(part.read_text(encoding='utf-8-sig')))
     cuts=[]
     for item in entries:
         key=item['id']
@@ -54,7 +58,7 @@ def main():
                     manifest[key][mode]=dict(status='generated',image=dest.relative_to(ROOT).as_posix(),
                         reference=ref,prompt=actual.get('prompt',prompt),negative=actual.get('negative_prompt',''),
                         conditions={k:actual.get(k,v) for k,v in DEFAULTS.items()},
-                        review=old.get('review','構図反映は未評価'))
+                        review=reviews.get(cid,old.get('review','構図反映は未評価')))
             if not manifest.get(key,{}).get(mode,{}).get('image'):
                 cuts.append(cut)
     if args.import_results:

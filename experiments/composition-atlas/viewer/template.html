@@ -20,8 +20,8 @@ el('clearCompare').onclick=()=>{selection.clear();updateSelection()};
 el('showCompare').onclick=()=>{el('compareGrid').innerHTML=[...selection].map(id=>{let x=byId.get(id);return '<section><h3>'+esc(x.name)+'</h3>'+pic(x.thumb,'模式図')+pic(x.reference,'参照PNG')+'<p>'+esc(x.effect)+'</p></section>'}).join('');el('comparison').showModal()};el('endCompare').onclick=()=>el('comparison').close();
 for(const c of new Set(items.map(x=>x.category)))el('cat').add(new Option(c,c));
 function render(){let q=el('query').value.toLowerCase().trim().split(/\s+/),c=el('cat').value,key=el('surface').value;
-visible=items.filter(x=>(!c||x.category===c)&&q.every(t=>[x.id,x.name,x.en,x.category,...x.tags].join(' ').toLowerCase().includes(t)));
-el('grid').innerHTML=visible.map(x=>{let path=x[key]||x.samples[key]?.image;return '<button class="card" data-id="'+x.id+'">'+(path?'<img loading="lazy" alt="" src="'+esc(path)+'">':'<div class="empty">未生成</div>')+'<span>'+esc(x.category)+' · '+esc(x.id)+'</span><strong>'+esc(x.name)+'</strong></button>'}).join('')||'<p>一致する構図がありません。</p>';el('count').textContent=visible.length+' 件'}
+visible=items.filter(x=>(!c||x.category===c)&&(!['text','guided'].includes(key)||x.samples[key]?.image)&&q.every(t=>[x.id,x.name,x.en,x.category,...x.tags].join(' ').toLowerCase().includes(t)));
+el('grid').innerHTML=visible.map(x=>{let path=x[key]||x.samples[key]?.image;return '<button class="card" data-id="'+x.id+'">'+(path?'<img loading="lazy" alt="" src="'+esc(path)+'">':'<div class="empty">未生成</div>')+'<span>'+esc(x.category)+' · '+esc(x.id)+'</span><strong>'+esc(x.name)+'</strong></button>'}).join('')||(key==='text'||key==='guided'?'<p>この条件の生成例はまだありません。</p>':'<p>一致する構図がありません。</p>');el('count').textContent=visible.length+' 件'}
 const pic=(path,label)=>'<figure><img src="'+esc(path)+'" alt="'+esc(label)+'"><figcaption>'+esc(label)+'</figcaption></figure>';
 function openItem(id){let x=byId.get(id);if(!x)return;active=id;let field=(k,v)=>'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>';
 let prompt=(k,label)=>'<h3>'+label+' <button data-copy="'+k+'">コピー</button></h3><pre>'+esc(x[k])+'</pre>';

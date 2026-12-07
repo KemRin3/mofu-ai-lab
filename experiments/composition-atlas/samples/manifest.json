@@ -145,6 +145,110 @@
         "reference_resolution": 768
       },
       "review": "大きな右余白は反映。左端の人物は頭部と脚が切れ、参照より大きい。"
+    },
+    "guided": {
+      "status": "generated",
+      "image": "images/layout-04-guided.webp",
+      "reference": "references/layout-04.png",
+      "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. When people are called for, use an adult traveler in a short ochre jacket and dark trousers as the principal figure. For object or landscape compositions retain the specified subject. No captions, guides or arrows. complete standing person just inside left border, narrow sliver between shoulder and frame, remaining wall empty",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "人物を左端に寄せ、右の大きな空白と全身の輪郭を反映。"
+    }
+  },
+  "layout-05": {
+    "text": {
+      "status": "generated",
+      "image": "images/layout-05-text.webp",
+      "reference": null,
+      "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A lone small sailboat on a lake with a distant shore. small sailboat anchored close to both lower and left borders, faint shore at upper right",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "帆船は左下に入るが、隅からやや内側に寄り、参照より大きい。"
+    },
+    "guided": {
+      "status": "generated",
+      "image": "images/layout-05-guided.webp",
+      "reference": "references/layout-05.png",
+      "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A lone small sailboat on a lake with a distant shore. small sailboat anchored close to both lower and left borders, faint shore at upper right",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "帆船を左下隅へ置き、対岸の輪郭と広い水面を再現。"
+    }
+  },
+  "layout-06": {
+    "text": {
+      "status": "generated",
+      "image": "images/layout-06-text.webp",
+      "reference": null,
+      "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. Two swallows above open grassland and a single distant conifer. narrow strip of land at bottom, sky fills five sixths, flock suspended far above horizon",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "地平線は十分低い。ツバメが大きくなり、木は右端へ移った。"
+    },
+    "guided": {
+      "status": "generated",
+      "image": "images/layout-06-guided.webp",
+      "reference": "references/layout-06.png",
+      "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. Two swallows above open grassland and a single distant conifer. narrow strip of land at bottom, sky fills five sixths, flock suspended far above horizon",
+      "negative": "",
+      "conditions": {
+        "model": "h3_image_w4a8",
+        "width": 768,
+        "height": 480,
+        "steps": 6,
+        "guidance": 1.0,
+        "sampler": "euler",
+        "scheduler": "simple",
+        "seed": 7241,
+        "preview_interval": 0,
+        "reference_resolution": 768
+      },
+      "review": "構図反映は未評価"
     }
   }
 }
