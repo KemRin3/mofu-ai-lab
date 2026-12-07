@@ -268,7 +268,7 @@
             "preview_interval": 0,
             "reference_resolution": 768
           },
-          "review": "大きな右余白は反映。左端の人物は頭部と脚が切れ、参照より大きい。"
+          "review": "左端と右の余白は反映。人物の頭、足、胴の一部が枠外になり、全身を残す指定が外れた。"
         },
         "guided": {
           "status": "generated",
@@ -288,7 +288,7 @@
             "preview_interval": 0,
             "reference_resolution": 768
           },
-          "review": "人物を左端に寄せ、右の大きな空白と全身の輪郭を反映。"
+          "review": "左端に小さく全身を収め、右に壁の余白を広く残せた。"
         }
       },
       "image": "images/layout-04-text.webp",
@@ -343,7 +343,7 @@
             "preview_interval": 0,
             "reference_resolution": 768
           },
-          "review": "帆船は左下に入るが、隅からやや内側に寄り、参照より大きい。"
+          "review": "船は左下にあるが、参照より大きく、底辺と左辺から離れている。"
         },
         "guided": {
           "status": "generated",
@@ -363,7 +363,7 @@
             "preview_interval": 0,
             "reference_resolution": 768
           },
-          "review": "帆船を左下隅へ置き、対岸の輪郭と広い水面を再現。"
+          "review": "帆船が左下隅の近くに収まり、対角の遠岸へ視線が抜ける。"
         }
       },
       "image": "images/layout-05-text.webp",
@@ -418,7 +418,7 @@
             "preview_interval": 0,
             "reference_resolution": 768
           },
-          "review": "地平線は十分低い。ツバメが大きくなり、木は右端へ移った。"
+          "review": "地平線は下端近くに出た。鳥は大きく、木が右端に移った。"
         },
         "guided": {
           "status": "generated",
@@ -438,7 +438,7 @@
             "preview_interval": 0,
             "reference_resolution": 768
           },
-          "review": "構図反映は未評価"
+          "review": "低い地平線、小さな鳥二羽、左寄りの木がそれぞれ参照と近い。"
         }
       },
       "image": "images/layout-06-text.webp",
@@ -476,15 +476,47 @@
       "reference": "references/layout-07.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-07-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A cultivated field with long parallel furrows. high horizon near top sixth, cultivated field fills lower frame, long furrows extend to distant edge",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "畝の収束は明瞭だが、畑が上辺まで続き、地平線と細い空の帯が消えた。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-07-guided.webp",
+          "reference": "references/layout-07.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A cultivated field with long parallel furrows. high horizon near top sixth, cultivated field fills lower frame, long furrows extend to distant edge",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "地平線を上端近くに置き、下方の畑を占める畝が奥へ収束している。"
         }
       },
-      "image": null,
+      "image": "images/layout-07-text.webp",
       "related": [
         "layout-06",
         "layout-38"
@@ -519,15 +551,47 @@
       "reference": "references/layout-08.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-08-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers crossing a bridge above a small sailboat. side elevation, pedestrian on bridge in upper register, boat directly below in lower register, deck divides scene horizontally",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "橋上の歩行者と下段の帆船は描かれた。帆と橋が接し、二段の独立性は弱い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-08-guided.webp",
+          "reference": "references/layout-08.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers crossing a bridge above a small sailboat. side elevation, pedestrian on bridge in upper register, boat directly below in lower register, deck divides scene horizontally",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "橋を境に歩行者と帆船が明確に上下へ分かれ、周囲の余白も近い。"
         }
       },
-      "image": null,
+      "image": "images/layout-08-text.webp",
       "related": [
         "layout-38",
         "format-01"
@@ -561,15 +625,47 @@
       "reference": "references/layout-09.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-09-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers standing between two conifers. whole figure visible in a narrow clean gap between two tree silhouettes, head clear of branches",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "二本の木の隙間に顔と胴が見えるが、足先が下辺で切れた。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-09-guided.webp",
+          "reference": "references/layout-09.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers standing between two conifers. whole figure visible in a narrow clean gap between two tree silhouettes, head clear of branches",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "樹冠の隙間に全身が収まり、頭や肩の輪郭も背景に埋もれていない。"
         }
       },
-      "image": null,
+      "image": "images/layout-09-text.webp",
       "related": [
         "layout-56",
         "layout-48"
@@ -604,15 +700,47 @@
       "reference": "references/layout-10.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-10-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A flagship under sail accompanied by three much smaller sailing boats. one large flagship surrounded by three much smaller boats with generous gaps, flagship clearly dominant",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "旗艦と小舟の大小差は明瞭。小舟がほぼ同じ水面の高さに並び、囲む配置は弱い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-10-guided.webp",
+          "reference": "references/layout-10.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A flagship under sail accompanied by three much smaller sailing boats. one large flagship surrounded by three much smaller boats with generous gaps, flagship clearly dominant",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "大きな旗艦を小舟三隻が異なる高さから囲み、主従と間隔が表れた。"
         }
       },
-      "image": null,
+      "image": "images/layout-10-text.webp",
       "related": [
         "layout-21",
         "layout-12"
@@ -647,15 +775,47 @@
       "reference": "references/layout-11.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-11-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A sailboat coming alongside the end of a wooden pier. side view, bow of sailboat just touching edge of a pier, tiny contact point between distinct silhouettes",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "船首と桟橋の端が接近し、接点は読める。船体と帆の多くが画面外に切れた。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-11-guided.webp",
+          "reference": "references/layout-11.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A sailboat coming alongside the end of a wooden pier. side view, bow of sailboat just touching edge of a pier, tiny contact point between distinct silhouettes",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "船を全体まで収めた横位置で、船首と桟橋端が一点で接している。"
         }
       },
-      "image": null,
+      "image": "images/layout-11-text.webp",
       "related": [
         "layout-47",
         "layout-54"
@@ -690,15 +850,47 @@
       "reference": "references/layout-12.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-12-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. Three conifers of different heights on bare ground. three distinct trees forming a compact odd-numbered cluster, visible gaps, varied heights, bare ground around group",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "針葉樹は群れとして描かれたが、四本で枝も重なり、独立した三本という条件が外れた。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-12-guided.webp",
+          "reference": "references/layout-12.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. Three conifers of different heights on bare ground. three distinct trees forming a compact odd-numbered cluster, visible gaps, varied heights, bare ground around group",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "三本が明確に分離し、中央が最も高いまとまりになった。"
         }
       },
-      "image": null,
+      "image": "images/layout-12-text.webp",
       "related": [
         "layout-10",
         "layout-14"
@@ -733,15 +925,47 @@
       "reference": "references/layout-13.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-13-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A small watchtower, an adult traveler with short dark hair, an ochre jacket, and dark trousers, and a tall conifer on level ground. three differently sized objects standing on one exact baseline, front elevation, clearly visible feet and tops",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "足元は揃ったが、塔と人物の間に余分な物体が加わり、塔も大きい。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-13-guided.webp",
+          "reference": "references/layout-13.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A small watchtower, an adult traveler with short dark hair, an ochre jacket, and dark trousers, and a tall conifer on level ground. three differently sized objects standing on one exact baseline, front elevation, clearly visible feet and tops",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "塔、旅人、木の三者の足元が揃い、高さの差が一目で読める。"
         }
       },
-      "image": null,
+      "image": "images/layout-13-text.webp",
       "related": [
         "layout-26",
         "layout-44"
@@ -776,15 +1000,47 @@
       "reference": "references/layout-14.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-14-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A slender watchtower and two low boulders. two low rocks flank a high central tower, silhouette forms a broad triangular mass",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "中央の高い塔と両側の低い岩で三角形を作れた。岩は参照より塔に近い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-14-guided.webp",
+          "reference": "references/layout-14.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A slender watchtower and two low boulders. two low rocks flank a high central tower, silhouette forms a broad triangular mass",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "低い岩を左右に離し、高い塔を中央に置いて広い底辺を確保した。"
         }
       },
-      "image": null,
+      "image": "images/layout-14-text.webp",
       "related": [
         "layout-15",
         "layout-24"
@@ -819,15 +1075,47 @@
       "reference": "references/layout-15.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-15-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers on the floor of a steep rock canyon. massive cliffs occupy both upper corners, descending rock faces narrow toward a lone figure at bottom center",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "峡谷と底の人影は描けたが、両壁が比較的垂直で、下向きの三角は弱い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-15-guided.webp",
+          "reference": "references/layout-15.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers on the floor of a steep rock canyon. massive cliffs occupy both upper corners, descending rock faces narrow toward a lone figure at bottom center",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "左右の斜面が底の人物へ明瞭に絞られ、逆三角を再現した。"
         }
       },
-      "image": null,
+      "image": "images/layout-15-text.webp",
       "related": [
         "layout-14",
         "layout-39"
@@ -862,15 +1150,47 @@
       "reference": "references/layout-16.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-16-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers standing on a rising mountain ridge. long rising ridge runs from lower left to upper right, hiker standing directly on the ridge",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "人物は稜線上にいるが、稜線に起伏があり、一本の対角線は明瞭でない。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-16-guided.webp",
+          "reference": "references/layout-16.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers standing on a rising mountain ridge. long rising ridge runs from lower left to upper right, hiker standing directly on the ridge",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "画面を横断する単純な上り斜面に旅人の足が接し、主要軸が明瞭。"
         }
       },
-      "image": null,
+      "image": "images/layout-16-text.webp",
       "related": [
         "layout-20",
         "layout-47"
@@ -905,15 +1225,47 @@
       "reference": "references/layout-17.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-17-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers at the intersection of two paths. two broad paths cross at oblique angles making a clear X, traveler at intersection, overhead view",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "二本の道の交差が明瞭で、旅人が交点に立つ。人物と道幅は参照より大きい。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-17-guided.webp",
+          "reference": "references/layout-17.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers at the intersection of two paths. two broad paths cross at oblique angles making a clear X, traveler at intersection, overhead view",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "細めの二本の道が画面中央で交差し、旅人の位置が交点に合った。"
         }
       },
-      "image": null,
+      "image": "images/layout-17-text.webp",
       "related": [
         "layout-16",
         "layout-21"
@@ -948,15 +1300,47 @@
       "reference": "references/layout-18.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-18-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A broad meandering river and its open banks. wide river enters bottom left, bends right then left before tapering into distant bank, continuous S shape",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "手前から奥へ幅を狭める川が二度曲がり、S字に沿って景色をたどれる。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-18-guided.webp",
+          "reference": "references/layout-18.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A broad meandering river and its open banks. wide river enters bottom left, bends right then left before tapering into distant bank, continuous S shape",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "手前で太く奥で細いS字が明瞭。奥側には小さな追加の蛇行がある。"
         }
       },
-      "image": null,
+      "image": "images/layout-18-text.webp",
       "related": [
         "layout-20",
         "layout-22"
@@ -991,15 +1375,47 @@
       "reference": "references/layout-19.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-19-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A single sailboat inside a crescent-shaped bay. crescent shore curls around sailboat, clear opening on right side, near and far arms both visible",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "湾曲した岸と内側の船は描けたが、両端が枠外に切れ、C字の開口は弱い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-19-guided.webp",
+          "reference": "references/layout-19.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A single sailboat inside a crescent-shaped bay. crescent shore curls around sailboat, clear opening on right side, near and far arms both visible",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "両方の先端を画面内に残したC字が船を囲み、右側に開口ができた。"
         }
       },
-      "image": null,
+      "image": "images/layout-19-text.webp",
       "related": [
         "layout-25",
         "layout-37"
@@ -1034,15 +1450,47 @@
       "reference": "references/layout-20.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-20-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An empty switchback mountain trail ending at a small summit hut. switchback trail cuts three sharp alternating turns across hillside, widest at bottom, tiny summit hut",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "山頂の小屋へ蛇行する道は読めるが、折返しは角ばらずほぼ曲線になった。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-20-guided.webp",
+          "reference": "references/layout-20.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An empty switchback mountain trail ending at a small summit hut. switchback trail cuts three sharp alternating turns across hillside, widest at bottom, tiny summit hut",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "下辺から頂上の小屋まで折返しが続き、手前ほど折線の振幅が大きい。"
         }
       },
-      "image": null,
+      "image": "images/layout-20-text.webp",
       "related": [
         "layout-16",
         "layout-18"
@@ -1077,15 +1525,47 @@
       "reference": "references/layout-21.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-21-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A round civic fountain and seven avenues meeting at its plaza. overhead plaza, seven avenues radiate from a single round fountain, distinct wedges between spokes",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "中央の円形噴水から多数の道が放射する。道の本数は指定より多い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-21-guided.webp",
+          "reference": "references/layout-21.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A round civic fountain and seven avenues meeting at its plaza. overhead plaza, seven avenues radiate from a single round fountain, distinct wedges between spokes",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "中央の噴水と七本の通路が明瞭に分かれ、外周から一点へ視線が集まる。"
         }
       },
-      "image": null,
+      "image": "images/layout-21-text.webp",
       "related": [
         "layout-25",
         "layout-40"
@@ -1120,15 +1600,47 @@
       "reference": "references/layout-22.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-22-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An empty spiral staircase with exposed treads and a central well. overhead spiral staircase coils inward through more than one turn, steps progressively narrower toward center",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "階段を中心軸から見下ろした奥行きがある。外側の壁が大きく、段の巻き数は少なく見える。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-22-guided.webp",
+          "reference": "references/layout-22.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An empty spiral staircase with exposed treads and a central well. overhead spiral staircase coils inward through more than one turn, steps progressively narrower toward center",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "一周以上続く螺旋と内側へ狭まる段が明瞭。外周の一部は枠外に切れた。"
         }
       },
-      "image": null,
+      "image": "images/layout-22-text.webp",
       "related": [
         "layout-18",
         "layout-25"
@@ -1163,15 +1675,47 @@
       "reference": "references/layout-23.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-23-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A large riverside tree, low bank and one distant sailboat. large tree trunk on left connects to low horizontal riverbank, open interior holds a small distant sailboat",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "左の幹と下辺の岸でL字を作れた。上を覆う樹冠が大きく、参照より空間が狭い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-23-guided.webp",
+          "reference": "references/layout-23.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A large riverside tree, low bank and one distant sailboat. large tree trunk on left connects to low horizontal riverbank, open interior holds a small distant sailboat",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "左辺の幹と下辺の岸が直角につながり、内側の広い空間に小舟が残った。"
         }
       },
-      "image": null,
+      "image": "images/layout-23-text.webp",
       "related": [
         "layout-55",
         "layout-56"
@@ -1206,15 +1750,47 @@
       "reference": "references/layout-24.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-24-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. Two mountain ridges framing a distant watchtower in a saddle. two ridgelines descend from left and right toward a low central notch, distant tower inside notch",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "左右の尾根が中央の塔へ下がる。谷底は広く丸まり、V字の頂点は弱い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-24-guided.webp",
+          "reference": "references/layout-24.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. Two mountain ridges framing a distant watchtower in a saddle. two ridgelines descend from left and right toward a low central notch, distant tower inside notch",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "二つの斜面が塔の足元で合う明瞭なV字になった。"
         }
       },
-      "image": null,
+      "image": "images/layout-24-text.webp",
       "related": [
         "layout-15",
         "layout-39"
@@ -1249,15 +1825,47 @@
       "reference": "references/layout-25.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-25-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A conifer on a small island in a garden of concentric banks and pools. nested elliptical shorelines encircle a small island with one tree, all rings share a center",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "樹木のある島を楕円の岸が同心に囲む。最外周の輪は左右の枠外に切れた。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-25-guided.webp",
+          "reference": "references/layout-25.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A conifer on a small island in a garden of concentric banks and pools. nested elliptical shorelines encircle a small island with one tree, all rings share a center",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "中央の島へ複数の楕円の岸が重なり、同じ中心を持つ構造が読める。"
         }
       },
-      "image": null,
+      "image": "images/layout-25-text.webp",
       "related": [
         "layout-21",
         "layout-19"
@@ -1292,15 +1900,47 @@
       "reference": "references/layout-26.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-26-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers on the tallest of four adjoining stepped rooftops. street elevation, adjoining roofs rise in four clear steps, one rooftop figure at the highest step",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "人物を頂に置いた段状の建築だが、屋根は左右へ下降し、一方向の階段形が外れた。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-26-guided.webp",
+          "reference": "references/layout-26.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers on the tallest of four adjoining stepped rooftops. street elevation, adjoining roofs rise in four clear steps, one rooftop figure at the highest step",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "四段の屋根が左から右へ順に上り、最高段の人影まで視線を導く。"
         }
       },
-      "image": null,
+      "image": "images/layout-26-text.webp",
       "related": [
         "layout-20",
         "layout-13"
@@ -1335,15 +1975,47 @@
       "reference": "references/layout-27.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-27-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A solitary small conifer on open grassland. one tiny tree against vast uninterrupted sky, low thin ground strip, most of frame featureless",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "低い地平線と大きな空に小さな一本の木を置けた。木は中央寄り。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-27-guided.webp",
+          "reference": "references/layout-27.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A solitary small conifer on open grassland. one tiny tree against vast uninterrupted sky, low thin ground strip, most of frame featureless",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "小さな木が下部左寄りにあり、上と右の空白が参照に近い。"
         }
       },
-      "image": null,
+      "image": "images/layout-27-text.webp",
       "related": [
         "layout-30",
         "layout-32"
@@ -1378,15 +2050,47 @@
       "reference": "references/layout-28.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-28-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers looking across an empty room in profile. profile figure near left edge looking toward ample clear space on right, small margin behind head",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "右向きの横顔の前方に十分な余白がある。全身は腰付近で切れた。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-28-guided.webp",
+          "reference": "references/layout-28.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers looking across an empty room in profile. profile figure near left edge looking toward ample clear space on right, small margin behind head",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "左側に右向きの旅人の全身が収まり、顔の前方に広い余白がある。"
         }
       },
-      "image": null,
+      "image": "images/layout-28-text.webp",
       "related": [
         "layout-29",
         "layout-41"
@@ -1421,15 +2125,47 @@
       "reference": "references/layout-29.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-29-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers turning away in profile against an empty wall. profile figure placed close to right edge looking right out of frame, broad empty space behind back",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "人が右を向き、背後の左側に余白を取った。ただし鼻先と右枠の距離は参照より広い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-29-guided.webp",
+          "reference": "references/layout-29.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers turning away in profile against an empty wall. profile figure placed close to right edge looking right out of frame, broad empty space behind back",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "人物を右辺近くに寄せ、顔の先は狭く背後は広くなった。足元は画面外。"
         }
       },
-      "image": null,
+      "image": "images/layout-29-text.webp",
       "related": [
         "layout-28",
         "layout-04"
@@ -1464,15 +2200,47 @@
       "reference": "references/layout-30.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-30-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A still life of two natural stones and one miniature conifer. still life cluster confined to rightmost third, entire left half is uninterrupted plain surface extending to borders",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "二つの石と小さな木が右半分にまとまり、左半分に文字用の平面が残った。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-30-guided.webp",
+          "reference": "references/layout-30.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A still life of two natural stones and one miniature conifer. still life cluster confined to rightmost third, entire left half is uninterrupted plain surface extending to borders",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "右端に小さく木と石を集め、左から中央まで広い無地の面を確保した。"
         }
       },
-      "image": null,
+      "image": "images/layout-30-text.webp",
       "related": [
         "layout-27",
         "layout-04"
@@ -1507,15 +2275,47 @@
       "reference": "references/layout-31.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-31-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers standing upright on level ground. full standing figure with crown just clearing upper border by a very thin sliver, feet visible near bottom",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "頭頂は上枠近くに来たが、足先が下枠にかかる。背面になり、背景には山が加わった。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-31-guided.webp",
+          "reference": "references/layout-31.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers standing upright on level ground. full standing figure with crown just clearing upper border by a very thin sliver, feet visible near bottom",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "上枠と頭頂の間はごく狭く、足先まで全身が入っている。"
         }
       },
-      "image": null,
+      "image": "images/layout-31-text.webp",
       "related": [
         "layout-32",
         "layout-04"
@@ -1550,15 +2350,47 @@
       "reference": "references/layout-32.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-32-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers standing beside a bench against a tall bare wall. small seated-area figure at base of very tall bare wall, space above head several times figure height, horizontal floor junction",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "旅人の上に壁面はあるが、人物が大きく、頭上の空きは身長ほどにも届かない。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-32-guided.webp",
+          "reference": "references/layout-32.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers standing beside a bench against a tall bare wall. small seated-area figure at base of very tall bare wall, space above head several times figure height, horizontal floor junction",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "壁の下端に旅人とベンチを小さく置き、人物の高さを大きく上回る頭上の余白を残した。"
         }
       },
-      "image": null,
+      "image": "images/layout-32-text.webp",
       "related": [
         "layout-31",
         "layout-27"
@@ -1593,15 +2425,47 @@
       "reference": "references/layout-33.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-33-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A symmetrical arched gate flanked by two matching conifers. front elevation of symmetrical gate, identical trees equidistant on either side, central opening on vertical axis",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "対称な門と一対の木を配置できたが、門扉が閉じて中央の抜けは消えた。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-33-guided.webp",
+          "reference": "references/layout-33.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A symmetrical arched gate flanked by two matching conifers. front elevation of symmetrical gate, identical trees equidistant on either side, central opening on vertical axis",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "中央のアーチを開け、左右に同じ高さの木を置いた鏡映対称が明瞭。"
         }
       },
-      "image": null,
+      "image": "images/layout-33-text.webp",
       "related": [
         "layout-01",
         "layout-57"
@@ -1636,15 +2500,47 @@
       "reference": "references/layout-34.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-34-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A pale conifer and an adult traveler with short dark hair, an ochre jacket, and dark trousers standing some distance apart. large pale tree on one side counterbalanced by a much smaller dark human silhouette across empty space",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "淡い木と小さな濃い人影はあるが、もう一本の木ともう一人の人物が加わり、二形の対比が弱まった。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-34-guided.webp",
+          "reference": "references/layout-34.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A pale conifer and an adult traveler with short dark hair, an ochre jacket, and dark trousers standing some distance apart. large pale tree on one side counterbalanced by a much smaller dark human silhouette across empty space",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "左の大きく淡い木と右の小さな人物が分かれ、中央の余白を挟んで釣り合っている。"
         }
       },
-      "image": null,
+      "image": "images/layout-34-text.webp",
       "related": [
         "layout-10",
         "layout-04"
@@ -1679,15 +2575,47 @@
       "reference": "references/layout-35.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-35-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A dense stand of conifers with overlapping crowns. dense repeating canopy across entire frame including cropped edges, similar scale throughout, no central hero",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "ほぼ同じ大きさの樹冠が四辺まで連なり、中心に特別な主役は生じていない。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-35-guided.webp",
+          "reference": "references/layout-35.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A dense stand of conifers with overlapping crowns. dense repeating canopy across entire frame including cropped edges, similar scale throughout, no central hero",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "交互に色の変わる針葉樹が端まで反復し、総柄がはっきり表れた。"
         }
       },
-      "image": null,
+      "image": "images/layout-35-text.webp",
       "related": [
         "layout-36",
         "layout-44"
@@ -1722,15 +2650,47 @@
       "reference": "references/layout-36.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-36-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A flock of small swallows dispersing across open sky. equal-size birds tightly packed at left, increasingly wide gaps toward a solitary bird at right, continuous density gradient",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "左側に鳥が密集し、右で一列になった。疎な側の間隔はほぼ一定で、密度の変化は小さい。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-36-guided.webp",
+          "reference": "references/layout-36.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A flock of small swallows dispersing across open sky. equal-size birds tightly packed at left, increasingly wide gaps toward a solitary bird at right, continuous density gradient",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "左端の密集から右端の一羽まで、鳥の間隔が段階的に開く。"
         }
       },
-      "image": null,
+      "image": "images/layout-36-text.webp",
       "related": [
         "layout-35",
         "layout-61"
@@ -1765,15 +2725,47 @@
       "reference": "references/layout-37.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-37-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A ring of conifers surrounding an empty grassy clearing. ring of trees around a visibly empty central clearing, no object at center, tree crowns establish outer boundary",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "木々が中央の空き地を囲み、主役を置かない空間が保たれた。手前の木が密になった。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-37-guided.webp",
+          "reference": "references/layout-37.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A ring of conifers surrounding an empty grassy clearing. ring of trees around a visibly empty central clearing, no object at center, tree crowns establish outer boundary",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "木の輪に囲まれた中央の空き地が明瞭。周囲の本数は参照より多い。"
         }
       },
-      "image": null,
+      "image": "images/layout-37-text.webp",
       "related": [
         "layout-19",
         "format-02"
@@ -1807,15 +2799,47 @@
       "reference": "references/layout-38.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-38-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. The sea, a band of sand and low foreground dune grass. three broad nearly horizontal landscape bands of unequal heights, distant sea, broad sand, narrow foreground grass, no strong vertical feature",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "海、砂浜、草地が並行な帯になり、空の細い帯も残る。砂浜が参照より広い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-38-guided.webp",
+          "reference": "references/layout-38.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. The sea, a band of sand and low foreground dune grass. three broad nearly horizontal landscape bands of unequal heights, distant sea, broad sand, narrow foreground grass, no strong vertical feature",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "海を太く、砂と草地を細めに分け、帯幅の違いがはっきりした。"
         }
       },
-      "image": null,
+      "image": "images/layout-38-text.webp",
       "related": [
         "layout-08",
         "layout-13"
@@ -1850,15 +2874,47 @@
       "reference": "references/layout-39.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-39-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. Two tall building facades enclosing a wedge of open sky. upward view between two building facades, sky gap tapers from broad top opening to narrow slit at bottom, wedge-shaped empty space",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "二つのビルの間に細くなる空ができた。壁が大きく見え、上側の空は参照より狭い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-39-guided.webp",
+          "reference": "references/layout-39.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. Two tall building facades enclosing a wedge of open sky. upward view between two building facades, sky gap tapers from broad top opening to narrow slit at bottom, wedge-shaped empty space",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "左右の建物で上に広く下で狭い空を切り取り、くさび形が明瞭。"
         }
       },
-      "image": null,
+      "image": "images/layout-39-text.webp",
       "related": [
         "layout-15",
         "layout-24"
@@ -1893,15 +2949,47 @@
       "reference": "references/layout-40.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-40-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers at the distant end of an empty railway. two rails enter lower corners and converge beneath a distant traveler, track ties tighten in distance",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "両方のレールが人物の足元へ向く。人物が大きめで、線路以外の景色も多い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-40-guided.webp",
+          "reference": "references/layout-40.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers at the distant end of an empty railway. two rails enter lower corners and converge beneath a distant traveler, track ties tighten in distance",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "左右のレールと枕木が奥へ細り、小さな旅人の足元に収束している。"
         }
       },
-      "image": null,
+      "image": "images/layout-40-text.webp",
       "related": [
         "layout-57",
         "layout-21"
@@ -1936,15 +3024,47 @@
       "reference": "references/layout-41.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-41-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers and a companion in a slate coat watching a single bird. two profile figures looking right, faces successively higher and smaller, bird beyond second gaze, heads visibly separated",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "二つの横顔と右方の鳥は描けたが、奥の顔が手前の顔より低く、参照の上向きの連鎖と異なる。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-41-guided.webp",
+          "reference": "references/layout-41.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers and a companion in a slate coat watching a single bird. two profile figures looking right, faces successively higher and smaller, bird beyond second gaze, heads visibly separated",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "顔、奥の顔、鳥が順に上がる。二人の服色の前後は題材指定と入れ替わった。"
         }
       },
-      "image": null,
+      "image": "images/layout-41-text.webp",
       "related": [
         "layout-42",
         "layout-28"
@@ -1979,15 +3099,47 @@
       "reference": "references/layout-42.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-42-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers pointing toward a distant watchtower. foreground profile with arm extended horizontally toward a distant tower, fingertip and tower top precisely aligned",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "伸ばした指先のすぐ下に塔の頂が来た。腕が塔に重なりかけ、間の距離は参照より短い。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-42-guided.webp",
+          "reference": "references/layout-42.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers pointing toward a distant watchtower. foreground profile with arm extended horizontally toward a distant tower, fingertip and tower top precisely aligned",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "横に伸びた腕の先に塔が離れて立ち、指の延長方向が塔頂に通る。"
         }
       },
-      "image": null,
+      "image": "images/layout-42-text.webp",
       "related": [
         "layout-41",
         "layout-40"
@@ -2022,15 +3174,47 @@
       "reference": "references/layout-43.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-43-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers silhouetted in a bright open doorway. single small bright doorway around a silhouetted figure in an otherwise continuous dark wall, strongest tonal boundary there",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "暗い壁に一つの明るい戸口が立つ。戸口と人物が中央に寄り、参照より大きい。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-43-guided.webp",
+          "reference": "references/layout-43.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers silhouetted in a bright open doorway. single small bright doorway around a silhouetted figure in an otherwise continuous dark wall, strongest tonal boundary there",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "右寄りの明るい戸口だけが暗い壁から浮き、人物がその中に収まった。"
         }
       },
-      "image": null,
+      "image": "images/layout-43-text.webp",
       "related": [
         "layout-50",
         "layout-09"
@@ -2065,15 +3249,47 @@
       "reference": "references/layout-44.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-44-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A row of narrow conifers interrupted by one round-crowned broadleaf tree. row of equally spaced narrow conifers, one rounded broadleaf crown breaks contour at the fifth position, same baseline",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "一列の針葉樹に丸い樹冠が一つ入り、輪郭の変化で焦点を作れた。両端の木は一部切れた。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-44-guided.webp",
+          "reference": "references/layout-44.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A row of narrow conifers interrupted by one round-crowned broadleaf tree. row of equally spaced narrow conifers, one rounded broadleaf crown breaks contour at the fifth position, same baseline",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "同じ針葉樹が並ぶ五番目に丸い木が現れ、形と色の両方で反復が途切れる。"
         }
       },
-      "image": null,
+      "image": "images/layout-44-text.webp",
       "related": [
         "layout-50",
         "layout-52"
@@ -2108,15 +3324,47 @@
       "reference": "references/layout-45.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-45-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. Four identical watchtowers rendered in successive tonal values. four matching towers in a row, equal size, values step consistently from near-background pale to deep dark across the frame",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "四つの塔が左から淡、濃へ移る。塔同士が接し、足元は枠外に切れた。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-45-guided.webp",
+          "reference": "references/layout-45.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. Four identical watchtowers rendered in successive tonal values. four matching towers in a row, equal size, values step consistently from near-background pale to deep dark across the frame",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "離れた同形の塔四つが同じ高さの地面に並び、左から右へ段階的に濃くなった。"
         }
       },
-      "image": null,
+      "image": "images/layout-45-text.webp",
       "related": [
         "layout-59",
         "layout-36"
@@ -2151,15 +3399,47 @@
       "reference": "references/layout-46.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-46-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A flock of eight small swallows in flight. flock of birds spaced along one clean arch, apex near upper center, each bird separate from its neighbors",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "鳥が弧を描いて並ぶ。群れは参照より大きく、特に左側で間隔が詰まった。"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-46-guided.webp",
+          "reference": "references/layout-46.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A flock of eight small swallows in flight. flock of birds spaced along one clean arch, apex near upper center, each bird separate from its neighbors",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "八羽が中央を頂点とする弧に沿って分かれ、両端まで順に目で追える。"
         }
       },
-      "image": null,
+      "image": "images/layout-46-text.webp",
       "related": [
         "layout-18",
         "layout-36"
@@ -2194,15 +3474,47 @@
       "reference": "references/layout-47.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-47-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A sloping island and a separate sailboat on calm water. distant island slopes down to right, separated sail edge continues the same diagonal after a visible gap, align contours across space",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "構図反映は未評価"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-47-guided.webp",
+          "reference": "references/layout-47.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. A sloping island and a separate sailboat on calm water. distant island slopes down to right, separated sail edge continues the same diagonal after a visible gap, align contours across space",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "構図反映は未評価"
         }
       },
-      "image": null,
+      "image": "images/layout-47-text.webp",
       "related": [
         "layout-51",
         "layout-11"
@@ -2237,15 +3549,47 @@
       "reference": "references/layout-48.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-48-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers framed by a near window and a smaller arched gate beyond. large near window surrounds a smaller distant arch, single figure exactly inside both clear apertures",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "構図反映は未評価"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-48-guided.webp",
+          "reference": "references/layout-48.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers framed by a near window and a smaller arched gate beyond. large near window surrounds a smaller distant arch, single figure exactly inside both clear apertures",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "構図反映は未評価"
         }
       },
-      "image": null,
+      "image": "images/layout-48-text.webp",
       "related": [
         "layout-56",
         "layout-63"
@@ -2280,15 +3624,47 @@
       "reference": "references/layout-49.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-49-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers leaving paired footprints across a snowfield. trail of paired footprints winding from lower left foreground to feet of lone traveler, prints diminish steadily toward traveler",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "構図反映は未評価"
         },
         "guided": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-49-guided.webp",
+          "reference": "references/layout-49.png",
+          "prompt": "Use <Picture 1> strictly for placement, pose, lens and relative scale. Render a finished scene. Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. An adult traveler with short dark hair, an ochre jacket, and dark trousers leaving paired footprints across a snowfield. trail of paired footprints winding from lower left foreground to feet of lone traveler, prints diminish steadily toward traveler",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "構図反映は未評価"
         }
       },
-      "image": null,
+      "image": "images/layout-49-text.webp",
       "related": [
         "layout-40",
         "layout-46"
@@ -2323,15 +3699,31 @@
       "reference": "references/layout-50.png",
       "samples": {
         "text": {
-          "status": "pending",
-          "image": null
+          "status": "generated",
+          "image": "images/layout-50-text.webp",
+          "reference": null,
+          "prompt": "Create a finished editorial illustration in muted slate blue, ochre and ivory, with natural daylight and tactile painted surfaces. No captions, guides or arrows. Six conifers, one vivid copper-colored tree among five muted trees. equal-sized repeated forms on the same plane, only one has markedly higher chroma, all others muted, no size advantage",
+          "negative": "",
+          "conditions": {
+            "model": "h3_image_w4a8",
+            "width": 768,
+            "height": 480,
+            "steps": 6,
+            "guidance": 1.0,
+            "sampler": "euler",
+            "scheduler": "simple",
+            "seed": 7241,
+            "preview_interval": 0,
+            "reference_resolution": 768
+          },
+          "review": "構図反映は未評価"
         },
         "guided": {
           "status": "pending",
           "image": null
         }
       },
-      "image": null,
+      "image": "images/layout-50-text.webp",
       "related": [
         "layout-43",
         "layout-44"
