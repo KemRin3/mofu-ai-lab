@@ -33,10 +33,10 @@
         {
           "id": "hook-atlas",
           "title": "フック演出図鑑",
-          "description": "共通の月景で、視線を奪うタイミングと画面の変化を比較します。",
+          "description": "サビ頭・ブレイクなど32種類の視線誘導を、同じ拍のA/B再生で比較する。",
           "url": "experiments/hook-atlas/",
           "icon": "layers",
-          "meta": "8 STUDIES"
+          "meta": "32 STUDIES"
         },
         {
           "id": "kinetic-type-atlas",
