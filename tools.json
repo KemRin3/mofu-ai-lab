@@ -45,6 +45,22 @@
           "url": "experiments/kinetic-type-atlas/",
           "icon": "layers",
           "meta": "8 STUDIES"
+        },
+        {
+          "id": "camera-atlas",
+          "title": "カメラワーク図鑑",
+          "description": "同じ中庭で撮影映像、カメラ軌道、被写体との位置関係を比較する。",
+          "url": "experiments/camera-atlas/",
+          "icon": "layers",
+          "meta": "96 STUDIES"
+        },
+        {
+          "id": "motion-atlas",
+          "title": "モーション図鑑",
+          "description": "実測と作画の全身動作を固定視点で見比べ、生成用の参照連番を取得する。",
+          "url": "experiments/motion-atlas/",
+          "icon": "layers",
+          "meta": "157 STUDIES"
         }
       ]
     },
