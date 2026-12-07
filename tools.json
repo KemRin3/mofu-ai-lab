@@ -141,6 +141,14 @@
           "url": "experiments/physics-atlas/",
           "icon": "layers",
           "meta": "8 COMPARISONS"
+        },
+        {
+          "id": "pose-atlas",
+          "title": "ポーズ図鑑",
+          "description": "同じ人体の22ポーズを正面・側面・斜めで比較し、関節を調整して参照PNGとポーズJSONを取得する。",
+          "url": "experiments/pose-atlas/",
+          "icon": "layers",
+          "meta": "22 POSES"
         }
       ]
     },
