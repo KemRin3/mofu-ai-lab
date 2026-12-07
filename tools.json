@@ -133,6 +133,14 @@
           "url": "experiments/music-style-atlas/",
           "icon": "wave",
           "meta": "12 STYLES"
+        },
+        {
+          "id": "physics-atlas",
+          "title": "物理挙動図鑑",
+          "description": "同じブロックの落下をA/B再生し、質量・反発・摩擦・変形を調整してPNG連番と実装を取得する。",
+          "url": "experiments/physics-atlas/",
+          "icon": "layers",
+          "meta": "8 COMPARISONS"
         }
       ]
     },
