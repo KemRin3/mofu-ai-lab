@@ -77,6 +77,14 @@
           "url": "experiments/lighting-atlas/",
           "icon": "layers",
           "meta": "160 LIGHTING SETUPS"
+        },
+        {
+          "id": "composite-atlas",
+          "title": "画像合成・コンポジット図鑑",
+          "description": "人物・背景・文字・効果素材を差し替え、156技法のレイヤー、マット、深度と合成結果を比較する。",
+          "url": "experiments/composite-atlas/",
+          "icon": "layers",
+          "meta": "156 COMPOSITES"
         }
       ]
     },
