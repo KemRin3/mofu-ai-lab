@@ -29,6 +29,22 @@
           "url": "experiments/svg-material-atlas/",
           "icon": "layers",
           "meta": "96 STUDIES"
+        },
+        {
+          "id": "hook-atlas",
+          "title": "フック演出図鑑",
+          "description": "共通の月景で、視線を奪うタイミングと画面の変化を比較します。",
+          "url": "experiments/hook-atlas/",
+          "icon": "layers",
+          "meta": "8 STUDIES"
+        },
+        {
+          "id": "kinetic-type-atlas",
+          "title": "キネティックタイポグラフィ図鑑",
+          "description": "同じ「残響」の二文字で、出現、変形、字間の動きを比較します。",
+          "url": "experiments/kinetic-type-atlas/",
+          "icon": "layers",
+          "meta": "8 STUDIES"
         }
       ]
     },
