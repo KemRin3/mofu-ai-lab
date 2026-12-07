@@ -69,6 +69,14 @@
           "url": "experiments/vfx-atlas/",
           "icon": "layers",
           "meta": "164 STUDIES"
+        },
+        {
+          "id": "lighting-atlas",
+          "title": "ライティング図鑑",
+          "description": "顔・材質・空間を160種類の照明で比較し、光源配置と参照素材を取得する。",
+          "url": "experiments/lighting-atlas/",
+          "icon": "layers",
+          "meta": "160 LIGHTING SETUPS"
         }
       ]
     },
