@@ -41,10 +41,10 @@
         {
           "id": "kinetic-type-atlas",
           "title": "キネティックタイポグラフィ図鑑",
-          "description": "同じ「残響」の二文字で、出現、変形、字間の動きを比較します。",
+          "description": "文字が街や人物像になる過程、歌詞の拍・休符、字画の変形を154技法で比較し、透過連番と実装を取得する。",
           "url": "experiments/kinetic-type-atlas/",
           "icon": "layers",
-          "meta": "8 STUDIES"
+          "meta": "154 STUDIES"
         },
         {
           "id": "camera-atlas",
