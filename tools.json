@@ -109,6 +109,14 @@
           "url": "experiments/song-form-atlas/",
           "icon": "layers",
           "meta": "20 ARRANGEMENTS"
+        },
+        {
+          "id": "rhythm-atlas",
+          "title": "リズム図鑑",
+          "description": "共通の旋律・コード・BPMで34パターンの打点と休符を聴き比べ、ドラムMIDIを取得する。",
+          "url": "experiments/rhythm-atlas/",
+          "icon": "layers",
+          "meta": "34 RHYTHMS"
         }
       ]
     },
