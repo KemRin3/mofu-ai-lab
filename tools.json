@@ -93,6 +93,14 @@
           "url": "experiments/transition-atlas/",
           "icon": "layers",
           "meta": "24 TRANSITIONS"
+        },
+        {
+          "id": "sequence-atlas",
+          "title": "映像構成図鑑",
+          "description": "同じ6素材と曲で18構成を同期比較し、サビ前の溜め・ブレイクの位置をカット表へ書き出す。",
+          "url": "experiments/sequence-atlas/",
+          "icon": "layers",
+          "meta": "18 SEQUENCES"
         }
       ]
     },
