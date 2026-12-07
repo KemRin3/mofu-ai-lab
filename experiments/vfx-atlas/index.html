@@ -1,0 +1,11 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VFX・視覚効果図鑑 | MOFU AI LAB</title><link rel="stylesheet" href="style.css"><main>
+<header><a href="https://kemrin3.github.io/mofu-ai-lab/">MOFU AI LAB</a><a href="sources.html">出典・素材の使い方</a></header><h1>VFX・視覚効果図鑑</h1>
+<p>月の見える街を舞台に、光・時間・空間の変化を見比べる。</p>
+<div class="bar"><input id="query" type="search" aria-label="技法名・タグで検索" placeholder="技法名・タグで検索"><select id="cat" aria-label="分類"><option value="">すべての分類</option></select><button id="play"></button><button id="restart">一斉に最初から</button></div>
+<p id="count" role="status"></p><section id="grid"></section>
+<dialog><button id="close">閉じる</button><small id="meta"></small><h2 id="title"></h2><canvas id="preview" width="640" height="360"></canvas>
+<div class="bar"><button id="toggle"></button><button id="rewind">最初から</button><label>速度 <select id="speed"><option>0.25</option><option>0.5</option><option selected>1</option><option>1.5</option><option>2</option></select> ×</label><label><input type="checkbox" id="loop" checked> ループ</label><label><input type="checkbox" id="original"> 原画と比較</label></div>
+<div class="bar" id="params"></div><p id="notes"></p>
+<section id="sequence"></section><h3>生成用プロンプト</h3><div class="prompts"><div><small>静止画</small><p id="still" lang="en"></p><button data-copy="still">静止画用をコピー</button></div><div><small>H3 動画 · 実生成未検証</small><p id="movie" lang="en"></p><button data-copy="movie">H3用をコピー</button></div></div>
+<h3>素材を取得</h3><div class="bar"><label id="alphaLabel"><input id="alpha" type="checkbox"> 効果単体・透明背景</label><button id="png">現在のPNG</button><button id="zip">PNG連番 ZIP</button><button id="json">定義 JSON</button><button id="code">実装 ZIP</button></div><small id="status" role="status"></small><h3>関連技法</h3><div id="related" class="bar"></div></dialog>
+</main><script src="catalog.js"></script><script src="studio.js"></script><script src="overlays.js"></script><script src="fields.js"></script><script src="composite.js"></script><script src="render.js"></script><script src="archive.js"></script><script src="source-pack.js"></script><script src="app.js"></script></html>

@@ -61,6 +61,14 @@
           "url": "experiments/motion-atlas/",
           "icon": "layers",
           "meta": "157 STUDIES"
+        },
+        {
+          "id": "vfx-atlas",
+          "title": "VFX・視覚効果図鑑",
+          "description": "光、時間、空間の変化を比較し、透過PNG・連番・実装コードを取得する。",
+          "url": "experiments/vfx-atlas/",
+          "icon": "layers",
+          "meta": "164 STUDIES"
         }
       ]
     },
