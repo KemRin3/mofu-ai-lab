@@ -25,10 +25,10 @@
         {
           "id": "spatial-composition-atlas",
           "title": "空間構図図鑑",
-          "description": "6種類の3D空間を16種類のカメラ構図で比較。消失点、アイレベル、画角を操作し、SVG・PNG・逆深度・カメラJSONを取得する。",
+          "description": "室内・都市・谷・川辺・断崖・高原など10種類の3D空間を16種類のカメラ構図で比較。消失点、アイレベル、画角を操作し、SVG・PNG・逆深度・カメラJSONを取得する。",
           "url": "experiments/spatial-composition-atlas/",
           "icon": "layers",
-          "meta": "96 SPATIAL STUDIES"
+          "meta": "160 SPATIAL STUDIES"
         },
         {
           "id": "svg-material-atlas",
