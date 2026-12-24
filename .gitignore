@@ -76,3 +76,5 @@ checkpoints/
 *.engine
 *.plan
 *.trt
+
+!/gifs/images/*.gif
