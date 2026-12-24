@@ -1,0 +1,15 @@
+---
+layout: null
+---
+[
+{%- assign first = true -%}
+{%- for file in site.static_files -%}
+  {%- assign ext = file.extname | downcase -%}
+  {%- assign expected = '/gifs/images/' | append: file.name -%}
+  {%- if file.path == expected and ext == '.gif' -%}
+    {%- unless first -%},{%- endunless -%}
+    {{ file.name | jsonify }}
+    {%- assign first = false -%}
+  {%- endif -%}
+{%- endfor -%}
+]

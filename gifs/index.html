@@ -14,15 +14,57 @@ section{columns:3;column-gap:14px;padding-bottom:40px}section a{display:block;po
 span{position:absolute;right:10px;bottom:10px;border-radius:50%;background:#111326bd;color:white;padding:5px 9px}
 section a:hover,section a:focus-visible{outline:3px solid #bd9bff}
 @media(max-width:680px){section{columns:2;column-gap:9px}}
+#state{margin-bottom:18px;color:#d7c9fa}button{font:inherit;padding:8px 14px}
 </style>
 <nav><a href="../">← MOFU AI LAB</a></nav>
 <main><p>mofumaruLabo</p><h1>GIFギャラリー</h1>
-<section aria-label="GIF作品">
+<div id="state" role="status">GIFを読み込んでいます…</div>
+<section aria-label="GIF作品"></section>
+<!-- The desktop publisher records presentation order here. Only the build manifest determines membership. -->
+<template id="order">
 <!-- newest-gif -->
 <a href="images/789e7f13a49e5ca7b6d86753dba6096ef3b8954278edc4a8058f8b3064ba0f93.gif"><img src="images/789e7f13a49e5ca7b6d86753dba6096ef3b8954278edc4a8058f8b3064ba0f93.gif" alt="もやるんのGIF作品"/><span aria-hidden="true">↗</span></a>
-<a href="images/3cf81c38d88f57434848b2a5a0c80549087d4f77224f92783d4c6496e9e3ecc1.gif"><img src="images/3cf81c38d88f57434848b2a5a0c80549087d4f77224f92783d4c6496e9e3ecc1.gif" alt="青いスライムに乗る銀髪の少女"><span aria-hidden="true">↗</span></a>
-<a href="images/b2a82e8cfcfbce5eeadffa0836c00c0977f315c0827bc099bd03ded44ae91993.gif"><img src="images/b2a82e8cfcfbce5eeadffa0836c00c0977f315c0827bc099bd03ded44ae91993.gif" alt="木立の中でスライムに乗る少女"><span aria-hidden="true">↗</span></a>
-<a href="images/23accff7d00a16184b97cfd07cdacb4a3868d5c64b3b1cf57f93be549362080c.gif"><img src="images/23accff7d00a16184b97cfd07cdacb4a3868d5c64b3b1cf57f93be549362080c.gif" alt="緑髪の少女の表情"><span aria-hidden="true">↗</span></a>
-<a href="images/efbe96659885352245b17f3c44bca34cda6db480c36f946f7280eef36c2808b0.gif"><img src="images/efbe96659885352245b17f3c44bca34cda6db480c36f946f7280eef36c2808b0.gif" alt="青い瞳の銀髪の少女"><span aria-hidden="true">↗</span></a>
-<a href="images/122a0986a41b332396b7aaa978d215b3f1dda7cfae146bf6ccd53156f5a43f96.gif"><img src="images/122a0986a41b332396b7aaa978d215b3f1dda7cfae146bf6ccd53156f5a43f96.gif" alt="暗い床を照らす光"><span aria-hidden="true">↗</span></a>
-</section></main></html>
+</template>
+<script>
+const descriptions = {
+  "3cf81c38d88f57434848b2a5a0c80549087d4f77224f92783d4c6496e9e3ecc1.gif": "青いスライムに乗る銀髪の少女",
+  "b2a82e8cfcfbce5eeadffa0836c00c0977f315c0827bc099bd03ded44ae91993.gif": "木立の中でスライムに乗る少女",
+  "23accff7d00a16184b97cfd07cdacb4a3868d5c64b3b1cf57f93be549362080c.gif": "緑髪の少女の表情",
+  "efbe96659885352245b17f3c44bca34cda6db480c36f946f7280eef36c2808b0.gif": "青い瞳の銀髪の少女",
+  "122a0986a41b332396b7aaa978d215b3f1dda7cfae146bf6ccd53156f5a43f96.gif": "暗い床を照らす光"
+};
+const gallery = document.querySelector('section');
+const state = document.getElementById('state');
+const order = [...document.getElementById('order').content.querySelectorAll('img')]
+  .map(img => img.getAttribute('src').slice('images/'.length));
+async function refresh() {
+  try {
+    const response = await fetch('images.json?t=' + Date.now(), {cache:'no-store'});
+    if (!response.ok) throw Error(response.status);
+    const files = new Set(await response.json());
+    const names = [...new Set([...order.filter(name => files.has(name)), ...files])];
+    const nodes = names.map((name,i) => {
+      const link = document.createElement('a');
+      const img = new Image();
+      link.href = img.src = 'images/' + encodeURIComponent(name);
+      img.alt = descriptions[name] || 'もやるんのGIF作品 ' + (i+1);
+      if (i >= 6) img.loading = 'lazy';
+      const arrow = document.createElement('span');
+      arrow.setAttribute('aria-hidden','true');
+      arrow.textContent = '↗';
+      link.append(img,arrow);
+      return link;
+    });
+    gallery.replaceChildren(...nodes);
+    state.textContent = names.length ? names.length + ' 作品' : '公開中のGIFはありません。';
+  } catch {
+    state.textContent = '一覧を取得できませんでした。';
+    const retry = document.createElement('button');
+    retry.textContent = '再読み込み';
+    retry.onclick = refresh;
+    state.append(retry);
+  }
+}
+refresh();
+</script>
+</main></html>
