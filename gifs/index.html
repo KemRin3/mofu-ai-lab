@@ -5,64 +5,84 @@
 <title>GIFギャラリー | mofumaruLabo · MOFU AI LAB</title>
 <style>
 *{box-sizing:border-box}
-body{background:radial-gradient(ellipse at top right,#261c48,transparent 55%),#090c14;color:#f4f2ff;font:19px system-ui,sans-serif;margin:auto;width:min(92%,1020px);min-height:100vh}
-nav{display:flex;justify-content:space-between;padding:24px 0;border-bottom:1px solid #302d44;font-size:17px}
+body{background:radial-gradient(ellipse at top right,#261c48,transparent 55%),#090c14;color:#f4f2ff;font:20px system-ui,sans-serif;margin:auto;width:min(92%,1020px);min-height:100vh}
+nav{display:flex;justify-content:space-between;padding:24px 0;border-bottom:1px solid #302d44;font-size:18px}
 a{color:inherit;text-decoration:none}a:hover{color:#c6acff}
-p{margin:38px 0 4px;color:#bea2ff;font-weight:700;letter-spacing:.08em}
+.brand{margin:38px 0 4px;color:#bea2ff;font-weight:700;letter-spacing:.08em}
 h1{margin:0 0 24px;font-size:clamp(28px,5vw,46px)}
-section{columns:3;column-gap:14px;padding-bottom:40px}section a{display:block;position:relative;border-radius:16px;overflow:hidden;background:#19182a;margin-bottom:14px;break-inside:avoid}img{display:block;width:100%}
-span{position:absolute;right:10px;bottom:10px;border-radius:50%;background:#111326bd;color:white;padding:5px 9px}
-section a:hover,section a:focus-visible{outline:3px solid #bd9bff}
-@media(max-width:680px){section{columns:2;column-gap:9px}}
-#state{margin-bottom:18px;color:#d7c9fa}button{font:inherit;padding:8px 14px}
+section{columns:3;column-gap:14px;padding-bottom:40px}
+article{display:inline-block;width:100%;vertical-align:top;border-radius:16px;overflow:hidden;background:#19182a;margin-bottom:14px;break-inside:avoid}
+article a{display:block;position:relative}img{display:block;width:100%}
+.arrow{position:absolute;right:10px;bottom:10px;border-radius:50%;background:#111326bd;color:white;padding:5px 9px}
+article a:hover,article a:focus-visible{outline:3px solid #bd9bff}
+@media(max-width:800px){section{columns:2;column-gap:12px}}@media(max-width:520px){section{columns:1}}
+#state{margin-bottom:18px;color:#d7c9fa}
+button{font:inherit;min-height:44px;padding:8px 12px;color:#f4f2ff;background:#302947;border:1px solid #756792;border-radius:9px;cursor:pointer}button:hover,button:focus-visible{background:#493d67;outline:2px solid #c6acff}
+.meta{padding:14px}.meta h2{font-size:20px;margin:0 0 10px;overflow-wrap:anywhere;line-height:1.35}.tags{font-size:18px;color:#d7c9fa;line-height:1.55;margin:0 0 12px;overflow-wrap:anywhere}.copy-row{display:flex;flex-wrap:wrap;gap:8px}.copy-row button{font-size:17px;flex:1 1 100px}.copy-row .all{flex:1 1 100%}
+#notice{position:fixed;z-index:10;bottom:16px;left:50%;transform:translateX(-50%);background:#33274c;color:#fff;border:1px solid #bda7df;padding:10px 16px;border-radius:10px;max-width:90vw}#notice:empty{display:none}
 </style>
 <nav><a href="../">← MOFU AI LAB</a></nav>
-<main><p>mofumaruLabo</p><h1>GIFギャラリー</h1>
+<main><p class="brand">mofumaruLabo</p><h1>GIFギャラリー</h1>
 <div id="state" role="status">GIFを読み込んでいます…</div>
 <section aria-label="GIF作品"></section>
+<div id="notice" role="status" aria-live="polite"></div>
 <!-- The desktop publisher records presentation order here. Only the build manifest determines membership. -->
 <template id="order">
 <!-- newest-gif -->
 <a href="images/789e7f13a49e5ca7b6d86753dba6096ef3b8954278edc4a8058f8b3064ba0f93.gif"><img src="images/789e7f13a49e5ca7b6d86753dba6096ef3b8954278edc4a8058f8b3064ba0f93.gif" alt="もやるんのGIF作品"/><span aria-hidden="true">↗</span></a>
 </template>
 <script>
-const descriptions = {
-  "3cf81c38d88f57434848b2a5a0c80549087d4f77224f92783d4c6496e9e3ecc1.gif": "青いスライムに乗る銀髪の少女",
-  "b2a82e8cfcfbce5eeadffa0836c00c0977f315c0827bc099bd03ded44ae91993.gif": "木立の中でスライムに乗る少女",
-  "23accff7d00a16184b97cfd07cdacb4a3868d5c64b3b1cf57f93be549362080c.gif": "緑髪の少女の表情",
-  "efbe96659885352245b17f3c44bca34cda6db480c36f946f7280eef36c2808b0.gif": "青い瞳の銀髪の少女",
-  "122a0986a41b332396b7aaa978d215b3f1dda7cfae146bf6ccd53156f5a43f96.gif": "暗い床を照らす光"
-};
-const gallery = document.querySelector('section');
-const state = document.getElementById('state');
-const order = [...document.getElementById('order').content.querySelectorAll('img')]
-  .map(img => img.getAttribute('src').slice('images/'.length));
-async function refresh() {
-  try {
-    const response = await fetch('images.json?t=' + Date.now(), {cache:'no-store'});
-    if (!response.ok) throw Error(response.status);
-    const files = new Set(await response.json());
-    const names = [...new Set([...order.filter(name => files.has(name)), ...files])];
-    const nodes = names.map((name,i) => {
-      const link = document.createElement('a');
-      const img = new Image();
-      link.href = img.src = 'images/' + encodeURIComponent(name);
-      img.alt = descriptions[name] || 'もやるんのGIF作品 ' + (i+1);
-      if (i >= 6) img.loading = 'lazy';
-      const arrow = document.createElement('span');
-      arrow.setAttribute('aria-hidden','true');
-      arrow.textContent = '↗';
-      link.append(img,arrow);
-      return link;
+const gallery=document.querySelector('section'), state=document.getElementById('state'), notice=document.getElementById('notice');
+const order=[...document.getElementById('order').content.querySelectorAll('img')].map(img=>img.getAttribute('src').slice('images/'.length));
+let noticeTimer;
+async function copyText(text){
+  try{
+    if(navigator.clipboard && window.isSecureContext)await navigator.clipboard.writeText(text);
+    else{
+      const field=document.createElement('textarea');field.value=text;field.style.position='fixed';field.style.opacity='0';
+      document.body.append(field);field.select();
+      try{if(!document.execCommand('copy'))throw Error('copy failed');}finally{field.remove();}
+    }
+    notice.textContent='コピーしました';
+  }catch{notice.textContent='コピーできませんでした。テキストを選択してコピーしてください。';}
+  clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>notice.textContent='',2500);
+}
+function copyButton(label,text,extraClass=''){
+  const button=document.createElement('button');button.type='button';button.textContent=label;button.className=extraClass;
+  button.addEventListener('click',()=>copyText(text));return button;
+}
+async function refresh(){
+  try{
+    const response=await fetch('images.json?t='+Date.now(),{cache:'no-store'});if(!response.ok)throw Error(response.status);
+    const files=new Set(await response.json());
+    let metadata={},metadataUnavailable=false;
+    try{
+      const metaResponse=await fetch('metadata.json?t='+Date.now(),{cache:'no-store'});if(!metaResponse.ok)throw Error(metaResponse.status);
+      metadata=await metaResponse.json();if(!metadata||typeof metadata!=='object'||Array.isArray(metadata))throw Error('metadata format');
+    }catch{metadataUnavailable=true;metadata={};}
+    const names=[...new Set([...order.filter(name=>files.has(name)),...files])];
+    const nodes=names.map((name,i)=>{
+      const card=document.createElement('article'),info=metadata[name]||{};
+      const title=typeof info.title==='string'?info.title.trim():'',tags=Array.isArray(info.tags)?info.tags.filter(tag=>typeof tag==='string'&&tag.trim()).map(tag=>tag.trim()):[];
+      const link=document.createElement('a'),img=new Image();
+      link.href=img.src='images/'+encodeURIComponent(name);img.alt=title||'もやるんのGIF作品 '+(i+1);
+      if(i>=6)img.loading='lazy';
+      const arrow=document.createElement('span');arrow.className='arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='↗';link.append(img,arrow);card.append(link);
+      const details=document.createElement('div');details.className='meta';
+      const heading=document.createElement('h2');heading.textContent=title||'タイトル未登録';
+      const tagText=document.createElement('p');tagText.className='tags';tagText.textContent=tags.length?tags.join(', '):'タグ未登録';
+      details.append(heading,tagText);
+      const buttons=document.createElement('div');buttons.className='copy-row';
+      if(title)buttons.append(copyButton('タイトルコピー',title));
+      if(tags.length)buttons.append(copyButton('タグコピー',tags.join(', ')));
+      if(title&&tags.length)buttons.append(copyButton('両方コピー',title+'\n'+tags.join(', '),'all'));
+      details.append(buttons);card.append(details);return card;
     });
     gallery.replaceChildren(...nodes);
-    state.textContent = names.length ? names.length + ' 作品' : '公開中のGIFはありません。';
-  } catch {
-    state.textContent = '一覧を取得できませんでした。';
-    const retry = document.createElement('button');
-    retry.textContent = '再読み込み';
-    retry.onclick = refresh;
-    state.append(retry);
+    state.textContent=names.length?names.length+' 作品'+(metadataUnavailable?'（タイトル・タグの読み込みに失敗）':''):'公開中のGIFはありません。';
+  }catch{
+    state.textContent='一覧を取得できませんでした。';
+    const retry=document.createElement('button');retry.textContent='再読み込み';retry.onclick=refresh;state.append(retry);
   }
 }
 refresh();
